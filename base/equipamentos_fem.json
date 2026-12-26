@@ -2051,5 +2051,57 @@
   ],
   "marca": "[por confirmar]",
   "equip_nota": "Cartaz do clube para o início dos treinos da formação, em setembro de 2026. Falta confirmar se é o equipamento de jogo da equipa feminina."
+ },
+ "JUV": {
+  "equipamentos": [
+   {
+    "tipo": "Usado em jogo",
+    "desc": "Camisola vermelha com remates brancos e pretos nas mangas, calção preto e meias vermelhas.",
+    "camisola": {
+     "base": "#d9202b",
+     "manga": "#d9202b",
+     "gola": "#ffffff"
+    },
+    "calcao": "#15161a",
+    "meias": "#d9202b"
+   }
+  ],
+  "marca": "[por confirmar]",
+  "equip_nota": "Fotografia do jogo em casa com o Sporting, para a Taça de Portugal feminina (Record, 15/11/2026)."
+ },
+ "AGN": {
+  "equipamentos": [
+   {
+    "tipo": "Usado em jogo",
+    "desc": "Todo amarelo-dourado, com pormenores pretos.",
+    "camisola": {
+     "base": "#f2b91d",
+     "manga": "#f2b91d",
+     "gola": "#15161a"
+    },
+    "calcao": "#f2b91d",
+    "meias": "#f2b91d"
+   }
+  ],
+  "marca": "[por confirmar]",
+  "equip_nota": "Fotografia da equipa Sub-17 masculina do clube (Notícias do Berço, 20/12/2026). Falta confirmar na equipa feminina."
+ },
+ "OUQ": {
+  "equipamentos": [
+   {
+    "tipo": "Camisola do clube",
+    "desc": "Riscas verticais vermelhas e brancas com remates azuis, calção azul e meias vermelhas.",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#d9202b",
+     "gola": "#2347b5",
+     "riscas": "#d9202b"
+    },
+    "calcao": "#2347b5",
+    "meias": "#a81e2b"
+   }
+  ],
+  "marca": "[por confirmar]",
+  "equip_nota": "Fotografia da equipa sénior masculina do clube (Jornal de Cá, 14/9/2026). Falta confirmar na equipa feminina."
  }
 }

@@ -1793,22 +1793,19 @@
  "STN": {
   "equipamentos": [
    {
-    "tipo": "Principal",
-    "desc": "[por confirmar]",
-    "camisola": null,
-    "calcao": null,
-    "meias": null
-   },
-   {
-    "tipo": "Alternativo",
-    "desc": "[por confirmar]",
-    "camisola": null,
-    "calcao": null,
-    "meias": null
+    "tipo": "Usado em jogo",
+    "desc": "Camisola preta com gola debruada a branco e azul, calção preto e meias pretas. Usado fora de casa.",
+    "camisola": {
+     "base": "#17181c",
+     "manga": "#17181c",
+     "gola": "#ffffff"
+    },
+    "calcao": "#17181c",
+    "meias": "#17181c"
    }
   ],
-  "marca": "[por confirmar]",
-  "equip_nota": "Sem fonte encontrada para esta época."
+  "marca": "Hummel",
+  "equip_nota": "Fotografia do jogo Nogueirense–Sertanense (As Beiras, agosto de 2026). Falta confirmar o equipamento principal."
  },
  "NAZ": {
   "equipamentos": [
