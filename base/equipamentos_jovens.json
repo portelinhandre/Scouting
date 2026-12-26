@@ -1833,6 +1833,96 @@
    ],
    "marca": "[por confirmar]",
    "equip_nota": "Imagem da AFA TV na notícia da 15.ª jornada distrital de Sub-17 (Feirense B–Arrifanense), em dezembro de 2026. Falta confirmar qual é o principal."
+  },
+  "CADE": {
+   "equipamentos": [
+    {
+     "tipo": "Usado em jogo",
+     "desc": "Grená escuro com gola branca, calção e meias brancos",
+     "camisola": {
+      "base": "#4a1a22",
+      "manga": "#4a1a22",
+      "gola": "#f4f4f2"
+     },
+     "calcao": "#f7f7f5",
+     "meias": "#f7f7f5"
+    }
+   ],
+   "marca": "[por confirmar]",
+   "equip_nota": "Fotografia do jogo de Sub-17 com o Borbense, em 6 de setembro de 2026 (site do SC Borbense). Falta confirmar qual é o principal."
+  },
+  "BOR": {
+   "equipamentos": [
+    {
+     "tipo": "Usado em jogo",
+     "desc": "Todo azul",
+     "camisola": {
+      "base": "#1f6fe0",
+      "manga": "#1f6fe0",
+      "gola": "#1f6fe0"
+     },
+     "calcao": "#1f6fe0",
+     "meias": "#1f6fe0"
+    },
+    {
+     "tipo": "Guarda-redes",
+     "desc": "Todo laranja",
+     "camisola": {
+      "base": "#f36a1f",
+      "manga": "#f36a1f",
+      "gola": "#f36a1f"
+     },
+     "calcao": "#f36a1f",
+     "meias": "#f36a1f"
+    }
+   ],
+   "marca": "[por confirmar]",
+   "equip_nota": "Fotografia da equipa de Sub-17 no jogo com a União de Leiria, em 6 de dezembro de 2026 (site do clube). Falta confirmar qual é o principal."
+  },
+  "RAN": {
+   "equipamentos": [
+    {
+     "tipo": "Usado em jogo",
+     "desc": "Azul com traços azul-claros, calção e meias azuis",
+     "camisola": {
+      "base": "#2273c9",
+      "manga": "#2273c9",
+      "gola": "#2273c9"
+     },
+     "calcao": "#2273c9",
+     "meias": "#2273c9"
+    }
+   ],
+   "marca": "Givova",
+   "equip_nota": "Fotografia da equipa de Sub-15 (Mais Beiras, 22 de outubro de 2026). Falta confirmar qual é o principal."
+  },
+  "SGS": {
+   "equipamentos": [
+    {
+     "tipo": "Usado em jogo",
+     "desc": "Vermelho-rosado, calção preto, meias vermelho-rosadas",
+     "camisola": {
+      "base": "#d42a5c",
+      "manga": "#d42a5c",
+      "gola": "#d42a5c"
+     },
+     "calcao": "#1b1b1e",
+     "meias": "#d42a5c"
+    },
+    {
+     "tipo": "Guarda-redes",
+     "desc": "Todo cor-de-rosa",
+     "camisola": {
+      "base": "#ea62a6",
+      "manga": "#ea62a6",
+      "gola": "#ea62a6"
+     },
+     "calcao": "#ea62a6",
+     "meias": "#ea62a6"
+    }
+   ],
+   "marca": "[por confirmar]",
+   "equip_nota": "Fotografia do jogo da equipa sénior feminina com o Vitória do Pico da Pedra (Correio dos Açores, 1 de outubro de 2026), tirada de longe: o tom da camisola é aproximado. Falta confirmar qual é o principal."
   }
  },
  "usa": {
@@ -1920,7 +2010,9 @@
    "ANC": "ANC",
    "ACA": "ASF",
    "ESP": "ESC",
-   "TAB": "TBE"
+   "TAB": "TBE",
+   "CAD": "CADE",
+   "BOR": "BOR"
   },
   "sub15": {
    "FCP": "FCP",
@@ -1963,7 +2055,9 @@
    "COR": "CRL",
    "MON": "MNT",
    "CEL": "CEL",
-   "ODI": "ODI"
+   "ODI": "ODI",
+   "RAN": "RAN",
+   "SAC": "SGS"
   },
   "sub23": {
    "SCP": "SCP",

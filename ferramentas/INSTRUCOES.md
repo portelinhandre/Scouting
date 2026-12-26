@@ -270,6 +270,9 @@ Páginas `/sport-football/<nome>`, 5 segundos entre pedidos (regras em "Fonte do
 - Recusam robôs, não abrir: radiocondestavel.pt, futeboldistritaldeleiria.pt, coresdoespinho.com, rede11.pt.
 - **O equipamento do clube vale para todas as equipas dele: masculino, feminino e formação** (decisão do dono da plataforma). Basta uma fotografia desta época de qualquer uma; não escrevas "falta confirmar na feminina" nem "nos jovens".
 - radiohertz.pt (distrital de Santarém) e alvaroamorimdesporto.pt (distrital de Viana: "Destaques da Semana", imagens em `/wp-json/wp/v2/media?parent=ID`) têm fotografias desta época.
+- Sites de clubes feitos pela emjogo.pt (rodapé "Um website emjogo.pt"; endereços `/pt/futebol/<equipa>`): as fotografias dos plantéis têm o número da época no endereço (`seasons/N`). Confirmar na lista de épocas da página que N é 2026/27, porque a página mistura épocas. Já serviram os da Guia (guiafc.pt) e do Albergaria (clubedealbergaria.pt).
+- Também com fotografias desta época: scborbense.com (notícias; jogos fora de Sub-17), adccmi.com, maisbeiras.sapo.pt e correiodosacores.pt. As imagens deste último podem estar em CMYK: converter com o perfil de cor da própria imagem, senão as cores saem erradas.
+- Sem fotografias úteis: fcvizela.pt, sclmarrazes.pt (parou em 2018/19), cdalcains.pt (2018), fcmarinhas.pt (só torneios), nege.pt (por abrir) e academicadesantarem.com. O madeirafutebol.com recusa no robots.txt.
 - Sem fotografias de equipamentos: futebolviseu.pt, magazineserrano.pt, tvesposende.com, dianafm.com e futalgarve.pt (este dá as cores de cada clube).
 - O `robots.txt` recusa, não abrir: mdb.pt, gdvidreiros.pt, jornaldoalgarve.pt, maisribatejo.pt, novumcanal.pt, ominho.pt, oregioes.pt, rederegional.com e sulinformacao.pt.
 - Se a fotografia for da equipa sénior ou masculina, di-lo na nota. Vê a data da fotografia, e não só a do artigo.

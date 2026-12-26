@@ -2195,5 +2195,140 @@
   ],
   "marca": "Lusosport",
   "equip_nota": "Fonte: Álvaro Amorim Desporto, fotografia da equipa sénior masculina, 14 de outubro de 2026. A fotografia não mostra os calções nem as meias."
+ },
+ "LPS": {
+  "equipamentos": [
+   {
+    "tipo": "Usado em jogo",
+    "desc": "Todo verde",
+    "camisola": {
+     "base": "#1c7a45",
+     "manga": "#1c7a45",
+     "gola": "#1c7a45"
+    },
+    "calcao": "#1c7a45",
+    "meias": "#1c7a45"
+   }
+  ],
+  "marca": "[por confirmar]",
+  "equip_nota": "Fotografia do jogo da equipa sénior feminina com o Santa Clara (Correio dos Açores, outubro de 2026). Falta confirmar qual é o principal."
+ },
+ "CCM": {
+  "equipamentos": [
+   {
+    "tipo": "Usado em jogo",
+    "desc": "Todo azul-claro, com punhos e barra dos calções brancos",
+    "camisola": {
+     "base": "#58bfd8",
+     "manga": "#58bfd8",
+     "gola": "#ffffff"
+    },
+    "calcao": "#58bfd8",
+    "meias": "#58bfd8"
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Todo azul-escuro, com gola branca",
+    "camisola": {
+     "base": "#17204a",
+     "manga": "#17204a",
+     "gola": "#ffffff"
+    },
+    "calcao": "#17204a",
+    "meias": "#17204a"
+   }
+  ],
+  "marca": "Adidas",
+  "equip_nota": "Fotografia da equipa Sub-19 feminina no site da Academia, dezembro de 2026. Falta confirmar qual é o principal."
+ },
+ "CDE": {
+  "equipamentos": [
+   {
+    "tipo": "Usado em jogo",
+    "desc": "Grená escuro com gola branca, calção e meias brancos",
+    "camisola": {
+     "base": "#4a1a22",
+     "manga": "#4a1a22",
+     "gola": "#f4f4f2"
+    },
+    "calcao": "#f7f7f5",
+    "meias": "#f7f7f5"
+   }
+  ],
+  "marca": "[por confirmar]",
+  "equip_nota": "Fotografia do jogo de Sub-17 com o Borbense, em 6 de setembro de 2026 (site do SC Borbense). Falta confirmar qual é o principal."
+ },
+ "GUI": {
+  "equipamentos": [
+   {
+    "tipo": "Camisola do clube",
+    "desc": "Verde com gola e punhos brancos",
+    "camisola": {
+     "base": "#14693f",
+     "manga": "#14693f",
+     "gola": "#ffffff"
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Amarelo com gola e punhos brancos",
+    "camisola": {
+     "base": "#f0cd2a",
+     "manga": "#f0cd2a",
+     "gola": "#ffffff"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "G7 Sport",
+  "equip_nota": "Fotografias do plantel Sub-19 feminino de 2026/27 no site do clube, que só mostram a camisola. Falta confirmar qual é o principal."
+ },
+ "ALB": {
+  "equipamentos": [
+   {
+    "tipo": "Alternativo",
+    "desc": "Laranja",
+    "camisola": {
+     "base": "#f5822a",
+     "manga": "#f5822a",
+     "gola": "#f5822a"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "Joma",
+  "equip_nota": "Fotografias do plantel Sub-19 feminino de 2026/27 no site do clube, que só mostram a camisola. A loja do clube apresenta esta cor como alternativa e uma camisola grená como principal, mas esses modelos são de 2025."
+ },
+ "SAC": {
+  "equipamentos": [
+   {
+    "tipo": "Usado em jogo",
+    "desc": "Vermelho-rosado, calção preto, meias vermelho-rosadas",
+    "camisola": {
+     "base": "#d42a5c",
+     "manga": "#d42a5c",
+     "gola": "#d42a5c"
+    },
+    "calcao": "#1b1b1e",
+    "meias": "#d42a5c"
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Todo cor-de-rosa",
+    "camisola": {
+     "base": "#ea62a6",
+     "manga": "#ea62a6",
+     "gola": "#ea62a6"
+    },
+    "calcao": "#ea62a6",
+    "meias": "#ea62a6"
+   }
+  ],
+  "marca": "[por confirmar]",
+  "equip_nota": "Fotografia do jogo da equipa sénior feminina com o Vitória do Pico da Pedra (Correio dos Açores, 1 de outubro de 2026), tirada de longe: o tom da camisola é aproximado. Falta confirmar qual é o principal."
  }
 }
