@@ -1543,8 +1543,11 @@
      "data": "2026-09-26",
      "casa": "OL2",
      "fora": "RON",
-     "golos": null,
-     "des": "D"
+     "golos": [
+      0,
+      4
+     ],
+     "ded": true
     },
     {
      "j": 2,
@@ -1561,16 +1564,20 @@
      "data": "2026-10-03",
      "casa": "VSCB",
      "fora": "BRAB",
-     "golos": null,
-     "des": "D"
+     "golos": [
+      0,
+      7
+     ]
     },
     {
      "j": 2,
-     "data": "2026-10-03",
+     "data": "2026-10-04",
      "casa": "RON",
      "fora": "FIN",
-     "golos": null,
-     "des": "V"
+     "golos": [
+      2,
+      1
+     ]
     },
     {
      "j": 3,
@@ -1584,11 +1591,13 @@
     },
     {
      "j": 3,
-     "data": "2026-10-11",
+     "data": "2026-10-10",
      "casa": "OL2",
      "fora": "VSCB",
-     "golos": null,
-     "des": "D"
+     "golos": [
+      0,
+      11
+     ]
     },
     {
      "j": 3,
@@ -1605,16 +1614,20 @@
      "data": "2026-10-17",
      "casa": "BRAB",
      "fora": "OL2",
-     "golos": null,
-     "des": "V"
+     "golos": [
+      15,
+      0
+     ]
     },
     {
      "j": 4,
-     "data": "2026-10-17",
+     "data": "2026-10-18",
      "casa": "VSCB",
      "fora": "FIN",
-     "golos": null,
-     "des": "V"
+     "golos": [
+      11,
+      0
+     ]
     },
     {
      "j": 4,
@@ -1638,11 +1651,13 @@
     },
     {
      "j": 5,
-     "data": "2026-10-24",
+     "data": "2026-10-25",
      "casa": "FIN",
      "fora": "BRAB",
-     "golos": null,
-     "des": "D"
+     "golos": [
+      0,
+      8
+     ]
     },
     {
      "j": 5,
@@ -1679,8 +1694,10 @@
      "data": "2026-10-31",
      "casa": "OL2",
      "fora": "FIN",
-     "golos": null,
-     "des": "E"
+     "golos": [
+      1,
+      1
+     ]
     },
     {
      "j": 7,
@@ -1737,8 +1754,10 @@
      "data": "2026-11-14",
      "casa": "VSCB",
      "fora": "RON",
-     "golos": null,
-     "des": "V"
+     "golos": [
+      13,
+      0
+     ]
     },
     {
      "j": 8,
@@ -1869,15 +1888,8 @@
     }
    },
    "zona": "A linha separa as duas equipas apuradas para a 2.ª fase das que seguem para a Taça Nacional.",
-   "aviso": "O FC Ferreirense desistiu, por isso cada equipa fez sete jogos. Conhecem-se 19 dos 28 resultados; de mais 9 sabe-se quem ganhou ou se houve empate, mas falta o marcador. 2 marcadores saíram das contas da tabela, sem notícia direta. O calendário e os desfechos sem marcador saem da grelha do sorteio e das contas da tabela.",
-   "notas": {
-    "GIL": "Segue para a Taça Nacional Feminina Sub-19.",
-    "MIR": "Segue para a Taça Nacional Feminina Sub-19.",
-    "AGN": "Segue para a Taça Nacional Feminina Sub-19.",
-    "RON": "Segue para a Taça Nacional Feminina Sub-19.",
-    "FIN": "Segue para a Taça Nacional Feminina Sub-19.",
-    "OL2": "Segue para a Taça Nacional Feminina Sub-19."
-   },
+   "aviso": "O FC Ferreirense desistiu, por isso cada equipa fez sete jogos. Conhecem-se os 28 resultados. 3 marcadores saíram das contas da tabela, sem notícia direta.",
+   "notas": {},
    "tecnica": {
     "GIL": [
      [
@@ -1985,62 +1997,84 @@
      "data": "2026-09-26",
      "casa": "LXS",
      "fora": "RIO",
-     "golos": null,
-     "des": "E"
+     "golos": [
+      2,
+      2
+     ],
+     "ded": true
     },
     {
      "j": 1,
      "data": "2026-09-26",
      "casa": "PAC",
      "fora": "NOG",
-     "golos": null
+     "golos": [
+      1,
+      1
+     ],
+     "ded": true
     },
     {
      "j": 1,
      "data": "2026-09-26",
      "casa": "FAMB",
      "fora": "SRO",
-     "golos": null,
-     "des": "V"
+     "golos": [
+      3,
+      0
+     ],
+     "ded": true
     },
     {
      "j": 1,
      "data": "2026-09-26",
      "casa": "ERM",
      "fora": "ALF",
-     "golos": null,
-     "des": "D"
+     "golos": [
+      0,
+      2
+     ],
+     "ded": true
     },
     {
      "j": 2,
      "data": "2026-10-03",
      "casa": "RIO",
      "fora": "PAC",
-     "golos": null,
-     "des": "E"
+     "golos": [
+      1,
+      1
+     ]
     },
     {
      "j": 2,
      "data": "2026-10-03",
      "casa": "SRO",
      "fora": "LXS",
-     "golos": null,
-     "des": "D"
+     "golos": [
+      0,
+      6
+     ]
     },
     {
      "j": 2,
      "data": "2026-10-03",
      "casa": "NOG",
      "fora": "ERM",
-     "golos": null,
-     "des": "V"
+     "golos": [
+      3,
+      1
+     ]
     },
     {
      "j": 2,
      "data": "2026-10-03",
      "casa": "ALN",
      "fora": "FAMB",
-     "golos": null
+     "golos": [
+      1,
+      0
+     ]
     },
     {
      "j": 3,
@@ -2057,14 +2091,20 @@
      "data": "2026-10-11",
      "casa": "PAC",
      "fora": "SRO",
-     "golos": null
+     "golos": [
+      3,
+      0
+     ]
     },
     {
      "j": 3,
      "data": "2026-10-11",
      "casa": "ALF",
      "fora": "NOG",
-     "golos": null
+     "golos": [
+      1,
+      3
+     ]
     },
     {
      "j": 3,
@@ -2101,15 +2141,20 @@
      "data": "2026-10-17",
      "casa": "ALN",
      "fora": "PAC",
-     "golos": null
+     "golos": [
+      1,
+      3
+     ]
     },
     {
      "j": 4,
      "data": "2026-10-17",
      "casa": "SRO",
      "fora": "ERM",
-     "golos": null,
-     "des": "D"
+     "golos": [
+      0,
+      1
+     ]
     },
     {
      "j": 5,
@@ -2126,22 +2171,30 @@
      "data": "2026-10-24",
      "casa": "PAC",
      "fora": "FAMB",
-     "golos": null
+     "golos": [
+      2,
+      3
+     ]
     },
     {
      "j": 5,
      "data": "2026-10-24",
      "casa": "ERM",
      "fora": "ALN",
-     "golos": null,
-     "des": "D"
+     "golos": [
+      0,
+      4
+     ]
     },
     {
      "j": 5,
      "data": "2026-10-24",
      "casa": "ALF",
      "fora": "SRO",
-     "golos": null
+     "golos": [
+      2,
+      2
+     ]
     },
     {
      "j": 6,
@@ -2168,7 +2221,10 @@
      "data": "2026-10-31",
      "casa": "ALN",
      "fora": "ALF",
-     "golos": null
+     "golos": [
+      0,
+      2
+     ]
     },
     {
      "j": 6,
@@ -2205,14 +2261,20 @@
      "data": "2026-11-07",
      "casa": "NOG",
      "fora": "ALN",
-     "golos": null
+     "golos": [
+      1,
+      2
+     ]
     },
     {
      "j": 7,
      "data": "2026-11-07",
      "casa": "ALF",
      "fora": "FAMB",
-     "golos": null
+     "golos": [
+      0,
+      2
+     ]
     },
     {
      "j": 8,
@@ -2249,8 +2311,10 @@
      "data": "2026-11-14",
      "casa": "FAMB",
      "fora": "NOG",
-     "golos": null,
-     "des": "D"
+     "golos": [
+      2,
+      3
+     ]
     },
     {
      "j": 9,
@@ -2391,16 +2455,8 @@
     }
    },
    "zona": "A linha separa as duas equipas apuradas para a 2.ª fase das que seguem para a Taça Nacional.",
-   "aviso": "Conhecem-se 17 dos 36 resultados; de mais 9 sabe-se quem ganhou ou se houve empate, mas falta o marcador, e de 10 não se sabe o desfecho. O calendário e os desfechos sem marcador saem da grelha do sorteio e das contas da tabela.",
-   "notas": {
-    "PAC": "Segue para a Taça Nacional Feminina Sub-19: o primeiro jogo conhecido é com o Ermesinde, fora, a 9 de janeiro.",
-    "NOG": "Segue para a Taça Nacional Feminina Sub-19.",
-    "ALN": "Segue para a Taça Nacional Feminina Sub-19.",
-    "FAMB": "Segue para a Taça Nacional Feminina Sub-19.",
-    "ALF": "Segue para a Taça Nacional Feminina Sub-19.",
-    "ERM": "Segue para a Taça Nacional Feminina Sub-19: o primeiro jogo conhecido é com o Paços de Ferreira, em casa, a 9 de janeiro.",
-    "SRO": "Segue para a Taça Nacional Feminina Sub-19."
-   },
+   "aviso": "Conhecem-se os 36 resultados. 4 marcadores saíram das contas da tabela, sem notícia direta.",
+   "notas": {},
    "tecnica": {}
   },
   {
@@ -2526,8 +2582,7 @@
      "golos": [
       1,
       1
-     ],
-     "ded": true
+     ]
     },
     {
      "j": 2,
@@ -2557,8 +2612,7 @@
      "golos": [
       0,
       2
-     ],
-     "ded": true
+     ]
     },
     {
      "j": 2,
@@ -2648,8 +2702,7 @@
      "golos": [
       2,
       5
-     ],
-     "ded": true
+     ]
     },
     {
      "j": 5,
@@ -2719,8 +2772,7 @@
      "golos": [
       7,
       0
-     ],
-     "ded": true
+     ]
     },
     {
      "j": 6,
@@ -2951,15 +3003,8 @@
     }
    },
    "zona": "A linha separa as três equipas apuradas para a 2.ª fase das que seguem para a Taça Nacional.",
-   "aviso": "Conhecem-se os 36 resultados. 4 marcadores saíram das contas da tabela, sem notícia direta.",
-   "notas": {
-    "SAM": "Segue para a Taça Nacional Feminina Sub-19.",
-    "BOA": "Segue para a Taça Nacional Feminina Sub-19.",
-    "ARG": "Segue para a Taça Nacional Feminina Sub-19.",
-    "OLI": "Segue para a Taça Nacional Feminina Sub-19.",
-    "SAJ": "Segue para a Taça Nacional Feminina Sub-19.",
-    "TER": "Segue para a Taça Nacional Feminina Sub-19."
-   },
+   "aviso": "Conhecem-se os 36 resultados.",
+   "notas": {},
    "tecnica": {
     "BOA": [
      [
@@ -3094,8 +3139,7 @@
      "golos": [
       7,
       1
-     ],
-     "ded": true
+     ]
     },
     {
      "j": 2,
@@ -3125,8 +3169,7 @@
      "golos": [
       0,
       1
-     ],
-     "ded": true
+     ]
     },
     {
      "j": 2,
@@ -3136,8 +3179,7 @@
      "golos": [
       0,
       4
-     ],
-     "ded": true
+     ]
     },
     {
      "j": 3,
@@ -3217,8 +3259,7 @@
      "golos": [
       2,
       1
-     ],
-     "ded": true
+     ]
     },
     {
      "j": 5,
@@ -3298,8 +3339,7 @@
      "golos": [
       4,
       1
-     ],
-     "ded": true
+     ]
     },
     {
      "j": 7,
@@ -3339,8 +3379,7 @@
      "golos": [
       0,
       1
-     ],
-     "ded": true
+     ]
     },
     {
      "j": 8,
@@ -3521,16 +3560,8 @@
     }
    },
    "zona": "A linha separa as duas equipas apuradas para a 2.ª fase das que seguem para a Taça Nacional.",
-   "aviso": "Conhecem-se os 36 resultados. 7 marcadores saíram das contas da tabela, sem notícia direta.",
-   "notas": {
-    "ACV": "Segue para a Taça Nacional Feminina Sub-19.",
-    "NAV": "Segue para a Taça Nacional Feminina Sub-19: o primeiro jogo conhecido é com o Bairro do Valongo, a 31 de janeiro.",
-    "ACA": "Segue para a Taça Nacional Feminina Sub-19.",
-    "JUV": "Segue para a Taça Nacional Feminina Sub-19.",
-    "UNI": "Segue para a Taça Nacional Feminina Sub-19.",
-    "CAD": "Segue para a Taça Nacional Feminina Sub-19.",
-    "NEG": "Segue para a Taça Nacional Feminina Sub-19."
-   },
+   "aviso": "Conhecem-se os 36 resultados. 1 marcador saiu das contas da tabela, sem notícia direta.",
+   "notas": {},
    "tecnica": {
     "TON": [
      [
@@ -3793,8 +3824,7 @@
      "golos": [
       7,
       2
-     ],
-     "ded": true
+     ]
     },
     {
      "j": 4,
@@ -3804,8 +3834,7 @@
      "golos": [
       0,
       3
-     ],
-     "ded": true
+     ]
     },
     {
      "j": 5,
@@ -3865,8 +3894,7 @@
      "golos": [
       0,
       8
-     ],
-     "ded": true
+     ]
     },
     {
      "j": 6,
@@ -3886,8 +3914,7 @@
      "golos": [
       2,
       2
-     ],
-     "ded": true
+     ]
     },
     {
      "j": 7,
@@ -4108,14 +4135,9 @@
     }
    },
    "zona": "A linha separa as três equipas apuradas para a 2.ª fase das que seguem para a Taça Nacional.",
-   "aviso": "Conhecem-se os 36 resultados. 8 marcadores saíram das contas da tabela, sem notícia direta.",
+   "aviso": "Conhecem-se os 36 resultados. 4 marcadores saíram das contas da tabela, sem notícia direta.",
    "notas": {
-    "BVA": "Segue para a Taça Nacional Feminina Sub-19: o primeiro jogo conhecido é com a Naval 1893, a 31 de janeiro.",
-    "VGF": "Segue para a Taça Nacional Feminina Sub-19.",
-    "CDE": "Segue para a Taça Nacional Feminina Sub-19.",
-    "ALM": "Segue para a Taça Nacional Feminina Sub-19.",
-    "ILH": "Segue para a Taça Nacional Feminina Sub-19.",
-    "ADF": "Segue para a Taça Nacional Feminina Sub-19."
+    "CDE": "A Taça Nacional Feminina Sub-19 foi anunciada com 45 clubes, mas o CAD Entroncamento não aparece no calendário conhecido. Por confirmar."
    },
    "tecnica": {}
   },
@@ -4273,8 +4295,7 @@
      "golos": [
       0,
       5
-     ],
-     "ded": true
+     ]
     },
     {
      "j": 3,
@@ -4284,8 +4305,7 @@
      "golos": [
       1,
       1
-     ],
-     "ded": true
+     ]
     },
     {
      "j": 4,
@@ -4346,8 +4366,7 @@
      "golos": [
       1,
       10
-     ],
-     "ded": true
+     ]
     },
     {
      "j": 6,
@@ -4427,8 +4446,7 @@
      "golos": [
       15,
       0
-     ],
-     "ded": true
+     ]
     },
     {
      "j": 8,
@@ -4569,14 +4587,9 @@
     }
    },
    "zona": "A linha separa as duas equipas apuradas para a 2.ª fase das que seguem para a Taça Nacional.",
-   "aviso": "O Calipolense desistiu, por isso cada equipa fez sete jogos. Conhecem-se os 28 resultados: 21 têm notícia direta e 7 saíram das contas da tabela, onde só havia uma solução possível.",
+   "aviso": "Conhecem-se os 28 resultados. 3 marcadores saíram das contas da tabela, sem notícia direta.",
    "notas": {
-    "XAV": "Segue para a Taça Nacional Feminina Sub-19.",
-    "REAL": "Segue para a Taça Nacional Feminina Sub-19.",
-    "LPS": "Segue para a Taça Nacional Feminina Sub-19: o primeiro jogo conhecido é com o Sintrense, em casa, a 9 de janeiro.",
-    "SIN": "Segue para a Taça Nacional Feminina Sub-19: o primeiro jogo conhecido é com o Leões Porto Salvo, fora, a 9 de janeiro. O jogo com o Casa Pia aparece com 7–0 na FPF e com 4–0 noutra fonte; ficou o da FPF, que bate com a tabela.",
-    "SMC": "Segue para a Taça Nacional Feminina Sub-19.",
-    "NGR": "Segue para a Taça Nacional Feminina Sub-19."
+    "SIN": "O jogo com o Casa Pia aparece com 7–0 na FPF e com 4–0 noutra fonte; ficou o da FPF, que bate com a tabela."
    },
    "tecnica": {}
   },
@@ -5120,17 +5133,8 @@
     }
    },
    "zona": "A linha separa as duas equipas apuradas para a 2.ª fase das que seguem para a Taça Nacional.",
-   "aviso": "",
-   "notas": {
-    "EST": "Segue para a Taça Nacional Feminina Sub-19.",
-    "BEJ": "Segue para a Taça Nacional Feminina Sub-19: o primeiro jogo conhecido é com o Seixal 1925, em casa, a 9 de janeiro.",
-    "SEI": "Segue para a Taça Nacional Feminina Sub-19: o primeiro jogo conhecido é com o CD Beja, fora, a 9 de janeiro.",
-    "ARM": "Segue para a Taça Nacional Feminina Sub-19. O Amora anunciou um 5–0 aos Armacenenses, que não bate com os golos sofridos na tabela; o marcador fica por confirmar.",
-    "GUI": "Segue para a Taça Nacional Feminina Sub-19.",
-    "ESA": "Segue para a Taça Nacional Feminina Sub-19.",
-    "MOI": "Segue para a Taça Nacional Feminina Sub-19.",
-    "AMO": "O Amora anunciou um 5–0 aos Armacenenses, que não bate com os golos sofridos na tabela; o marcador fica por confirmar."
-   },
+   "aviso": "Conhecem-se os 36 resultados.",
+   "notas": {},
    "tecnica": {
     "GUI": [
      [
@@ -5355,6 +5359,16 @@
     2
    ],
    [
+    "2026-12-19",
+    "BEM",
+    "LXS",
+    [
+     3,
+     1
+    ],
+    3
+   ],
+   [
     "2026-12-20",
     "BRAB",
     "RIO",
@@ -5389,6 +5403,20 @@
     4
    ],
    [
+    "2027-01-03",
+    "RIO",
+    "ALBB",
+    null,
+    4
+   ],
+   [
+    "2027-01-03",
+    "BRAB",
+    "BEM",
+    null,
+    4
+   ],
+   [
     "2027-01-23",
     "VAL",
     "HER",
@@ -5410,6 +5438,20 @@
     5
    ],
    [
+    "2027-01-09",
+    "BEM",
+    "VSCB",
+    null,
+    5
+   ],
+   [
+    "2027-01-09",
+    "ALBB",
+    "BRAB",
+    null,
+    5
+   ],
+   [
     "2027-01-16",
     "VAL",
     "VSCB",
@@ -5420,6 +5462,20 @@
     "2027-01-16",
     "BRAB",
     "HER",
+    null,
+    6
+   ],
+   [
+    "2027-01-16",
+    "ALBB",
+    "BEM",
+    null,
+    6
+   ],
+   [
+    "2027-01-16",
+    "RIO",
+    "LXS",
     null,
     6
    ],
@@ -5438,6 +5494,20 @@
     7
    ],
    [
+    "2027-01-31",
+    "LXS",
+    "BRAB",
+    null,
+    7
+   ],
+   [
+    "2027-01-31",
+    "VSCB",
+    "RIO",
+    null,
+    7
+   ],
+   [
     "2027-02-13",
     "VAL",
     "RIO",
@@ -5452,6 +5522,20 @@
     8
    ],
    [
+    "2027-02-13",
+    "VSCB",
+    "BRAB",
+    null,
+    8
+   ],
+   [
+    "2027-02-13",
+    "LXS",
+    "ALBB",
+    null,
+    8
+   ],
+   [
     "2027-02-20",
     "BRAB",
     "VAL",
@@ -5462,6 +5546,20 @@
     "2027-02-20",
     "HER",
     "LXS",
+    null,
+    9
+   ],
+   [
+    "2027-02-20",
+    "RIO",
+    "BEM",
+    null,
+    9
+   ],
+   [
+    "2027-02-20",
+    "ALBB",
+    "VSCB",
     null,
     9
    ],
@@ -5483,9 +5581,44 @@
     10
    ],
    [
+    "2027-03-07",
+    "RIO",
+    "BRAB",
+    null,
+    10
+   ],
+   [
+    "2027-03-07",
+    "LXS",
+    "BEM",
+    null,
+    10
+   ],
+   [
     "2027-03-13",
     "HER",
     "VAL",
+    null,
+    11
+   ],
+   [
+    "2027-03-13",
+    "LXS",
+    "VSCB",
+    null,
+    11
+   ],
+   [
+    "2027-03-13",
+    "BEM",
+    "BRAB",
+    null,
+    11
+   ],
+   [
+    "2027-03-13",
+    "ALBB",
+    "RIO",
     null,
     11
    ],
@@ -5504,6 +5637,20 @@
     12
    ],
    [
+    "2027-04-03",
+    "BRAB",
+    "ALBB",
+    null,
+    12
+   ],
+   [
+    "2027-04-03",
+    "VSCB",
+    "BEM",
+    null,
+    12
+   ],
+   [
     "2027-04-10",
     "VSCB",
     "VAL",
@@ -5518,6 +5665,20 @@
     13
    ],
    [
+    "2027-04-10",
+    "BEM",
+    "ALBB",
+    null,
+    13
+   ],
+   [
+    "2027-04-10",
+    "LXS",
+    "RIO",
+    null,
+    13
+   ],
+   [
     "2027-05-01",
     "VAL",
     "BEM",
@@ -5528,6 +5689,20 @@
     "2027-05-01",
     "ALBB",
     "HER",
+    null,
+    14
+   ],
+   [
+    "2027-05-01",
+    "RIO",
+    "VSCB",
+    null,
+    14
+   ],
+   [
+    "2027-05-01",
+    "BRAB",
+    "LXS",
     null,
     14
    ]
@@ -5564,6 +5739,13 @@
     1
    ],
    [
+    "2027-01-23",
+    "AMO",
+    "FER",
+    null,
+    1
+   ],
+   [
     "2026-12-12",
     "TON",
     "AMO",
@@ -5577,7 +5759,10 @@
     "2026-12-12",
     "OUR",
     "CPI",
-    null,
+    [
+     3,
+     3
+    ],
     2
    ],
    [
@@ -5631,6 +5816,16 @@
     3
    ],
    [
+    "2026-12-19",
+    "AMO",
+    "CPI",
+    [
+     3,
+     0
+    ],
+    3
+   ],
+   [
     "2027-01-03",
     "CPI",
     "CCM",
@@ -5641,6 +5836,20 @@
     "2027-01-03",
     "TON",
     "ALV",
+    null,
+    4
+   ],
+   [
+    "2027-01-03",
+    "AMO",
+    "OUR",
+    null,
+    4
+   ],
+   [
+    "2027-01-03",
+    "FER",
+    "VID",
     null,
     4
    ],
@@ -5666,6 +5875,13 @@
     5
    ],
    [
+    "2027-01-09",
+    "OUR",
+    "FER",
+    null,
+    5
+   ],
+   [
     "2027-01-16",
     "CPI",
     "VID",
@@ -5676,6 +5892,20 @@
     "2027-01-16",
     "CCM",
     "OUR",
+    null,
+    6
+   ],
+   [
+    "2027-01-16",
+    "AMO",
+    "ALV",
+    null,
+    6
+   ],
+   [
+    "2027-01-16",
+    "TON",
+    "FER",
     null,
     6
    ],
@@ -5694,6 +5924,20 @@
     7
    ],
    [
+    "2027-01-31",
+    "VID",
+    "AMO",
+    null,
+    7
+   ],
+   [
+    "2027-01-31",
+    "OUR",
+    "TON",
+    null,
+    7
+   ],
+   [
     "2027-02-13",
     "TON",
     "CPI",
@@ -5708,9 +5952,44 @@
     8
    ],
    [
+    "2027-02-13",
+    "FER",
+    "AMO",
+    null,
+    8
+   ],
+   [
+    "2027-02-13",
+    "OUR",
+    "ALV",
+    null,
+    8
+   ],
+   [
     "2027-02-20",
     "CCM",
     "FER",
+    null,
+    9
+   ],
+   [
+    "2027-02-20",
+    "ALV",
+    "VID",
+    null,
+    9
+   ],
+   [
+    "2027-02-20",
+    "CPI",
+    "OUR",
+    null,
+    9
+   ],
+   [
+    "2027-02-20",
+    "AMO",
+    "TON",
     null,
     9
    ],
@@ -5729,9 +6008,44 @@
     10
    ],
    [
+    "2027-03-07",
+    "FER",
+    "ALV",
+    null,
+    10
+   ],
+   [
+    "2027-03-07",
+    "VID",
+    "OUR",
+    null,
+    10
+   ],
+   [
     "2027-03-13",
     "CCM",
     "CPI",
+    null,
+    11
+   ],
+   [
+    "2027-03-13",
+    "OUR",
+    "AMO",
+    null,
+    11
+   ],
+   [
+    "2027-03-13",
+    "ALV",
+    "TON",
+    null,
+    11
+   ],
+   [
+    "2027-03-13",
+    "VID",
+    "FER",
     null,
     11
    ],
@@ -5750,6 +6064,20 @@
     12
    ],
    [
+    "2027-04-03",
+    "TON",
+    "VID",
+    null,
+    12
+   ],
+   [
+    "2027-04-03",
+    "FER",
+    "OUR",
+    null,
+    12
+   ],
+   [
     "2027-04-10",
     "VID",
     "CPI",
@@ -5760,6 +6088,20 @@
     "2027-04-10",
     "OUR",
     "CCM",
+    null,
+    13
+   ],
+   [
+    "2027-04-10",
+    "FER",
+    "TON",
+    null,
+    13
+   ],
+   [
+    "2027-04-10",
+    "ALV",
+    "AMO",
     null,
     13
    ],
@@ -5776,7 +6118,1096 @@
     "ALV",
     null,
     14
+   ],
+   [
+    "2027-05-01",
+    "TON",
+    "OUR",
+    null,
+    14
+   ],
+   [
+    "2027-05-01",
+    "AMO",
+    "VID",
+    null,
+    14
    ]
   ]
+ },
+ "taca": {
+  "id": "f29-taca",
+  "nome": "Taça Nacional",
+  "inicio": "2027-01-09",
+  "series": [
+   {
+    "nome": "Série A",
+    "equipas": [
+     "OL2",
+     "FIN",
+     "FAMB",
+     "GIL",
+     "MIR",
+     "RON",
+     "SRO",
+     "AGN"
+    ],
+    "jogos": [
+     [
+      "2027-01-09",
+      "AGN",
+      "OL2",
+      null,
+      1
+     ],
+     [
+      "2027-01-09",
+      "FAMB",
+      "SRO",
+      null,
+      1
+     ],
+     [
+      "2027-01-09",
+      "FIN",
+      "MIR",
+      null,
+      1
+     ],
+     [
+      "2027-01-09",
+      "GIL",
+      "RON",
+      null,
+      1
+     ],
+     [
+      "2027-01-16",
+      "MIR",
+      "GIL",
+      null,
+      2
+     ],
+     [
+      "2027-01-16",
+      "OL2",
+      "FAMB",
+      null,
+      2
+     ],
+     [
+      "2027-01-16",
+      "RON",
+      "AGN",
+      null,
+      2
+     ],
+     [
+      "2027-01-16",
+      "SRO",
+      "FIN",
+      null,
+      2
+     ],
+     [
+      "2027-01-31",
+      "AGN",
+      "FAMB",
+      null,
+      3
+     ],
+     [
+      "2027-01-31",
+      "FIN",
+      "OL2",
+      null,
+      3
+     ],
+     [
+      "2027-01-31",
+      "GIL",
+      "SRO",
+      null,
+      3
+     ],
+     [
+      "2027-01-31",
+      "RON",
+      "MIR",
+      null,
+      3
+     ],
+     [
+      "2027-02-13",
+      "FAMB",
+      "FIN",
+      null,
+      4
+     ],
+     [
+      "2027-02-13",
+      "MIR",
+      "AGN",
+      null,
+      4
+     ],
+     [
+      "2027-02-13",
+      "OL2",
+      "GIL",
+      null,
+      4
+     ],
+     [
+      "2027-02-13",
+      "SRO",
+      "RON",
+      null,
+      4
+     ],
+     [
+      "2027-02-20",
+      "AGN",
+      "FIN",
+      null,
+      5
+     ],
+     [
+      "2027-02-20",
+      "GIL",
+      "FAMB",
+      null,
+      5
+     ],
+     [
+      "2027-02-20",
+      "MIR",
+      "SRO",
+      null,
+      5
+     ],
+     [
+      "2027-02-20",
+      "RON",
+      "OL2",
+      null,
+      5
+     ],
+     [
+      "2027-03-07",
+      "AGN",
+      "SRO",
+      null,
+      6
+     ],
+     [
+      "2027-03-07",
+      "FAMB",
+      "RON",
+      null,
+      6
+     ],
+     [
+      "2027-03-07",
+      "FIN",
+      "GIL",
+      null,
+      6
+     ],
+     [
+      "2027-03-07",
+      "OL2",
+      "MIR",
+      null,
+      6
+     ],
+     [
+      "2027-03-20",
+      "GIL",
+      "AGN",
+      null,
+      7
+     ],
+     [
+      "2027-03-20",
+      "MIR",
+      "FAMB",
+      null,
+      7
+     ],
+     [
+      "2027-03-20",
+      "RON",
+      "FIN",
+      null,
+      7
+     ],
+     [
+      "2027-03-20",
+      "SRO",
+      "OL2",
+      null,
+      7
+     ]
+    ]
+   },
+   {
+    "nome": "Série B",
+    "equipas": [
+     "ALN",
+     "ALF",
+     "ARG",
+     "BOA",
+     "ERM",
+     "PAC",
+     "TER",
+     "NOG"
+    ],
+    "jogos": [
+     [
+      "2027-01-09",
+      "ALF",
+      "NOG",
+      null,
+      1
+     ],
+     [
+      "2027-01-09",
+      "ALN",
+      "TER",
+      null,
+      1
+     ],
+     [
+      "2027-01-09",
+      "ARG",
+      "BOA",
+      null,
+      1
+     ],
+     [
+      "2027-01-09",
+      "ERM",
+      "PAC",
+      null,
+      1
+     ],
+     [
+      "2027-01-16",
+      "BOA",
+      "ERM",
+      null,
+      2
+     ],
+     [
+      "2027-01-16",
+      "NOG",
+      "ARG",
+      null,
+      2
+     ],
+     [
+      "2027-01-16",
+      "PAC",
+      "ALN",
+      null,
+      2
+     ],
+     [
+      "2027-01-16",
+      "TER",
+      "ALF",
+      null,
+      2
+     ],
+     [
+      "2027-01-31",
+      "ALF",
+      "PAC",
+      null,
+      3
+     ],
+     [
+      "2027-01-31",
+      "ARG",
+      "TER",
+      null,
+      3
+     ],
+     [
+      "2027-01-31",
+      "BOA",
+      "NOG",
+      null,
+      3
+     ],
+     [
+      "2027-01-31",
+      "ERM",
+      "ALN",
+      null,
+      3
+     ],
+     [
+      "2027-02-13",
+      "ALN",
+      "ALF",
+      null,
+      4
+     ],
+     [
+      "2027-02-13",
+      "NOG",
+      "ERM",
+      null,
+      4
+     ],
+     [
+      "2027-02-13",
+      "PAC",
+      "ARG",
+      null,
+      4
+     ],
+     [
+      "2027-02-13",
+      "TER",
+      "BOA",
+      null,
+      4
+     ],
+     [
+      "2027-02-20",
+      "ARG",
+      "ALN",
+      null,
+      5
+     ],
+     [
+      "2027-02-20",
+      "BOA",
+      "PAC",
+      null,
+      5
+     ],
+     [
+      "2027-02-20",
+      "ERM",
+      "ALF",
+      null,
+      5
+     ],
+     [
+      "2027-02-20",
+      "NOG",
+      "TER",
+      null,
+      5
+     ],
+     [
+      "2027-03-07",
+      "ALF",
+      "ARG",
+      null,
+      6
+     ],
+     [
+      "2027-03-07",
+      "ALN",
+      "BOA",
+      null,
+      6
+     ],
+     [
+      "2027-03-07",
+      "ERM",
+      "TER",
+      null,
+      6
+     ],
+     [
+      "2027-03-07",
+      "PAC",
+      "NOG",
+      null,
+      6
+     ],
+     [
+      "2027-03-20",
+      "ARG",
+      "ERM",
+      null,
+      7
+     ],
+     [
+      "2027-03-20",
+      "BOA",
+      "ALF",
+      null,
+      7
+     ],
+     [
+      "2027-03-20",
+      "NOG",
+      "ALN",
+      null,
+      7
+     ],
+     [
+      "2027-03-20",
+      "TER",
+      "PAC",
+      null,
+      7
+     ]
+    ]
+   },
+   {
+    "nome": "Série C",
+    "equipas": [
+     "ACV",
+     "CAD",
+     "JUV",
+     "NEG",
+     "SAM",
+     "SAJ",
+     "OLI"
+    ],
+    "jogos": [
+     [
+      "2027-01-09",
+      "ACV",
+      "NEG",
+      null,
+      1
+     ],
+     [
+      "2027-01-09",
+      "CAD",
+      "SAM",
+      null,
+      1
+     ],
+     [
+      "2027-01-09",
+      "OLI",
+      "SAJ",
+      null,
+      1
+     ],
+     [
+      "2027-01-16",
+      "JUV",
+      "ACV",
+      null,
+      2
+     ],
+     [
+      "2027-01-16",
+      "NEG",
+      "CAD",
+      null,
+      2
+     ],
+     [
+      "2027-01-16",
+      "SAM",
+      "OLI",
+      null,
+      2
+     ],
+     [
+      "2027-01-31",
+      "CAD",
+      "JUV",
+      null,
+      3
+     ],
+     [
+      "2027-01-31",
+      "OLI",
+      "NEG",
+      null,
+      3
+     ],
+     [
+      "2027-01-31",
+      "SAJ",
+      "SAM",
+      null,
+      3
+     ],
+     [
+      "2027-02-13",
+      "ACV",
+      "CAD",
+      null,
+      4
+     ],
+     [
+      "2027-02-13",
+      "JUV",
+      "OLI",
+      null,
+      4
+     ],
+     [
+      "2027-02-13",
+      "NEG",
+      "SAJ",
+      null,
+      4
+     ],
+     [
+      "2027-02-20",
+      "OLI",
+      "ACV",
+      null,
+      5
+     ],
+     [
+      "2027-02-20",
+      "SAJ",
+      "JUV",
+      null,
+      5
+     ],
+     [
+      "2027-02-20",
+      "SAM",
+      "NEG",
+      null,
+      5
+     ],
+     [
+      "2027-03-07",
+      "ACV",
+      "SAJ",
+      null,
+      6
+     ],
+     [
+      "2027-03-07",
+      "CAD",
+      "OLI",
+      null,
+      6
+     ],
+     [
+      "2027-03-07",
+      "JUV",
+      "SAM",
+      null,
+      6
+     ],
+     [
+      "2027-03-20",
+      "NEG",
+      "JUV",
+      null,
+      7
+     ],
+     [
+      "2027-03-20",
+      "SAJ",
+      "CAD",
+      null,
+      7
+     ],
+     [
+      "2027-03-20",
+      "SAM",
+      "ACV",
+      null,
+      7
+     ]
+    ]
+   },
+   {
+    "nome": "Série D",
+    "equipas": [
+     "ADF",
+     "ACA",
+     "BVA",
+     "ILH",
+     "NAV",
+     "UNI",
+     "VGF"
+    ],
+    "jogos": [
+     [
+      "2027-01-09",
+      "ADF",
+      "UNI",
+      null,
+      1
+     ],
+     [
+      "2027-01-09",
+      "NAV",
+      "ILH",
+      null,
+      1
+     ],
+     [
+      "2027-01-09",
+      "VGF",
+      "ACA",
+      null,
+      1
+     ],
+     [
+      "2027-01-16",
+      "BVA",
+      "ADF",
+      null,
+      2
+     ],
+     [
+      "2027-01-16",
+      "ILH",
+      "VGF",
+      null,
+      2
+     ],
+     [
+      "2027-01-16",
+      "UNI",
+      "NAV",
+      null,
+      2
+     ],
+     [
+      "2027-01-31",
+      "ACA",
+      "ILH",
+      null,
+      3
+     ],
+     [
+      "2027-01-31",
+      "NAV",
+      "BVA",
+      null,
+      3
+     ],
+     [
+      "2027-01-31",
+      "VGF",
+      "UNI",
+      null,
+      3
+     ],
+     [
+      "2027-02-13",
+      "ADF",
+      "NAV",
+      null,
+      4
+     ],
+     [
+      "2027-02-13",
+      "BVA",
+      "VGF",
+      null,
+      4
+     ],
+     [
+      "2027-02-13",
+      "UNI",
+      "ACA",
+      null,
+      4
+     ],
+     [
+      "2027-02-20",
+      "ACA",
+      "BVA",
+      null,
+      5
+     ],
+     [
+      "2027-02-20",
+      "ILH",
+      "UNI",
+      null,
+      5
+     ],
+     [
+      "2027-02-20",
+      "VGF",
+      "ADF",
+      null,
+      5
+     ],
+     [
+      "2027-03-07",
+      "ADF",
+      "ACA",
+      null,
+      6
+     ],
+     [
+      "2027-03-07",
+      "BVA",
+      "ILH",
+      null,
+      6
+     ],
+     [
+      "2027-03-07",
+      "NAV",
+      "VGF",
+      null,
+      6
+     ],
+     [
+      "2027-03-20",
+      "ACA",
+      "NAV",
+      null,
+      7
+     ],
+     [
+      "2027-03-20",
+      "ILH",
+      "ADF",
+      null,
+      7
+     ],
+     [
+      "2027-03-20",
+      "UNI",
+      "BVA",
+      null,
+      7
+     ]
+    ]
+   },
+   {
+    "nome": "Série E",
+    "equipas": [
+     "LPS",
+     "NGR",
+     "REAL",
+     "SMC",
+     "SIN",
+     "ALM",
+     "XAV"
+    ],
+    "jogos": [
+     [
+      "2027-01-09",
+      "ALM",
+      "SMC",
+      null,
+      1
+     ],
+     [
+      "2027-01-09",
+      "LPS",
+      "SIN",
+      null,
+      1
+     ],
+     [
+      "2027-01-09",
+      "REAL",
+      "XAV",
+      null,
+      1
+     ],
+     [
+      "2027-01-16",
+      "NGR",
+      "REAL",
+      null,
+      2
+     ],
+     [
+      "2027-01-16",
+      "SMC",
+      "LPS",
+      null,
+      2
+     ],
+     [
+      "2027-01-16",
+      "XAV",
+      "ALM",
+      null,
+      2
+     ],
+     [
+      "2027-01-31",
+      "ALM",
+      "NGR",
+      null,
+      3
+     ],
+     [
+      "2027-01-31",
+      "LPS",
+      "XAV",
+      null,
+      3
+     ],
+     [
+      "2027-01-31",
+      "SIN",
+      "SMC",
+      null,
+      3
+     ],
+     [
+      "2027-02-13",
+      "NGR",
+      "LPS",
+      null,
+      4
+     ],
+     [
+      "2027-02-13",
+      "REAL",
+      "ALM",
+      null,
+      4
+     ],
+     [
+      "2027-02-13",
+      "XAV",
+      "SIN",
+      null,
+      4
+     ],
+     [
+      "2027-02-20",
+      "LPS",
+      "REAL",
+      null,
+      5
+     ],
+     [
+      "2027-02-20",
+      "SIN",
+      "NGR",
+      null,
+      5
+     ],
+     [
+      "2027-02-20",
+      "SMC",
+      "XAV",
+      null,
+      5
+     ],
+     [
+      "2027-03-07",
+      "ALM",
+      "LPS",
+      null,
+      6
+     ],
+     [
+      "2027-03-07",
+      "NGR",
+      "SMC",
+      null,
+      6
+     ],
+     [
+      "2027-03-07",
+      "REAL",
+      "SIN",
+      null,
+      6
+     ],
+     [
+      "2027-03-20",
+      "SIN",
+      "ALM",
+      null,
+      7
+     ],
+     [
+      "2027-03-20",
+      "SMC",
+      "REAL",
+      null,
+      7
+     ],
+     [
+      "2027-03-20",
+      "XAV",
+      "NGR",
+      null,
+      7
+     ]
+    ],
+    "nota": " A prova foi anunciada com 45 clubes e o calendário conhecido tem 44: falta o CAD Entroncamento, por confirmar."
+   },
+   {
+    "nome": "Série F",
+    "equipas": [
+     "ARM",
+     "BEJ",
+     "EST",
+     "ESA",
+     "GUI",
+     "MOI",
+     "SEI"
+    ],
+    "jogos": [
+     [
+      "2027-01-09",
+      "BEJ",
+      "SEI",
+      null,
+      1
+     ],
+     [
+      "2027-01-09",
+      "ESA",
+      "ARM",
+      null,
+      1
+     ],
+     [
+      "2027-01-09",
+      "EST",
+      "MOI",
+      null,
+      1
+     ],
+     [
+      "2027-01-16",
+      "ARM",
+      "BEJ",
+      null,
+      2
+     ],
+     [
+      "2027-01-16",
+      "GUI",
+      "ESA",
+      null,
+      2
+     ],
+     [
+      "2027-01-16",
+      "SEI",
+      "EST",
+      null,
+      2
+     ],
+     [
+      "2027-01-31",
+      "BEJ",
+      "GUI",
+      null,
+      3
+     ],
+     [
+      "2027-01-31",
+      "EST",
+      "ARM",
+      null,
+      3
+     ],
+     [
+      "2027-01-31",
+      "MOI",
+      "SEI",
+      null,
+      3
+     ],
+     [
+      "2027-02-13",
+      "ARM",
+      "MOI",
+      null,
+      4
+     ],
+     [
+      "2027-02-13",
+      "ESA",
+      "BEJ",
+      null,
+      4
+     ],
+     [
+      "2027-02-13",
+      "GUI",
+      "EST",
+      null,
+      4
+     ],
+     [
+      "2027-02-20",
+      "EST",
+      "ESA",
+      null,
+      5
+     ],
+     [
+      "2027-02-20",
+      "MOI",
+      "GUI",
+      null,
+      5
+     ],
+     [
+      "2027-02-20",
+      "SEI",
+      "ARM",
+      null,
+      5
+     ],
+     [
+      "2027-03-07",
+      "BEJ",
+      "EST",
+      null,
+      6
+     ],
+     [
+      "2027-03-07",
+      "ESA",
+      "MOI",
+      null,
+      6
+     ],
+     [
+      "2027-03-07",
+      "GUI",
+      "SEI",
+      null,
+      6
+     ],
+     [
+      "2027-03-20",
+      "ARM",
+      "GUI",
+      null,
+      7
+     ],
+     [
+      "2027-03-20",
+      "MOI",
+      "BEJ",
+      null,
+      7
+     ],
+     [
+      "2027-03-20",
+      "SEI",
+      "ESA",
+      null,
+      7
+     ]
+    ]
+   }
+  ],
+  "texto": "A primeira fase joga-se a uma volta, em sete jornadas, de 9 de janeiro a 20 de março. Passam à fase seguinte os vencedores das seis séries e os dois melhores segundos, num total de oito equipas."
  }
 }
