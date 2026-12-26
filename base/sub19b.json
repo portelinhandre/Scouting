@@ -4740,6 +4740,61 @@
      "Treinador de guarda-redes"
     ]
    ]
+  },
+  "ATL": {
+   "l": [
+    [
+     "Pedro Cruz",
+     "Treinador"
+    ],
+    [
+     "David Roxo",
+     "Treinador-adjunto"
+    ],
+    [
+     "Hugo Belchior",
+     "Treinador-adjunto"
+    ],
+    [
+     "João Costa",
+     "Treinador de guarda-redes"
+    ],
+    [
+     "Tiago Rosário",
+     "Preparador físico"
+    ],
+    [
+     "Francisco Freire",
+     "Analista"
+    ]
+   ],
+   "f": "atleticocp.pt, época 2026/27"
+  },
+  "LDC": {
+   "l": [
+    [
+     "Pedro Mendes",
+     "Treinador"
+    ],
+    [
+     "Filipe",
+     "Treinador-adjunto"
+    ],
+    [
+     "Marcos Pereira",
+     "Treinador-adjunto"
+    ]
+   ],
+   "f": "louletano.pt, época 2026/27"
+  },
+  "ACA": {
+   "l": [
+    [
+     "Pedro Pereira",
+     "Treinador"
+    ]
+   ],
+   "f": "Academia Briosa XXI, 24 de setembro de 2026"
   }
  }
 }

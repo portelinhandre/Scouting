@@ -757,8 +757,8 @@
    "notas": {
     "TOR": "O 1–1 com o SC Braga (9.ª jornada) vem de uma só fonte.",
     "BRA": "O 1–1 com o Torreense (9.ª jornada) vem de uma só fonte.",
-    "RAC": "Falta o resultado com o Marítimo.",
-    "MAR": "Falta o resultado com o Racing Power.",
+    "RAC": "Do Racing Power–Marítimo (9.ª jornada) só se conhece o 1–0 ao intervalo; falta o resultado final.",
+    "MAR": "Do Racing Power–Marítimo (9.ª jornada) só se conhece o 1–0 ao intervalo; falta o resultado final.",
     "ALB": "O jogo com o Vitória SC foi adiado para 3 de janeiro.",
     "VSC": "O jogo com o Albergaria foi adiado para 3 de janeiro."
    },
@@ -4981,7 +4981,22 @@
     "MOI": "Segue para a Taça Nacional Feminina Sub-19. Os 76 golos sofridos saem das contas da série; a leitura da tabela não trazia esse número.",
     "AMO": "O Amora anunciou um 5–0 aos Armacenenses, que não bate com os golos sofridos na tabela; o marcador fica por confirmar."
    },
-   "tecnica": {}
+   "tecnica": {
+    "GUI": [
+     [
+      "Veríssimo",
+      "Treinador"
+     ],
+     [
+      "Sérgio",
+      "Treinador-adjunto"
+     ],
+     [
+      "Alice",
+      "Fisioterapeuta"
+     ]
+    ]
+   }
   }
  ],
  "fase": {
@@ -5271,6 +5286,13 @@
      0,
      5
     ],
+    3
+   ],
+   [
+    "2026-12-19",
+    "OUR",
+    "VID",
+    null,
     3
    ],
    [
