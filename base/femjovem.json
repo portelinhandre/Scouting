@@ -2513,16 +2513,21 @@
      "data": "2026-09-26",
      "casa": "ARG",
      "fora": "TER",
-     "golos": null,
-     "des": "E"
+     "golos": [
+      2,
+      2
+     ]
     },
     {
      "j": 1,
      "data": "2026-09-26",
      "casa": "SAJ",
      "fora": "OLI",
-     "golos": null,
-     "des": "E"
+     "golos": [
+      1,
+      1
+     ],
+     "ded": true
     },
     {
      "j": 2,
@@ -2560,8 +2565,10 @@
      "data": "2026-10-03",
      "casa": "TER",
      "fora": "BOA",
-     "golos": null,
-     "des": "D"
+     "golos": [
+      1,
+      13
+     ]
     },
     {
      "j": 3,
@@ -2598,8 +2605,10 @@
      "data": "2026-10-11",
      "casa": "SAJ",
      "fora": "TER",
-     "golos": null,
-     "des": "V"
+     "golos": [
+      3,
+      2
+     ]
     },
     {
      "j": 4,
@@ -2636,8 +2645,11 @@
      "data": "2026-10-17",
      "casa": "ARG",
      "fora": "BOA",
-     "golos": null,
-     "des": "D"
+     "golos": [
+      2,
+      5
+     ],
+     "ded": true
     },
     {
      "j": 5,
@@ -2704,16 +2716,21 @@
      "data": "2026-10-31",
      "casa": "BOA",
      "fora": "SAJ",
-     "golos": null,
-     "des": "V"
+     "golos": [
+      7,
+      0
+     ],
+     "ded": true
     },
     {
      "j": 6,
      "data": "2026-10-31",
      "casa": "TER",
      "fora": "OLI",
-     "golos": null,
-     "des": "D"
+     "golos": [
+      2,
+      4
+     ]
     },
     {
      "j": 7,
@@ -2934,7 +2951,7 @@
     }
    },
    "zona": "A linha separa as três equipas apuradas para a 2.ª fase das que seguem para a Taça Nacional.",
-   "aviso": "Conhecem-se 29 dos 36 resultados; de mais 7 sabe-se quem ganhou ou se houve empate, mas falta o marcador. 1 marcadores saíram das contas da tabela, sem notícia direta. O calendário e os desfechos sem marcador saem da grelha do sorteio e das contas da tabela.",
+   "aviso": "Conhecem-se os 36 resultados. 4 marcadores saíram das contas da tabela, sem notícia direta.",
    "notas": {
     "SAM": "Segue para a Taça Nacional Feminina Sub-19.",
     "BOA": "Segue para a Taça Nacional Feminina Sub-19.",
