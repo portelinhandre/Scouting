@@ -2493,8 +2493,10 @@
      "data": "2026-09-26",
      "casa": "SAM",
      "fora": "VAL",
-     "golos": null,
-     "des": "D"
+     "golos": [
+      0,
+      6
+     ]
     },
     {
      "j": 1,
@@ -2543,8 +2545,11 @@
      "data": "2026-10-03",
      "casa": "OLI",
      "fora": "SAM",
-     "golos": null,
-     "des": "D"
+     "golos": [
+      0,
+      2
+     ],
+     "ded": true
     },
     {
      "j": 2,
@@ -2569,8 +2574,10 @@
      "data": "2026-10-11",
      "casa": "VAL",
      "fora": "OLI",
-     "golos": null,
-     "des": "V"
+     "golos": [
+      7,
+      0
+     ]
     },
     {
      "j": 3,
@@ -2605,8 +2612,10 @@
      "data": "2026-10-17",
      "casa": "HER",
      "fora": "VAL",
-     "golos": null,
-     "des": "D"
+     "golos": [
+      0,
+      3
+     ]
     },
     {
      "j": 4,
@@ -2641,8 +2650,10 @@
      "data": "2026-10-24",
      "casa": "VAL",
      "fora": "TER",
-     "golos": null,
-     "des": "V"
+     "golos": [
+      11,
+      0
+     ]
     },
     {
      "j": 5,
@@ -2761,8 +2772,10 @@
      "data": "2026-11-14",
      "casa": "BOA",
      "fora": "VAL",
-     "golos": null,
-     "des": "D"
+     "golos": [
+      0,
+      3
+     ]
     },
     {
      "j": 8,
@@ -2913,7 +2926,7 @@
     }
    },
    "zona": "A linha separa as três equipas apuradas para a 2.ª fase das que seguem para a Taça Nacional.",
-   "aviso": "Conhecem-se 19 dos 36 resultados; de mais 17 sabe-se quem ganhou ou se houve empate, mas falta o marcador. O calendário e os desfechos sem marcador saem da grelha do sorteio e das contas da tabela.",
+   "aviso": "Conhecem-se 25 dos 36 resultados; de mais 11 sabe-se quem ganhou ou se houve empate, mas falta o marcador. 1 marcadores saíram das contas da tabela, sem notícia direta. O calendário e os desfechos sem marcador saem da grelha do sorteio e das contas da tabela.",
    "notas": {
     "SAM": "Segue para a Taça Nacional Feminina Sub-19.",
     "BOA": "Segue para a Taça Nacional Feminina Sub-19.",
@@ -5280,7 +5293,10 @@
     "2026-12-12",
     "VAL",
     "BRAB",
-    null,
+    [
+     0,
+     3
+    ],
     2
    ],
    [
@@ -5336,6 +5352,83 @@
     "LXS",
     null,
     4
+   ],
+   [
+    "2027-01-23",
+    "VAL",
+    "HER",
+    null,
+    4
+   ],
+   [
+    "2027-01-09",
+    "LXS",
+    "VAL",
+    null,
+    5
+   ],
+   [
+    "2027-01-16",
+    "VAL",
+    "VSCB",
+    null,
+    6
+   ],
+   [
+    "2027-01-31",
+    "BEM",
+    "VAL",
+    null,
+    7
+   ],
+   [
+    "2027-02-13",
+    "VAL",
+    "RIO",
+    null,
+    8
+   ],
+   [
+    "2027-02-20",
+    "BRAB",
+    "VAL",
+    null,
+    9
+   ],
+   [
+    "2027-03-07",
+    "VAL",
+    "ALBB",
+    null,
+    10
+   ],
+   [
+    "2027-03-13",
+    "HER",
+    "VAL",
+    null,
+    11
+   ],
+   [
+    "2027-04-03",
+    "VAL",
+    "LXS",
+    null,
+    12
+   ],
+   [
+    "2027-04-10",
+    "VSCB",
+    "VAL",
+    null,
+    13
+   ],
+   [
+    "2027-05-01",
+    "VAL",
+    "BEM",
+    null,
+    14
    ]
   ],
   "jm": [
