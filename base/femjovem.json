@@ -736,25 +736,30 @@
      "data": "2026-12-19",
      "casa": "RAC",
      "fora": "SLB",
-     "golos": null
+     "golos": [
+      1,
+      2
+     ]
     },
     {
      "j": 11,
      "data": "2026-12-19",
-     "casa": "TOR",
-     "fora": "ALB",
-     "golos": null
+     "casa": "ALB",
+     "fora": "TOR",
+     "golos": [
+      2,
+      5
+     ]
     }
    ],
    "zona": "A linha separa os seis primeiros, que jogam o apuramento de campeão, dos seis da manutenção e descida.",
-   "aviso": "Faltam três resultados (Racing Power–Marítimo, Racing Power–Benfica e Torreense–Albergaria) e o Albergaria–Vitória SC, adiado para 3 de janeiro. A tabela conta os 62 jogos com resultado; os seis apurados já estão decididos.",
+   "aviso": "Falta um resultado (Racing Power–Marítimo) e o Albergaria–Vitória SC, adiado para 3 de janeiro. A tabela conta os 64 jogos com resultado; os seis apurados já estão decididos.",
    "notas": {
-    "TOR": "O 1–1 com o SC Braga (9.ª jornada) vem de uma só fonte. Falta o resultado com o Albergaria.",
+    "TOR": "O 1–1 com o SC Braga (9.ª jornada) vem de uma só fonte.",
     "BRA": "O 1–1 com o Torreense (9.ª jornada) vem de uma só fonte.",
-    "SLB": "Falta o resultado com o Racing Power, da 11.ª jornada.",
-    "RAC": "Faltam os resultados com o Marítimo e o Benfica.",
+    "RAC": "Falta o resultado com o Marítimo.",
     "MAR": "Falta o resultado com o Racing Power.",
-    "ALB": "Falta o resultado com o Torreense, e o jogo com o Vitória SC foi adiado para 3 de janeiro.",
+    "ALB": "O jogo com o Vitória SC foi adiado para 3 de janeiro.",
     "VSC": "O jogo com o Albergaria foi adiado para 3 de janeiro."
    },
    "tecnica": {
@@ -1162,14 +1167,18 @@
      "data": "2026-12-06",
      "casa": "VAL",
      "fora": "BRA",
-     "golos": null
+     "golos": null,
+     "des": "D"
     },
     {
      "j": 9,
      "data": "2026-12-06",
      "casa": "FEI",
      "fora": "SCP",
-     "golos": null
+     "golos": [
+      0,
+      8
+     ]
     },
     {
      "j": null,
@@ -1192,11 +1201,14 @@
      ]
     },
     {
-     "j": null,
+     "j": 10,
      "data": "2026-12-20",
      "casa": "AMO",
      "fora": "TOR",
-     "golos": null
+     "golos": [
+      0,
+      2
+     ]
     },
     {
      "j": 10,
@@ -1856,7 +1868,26 @@
     "FIN": "Segue para a Taça Nacional Feminina Sub-19.",
     "OL2": "Segue para a Taça Nacional Feminina Sub-19."
    },
-   "tecnica": {}
+   "tecnica": {
+    "GIL": [
+     [
+      "Marco Araújo",
+      "Treinador"
+     ],
+     [
+      "Miguel Nogueira",
+      "Treinador-adjunto"
+     ],
+     [
+      "João Simões",
+      "Treinador-adjunto"
+     ],
+     [
+      "Anderson Calsing",
+      "Treinador de guarda-redes"
+     ]
+    ]
+   }
   },
   {
    "id": "f29b",
@@ -3763,8 +3794,10 @@
      "data": "2026-11-07",
      "casa": "VID",
      "fora": "ADF",
-     "golos": null,
-     "des": "V"
+     "golos": [
+      9,
+      0
+     ]
     },
     {
      "j": 7,
@@ -3946,7 +3979,7 @@
     }
    },
    "zona": "A linha separa as três equipas apuradas para a 2.ª fase das que seguem para a Taça Nacional.",
-   "aviso": "Conhecem-se 9 dos 36 resultados; de mais 23 sabe-se quem ganhou ou se houve empate, mas falta o marcador, e de 4 não se sabe o desfecho. O calendário e os desfechos sem marcador saem da grelha do sorteio e das contas da tabela.",
+   "aviso": "Conhecem-se 10 dos 36 resultados; de mais 22 sabe-se quem ganhou ou se houve empate, mas falta o marcador, e de 4 não se sabe o desfecho. O calendário e os desfechos sem marcador saem da grelha do sorteio e das contas da tabela.",
    "notas": {
     "BVA": "Segue para a Taça Nacional Feminina Sub-19: o primeiro jogo conhecido é com a Naval 1893, a 31 de janeiro.",
     "VGF": "Segue para a Taça Nacional Feminina Sub-19.",
@@ -4515,8 +4548,11 @@
      "data": "2026-09-26",
      "casa": "FER",
      "fora": "BEJ",
-     "golos": null,
-     "des": "V"
+     "golos": [
+      5,
+      3
+     ],
+     "ded": true
     },
     {
      "j": 1,
@@ -4934,15 +4970,16 @@
     }
    },
    "zona": "A linha separa as duas equipas apuradas para a 2.ª fase das que seguem para a Taça Nacional.",
-   "aviso": "Conhecem-se 23 dos 36 resultados; de mais 13 sabe-se quem ganhou ou se houve empate, mas falta o marcador. 2 marcadores saíram das contas da tabela, sem notícia direta. O calendário e os desfechos sem marcador saem da grelha do sorteio e das contas da tabela.",
+   "aviso": "Conhecem-se 24 dos 36 resultados; de mais 12 sabe-se quem ganhou ou se houve empate, mas falta o marcador. 3 marcadores saíram das contas da tabela, sem notícia direta. O calendário e os desfechos sem marcador saem da grelha do sorteio e das contas da tabela.",
    "notas": {
     "EST": "Segue para a Taça Nacional Feminina Sub-19.",
     "BEJ": "Segue para a Taça Nacional Feminina Sub-19: o primeiro jogo conhecido é com o Seixal 1925, em casa, a 9 de janeiro.",
     "SEI": "Segue para a Taça Nacional Feminina Sub-19: o primeiro jogo conhecido é com o CD Beja, fora, a 9 de janeiro.",
-    "ARM": "Segue para a Taça Nacional Feminina Sub-19.",
+    "ARM": "Segue para a Taça Nacional Feminina Sub-19. O Amora anunciou um 5–0 aos Armacenenses, que não bate com os golos sofridos na tabela; o marcador fica por confirmar.",
     "GUI": "Segue para a Taça Nacional Feminina Sub-19.",
     "ESA": "Segue para a Taça Nacional Feminina Sub-19.",
-    "MOI": "Segue para a Taça Nacional Feminina Sub-19. Os 76 golos sofridos saem das contas da série; a leitura da tabela não trazia esse número."
+    "MOI": "Segue para a Taça Nacional Feminina Sub-19. Os 76 golos sofridos saem das contas da série; a leitura da tabela não trazia esse número.",
+    "AMO": "O Amora anunciou um 5–0 aos Armacenenses, que não bate com os golos sofridos na tabela; o marcador fica por confirmar."
    },
    "tecnica": {}
   }
