@@ -254,3 +254,8 @@ Páginas `/sport-football/<nome>`, 5 segundos entre pedidos (regras em "Fonte do
 - FPF: `portugal-liga-portugal-3`, `portugal-campeonato-de-portugal`, `portugal-u23-championship`, `portugal-u19-championship`, `portugal-amateur-u19-campeonato-nacional-ii-divisao`, `portugal-amateur-u17-campeonato-nacional`, `portugal-amateur-campeonato-nacional-sub-17-ii-divisao`, `portugal-amateur-u15-i-divisao`, `portugal-amateur-u15-campeonato-nacional-ii-divisao`.
 - Feminino: `portugal-campeonato-nacional-feminino` (Liga BPI), `portugal-ii-divisao-women`, `portugal-amateur-iii-divisao-feminina`, `portugal-amateur-iv-divisao-feminina`, `portugal-u19-liga-feminina`, `portugal-amateur-u17-liga-feminina`.
 - Nas II Divisões jovens, um 0–0 do site quer muitas vezes dizer "sem resultado": nunca copiar um 0–0 sem outra prova. Em caso de diferença, fica o que bate com a tabela publicada.
+
+## Plantéis de sites oficiais, por época
+- torreense.com: `/futebol-formacao/juniores-sub19-masculino/plantel` (atual; há uma página por escalão).
+- gdchaves.pt: as páginas de plantéis da formação são de 2024/25 e 2025/26. **Não usar.**
+- checklive.com não tem onzes nem treinadores nos juniores.
