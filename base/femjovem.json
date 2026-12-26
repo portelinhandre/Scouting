@@ -807,6 +807,30 @@
       "Victor Freitas",
       "Treinador"
      ]
+    ],
+    "SCP": [
+     [
+      "Daniela Costa",
+      "Treinadora"
+     ],
+     [
+      "Gabriel Leal",
+      "Treinador-adjunto"
+     ],
+     [
+      "Miguel Batista",
+      "Preparador físico"
+     ]
+    ],
+    "BRA": [
+     [
+      "João Pimenta",
+      "Treinador"
+     ],
+     [
+      "Luís Branco",
+      "Treinador de guarda-redes"
+     ]
     ]
    }
   },
@@ -5176,7 +5200,14 @@
    "notas": {
     "SIN": "O jogo com o Casa Pia aparece com 7–0 na FPF e com 4–0 noutra fonte; ficou o da FPF, que bate com a tabela."
    },
-   "tecnica": {}
+   "tecnica": {
+    "REAL": [
+     [
+      "Francisca Ferreira",
+      "Treinadora"
+     ]
+    ]
+   }
   },
   {
    "id": "f29g",
