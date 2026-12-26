@@ -1347,6 +1347,123 @@
    ],
    "marca": "G Sport",
    "equip_nota": "Equipamentos da equipa principal do clube, 2026/27. Fonte: descrição do Football Kit Archive, lançamento de 6 de agosto de 2026."
+  },
+  "MIR": {
+   "equipamentos": [
+    {
+     "tipo": "Principal",
+     "desc": "Preto, inspirado na camisola do centenário",
+     "camisola": {
+      "base": "#17181a",
+      "manga": "#17181a",
+      "gola": "#17181a"
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "Branco com pormenores dourados",
+     "camisola": {
+      "base": "#ffffff",
+      "manga": "#ffffff",
+      "gola": "#c9a24a"
+     },
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "[por confirmar]",
+   "equip_nota": "Cores anunciadas pelo SC Mirandela para 2026/27. O desenho, os calções e as meias estão por confirmar."
+  },
+  "AMI": {
+   "equipamentos": [
+    {
+     "tipo": "Principal",
+     "desc": "Vermelho com vivos brancos nos ombros e nos lados",
+     "camisola": {
+      "base": "#c9101f",
+      "manga": "#c9101f",
+      "gola": "#c9101f"
+     },
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "[por confirmar]",
+     "camisola": null,
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "Joma",
+   "equip_nota": "Loja oficial do CD Amiense, outubro de 2026. Calções e meias por confirmar."
+  },
+  "MRH": {
+   "equipamentos": [
+    {
+     "tipo": "Principal",
+     "desc": "Preto e branco; falta o desenho",
+     "camisola": null,
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Usado em jogo",
+     "desc": "Riscas pretas e douradas, mangas pretas, calção preto",
+     "camisola": {
+      "base": "#c3a57c",
+      "manga": "#17181a",
+      "gola": "#17181a",
+      "riscas": "#17181a"
+     },
+     "calcao": "#17181a",
+     "meias": null
+    }
+   ],
+   "marca": "Vitrum, marca do próprio clube",
+   "equip_nota": "Principal: apresentação do clube para 2026/27. Usado em jogo: fotografia publicada no site oficial em outubro de 2026."
+  },
+  "GUS": {
+   "equipamentos": [
+    {
+     "tipo": "Principal",
+     "desc": "Vermelho e preto; falta o desenho",
+     "camisola": null,
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "[por confirmar]",
+     "camisola": null,
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "[por confirmar]",
+   "equip_nota": "Cores indicadas pelo Grupo União Sport na apresentação do equipamento de 2026/27."
+  },
+  "CRL": {
+   "equipamentos": [
+    {
+     "tipo": "Principal",
+     "desc": "[por confirmar]",
+     "camisola": null,
+     "calcao": null,
+     "meias": null
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "Vermelho e preto; falta o desenho",
+     "camisola": null,
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "[por confirmar]",
+   "equip_nota": "Cores indicadas pela ADC Correlhã na apresentação do alternativo de 2026/27."
   }
  },
  "usa": {
@@ -1382,7 +1499,8 @@
    "LAG": "LGR",
    "LOU": "LUL",
    "GON": "GON",
-   "POR": "POR"
+   "POR": "POR",
+   "MIR": "MIR"
   },
   "sub17": {
    "FCP": "FCP",
@@ -1452,7 +1570,12 @@
    "LOU": "LUL",
    "OLH": "OLH",
    "DJO": "DJO",
-   "CAA": "CAA"
+   "CAA": "CAA",
+   "MIR": "MIR",
+   "AMI": "AMI",
+   "MAR": "MRH",
+   "UNI": "GUS",
+   "COR": "CRL"
   },
   "sub23": {
    "SCP": "SCP",

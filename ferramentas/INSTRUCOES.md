@@ -207,7 +207,7 @@ Onde se acharam mais resultados: a API de notícias da Rádio Cova da Beira (`ht
 
 ## Equipamentos dos escalões jovens
 
-`base/equipamentos_jovens.json`: `clubes` (equipamentos da equipa principal de cada clube, época 2026/27) e `usa` (que clube corresponde a cada sigla, escalão a escalão). A mesma sigla pode ser de clubes diferentes: `LEI` é a UD Leiria nos Sub-19 I e o Leixões nos outros; `EST` é o Estoril ou, nos Sub-17 II, o Estrela da Amadora; `MAR` é o Marítimo nos Sub-17 II. Os motores leem-no por `ferramentas/equip_jovens.py`, só quando a equipa não está no `KIT` do próprio motor. `LOU` é a Lusitânia de Lourosa (`LUL` em `clubes`), não o Louletano. Ainda sem fonte da época 2026/27: Mirandela, Espinho, Taboeira, Ançã, Marinhense, Montemorense, Marrazes e a maioria dos clubes distritais; há fotografias de épocas anteriores, que não servem. Atlântico: o modelo 2024-26 da loja continua a ser o desta época (confirmado pelo utilizador). Para juntar um clube: acrescenta-o a `clubes` e a `usa`, e volta a correr os motores dos escalões jovens. Cores só de fotografias oficiais ou de fonte da época; sem fonte, `camisola: null` e `[por confirmar]`. Além de `riscas`, `aneis`, `faixa`, `centro`, `ombro`, `metade` e `degrade`, a camisola aceita `xadrez`.
+`base/equipamentos_jovens.json`: `clubes` (equipamentos da equipa principal de cada clube, época 2026/27) e `usa` (que clube corresponde a cada sigla, escalão a escalão). A mesma sigla pode ser de clubes diferentes: `LEI` é a UD Leiria nos Sub-19 I e o Leixões nos outros; `EST` é o Estoril ou, nos Sub-17 II, o Estrela da Amadora; `MAR` é o Marítimo nos Sub-17 II. Os motores leem-no por `ferramentas/equip_jovens.py`, só quando a equipa não está no `KIT` do próprio motor. `LOU` é a Lusitânia de Lourosa (`LUL` em `clubes`), não o Louletano. Ainda sem fonte da época 2026/27: Espinho, Taboeira, Ançã, Montemorense, Marrazes e a maioria dos clubes distritais; há fotografias de épocas anteriores, que não servem. Atlântico: o modelo 2024-26 da loja continua a ser o desta época (confirmado pelo utilizador). Para juntar um clube: acrescenta-o a `clubes` e a `usa`, e volta a correr os motores dos escalões jovens. Cores só de fotografias oficiais ou de fonte da época; sem fonte, `camisola: null` e `[por confirmar]`. Além de `riscas`, `aneis`, `faixa`, `centro`, `ombro`, `metade` e `degrade`, a camisola aceita `xadrez`.
 
 ## Formação feminina (Liga Feminina Sub-19, II Divisão Feminina Sub-19 e Liga Feminina Sub-17)
 - Rotas `#feminino-formacao`, `#f19` (1.ª fase), `#f19f` (2.ª fase) e `#f17`. **Nunca juntar nomes de jogadoras**, nem de marcadoras: são menores. As fichas de jogadoras só servem para tirar resultados.
@@ -259,3 +259,8 @@ Páginas `/sport-football/<nome>`, 5 segundos entre pedidos (regras em "Fonte do
 - torreense.com: `/futebol-formacao/juniores-sub19-masculino/plantel` (atual; há uma página por escalão).
 - gdchaves.pt: as páginas de plantéis da formação são de 2024/25 e 2025/26. **Não usar.**
 - checklive.com não tem onzes nem treinadores nos juniores.
+
+## Procurar equipamentos
+- Lojas que abrem: fcarouca.eu, www.boru.pt (catálogo de clubes regionais; Ançã e Alcanenense ainda sem produtos), amiense.pt, cfarmacenenses.pt/loja. A loja de www.clubedealbergaria.pt só tem camisolas de 2022/23 e 2025/26, e a do Espinho só 2025/26: **não usar**.
+- footballkitarchive.com recusa o Claude no robots.txt: não abrir.
+- Quando só há a legenda do clube, escreve as cores na descrição e deixa `camisola: null`.

@@ -1474,5 +1474,219 @@
  },
  "REAL": {
   "kit": "NAC-REA"
+ },
+ "ARO": {
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Amarelo, com gola polo e punhos azul-escuros",
+    "camisola": {
+     "base": "#f3dc1e",
+     "manga": "#f3dc1e",
+     "gola": "#1f3f5c"
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Azul com padrão geométrico, mangas azul-escuras",
+    "camisola": {
+     "base": "#1f5fb4",
+     "manga": "#16223c",
+     "gola": "#16223c"
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Terceiro",
+    "desc": "Preto com vivos claros",
+    "camisola": {
+     "base": "#1b1c20",
+     "manga": "#1b1c20",
+     "gola": "#1b1c20"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "Skita",
+  "equip_nota": "Loja oficial do FC Arouca, 2026/27. Calções e meias por confirmar."
+ },
+ "PBR": {
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Verde e branco, com gola e punhos pretos",
+    "camisola": {
+     "base": "#f2f0f6",
+     "manga": "#177a3a",
+     "gola": "#17181a"
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Bege, com gola e punhos pretos",
+    "camisola": {
+     "base": "#efd3b5",
+     "manga": "#efd3b5",
+     "gola": "#17181a"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "Madtiger",
+  "equip_nota": "Loja oficial do clube na Boru, 2026/27. Calções e meias por confirmar."
+ },
+ "MIR": {
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Preto, inspirado na camisola do centenário",
+    "camisola": {
+     "base": "#17181a",
+     "manga": "#17181a",
+     "gola": "#17181a"
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Branco com pormenores dourados",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#c9a24a"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "[por confirmar]",
+  "equip_nota": "Cores anunciadas pelo SC Mirandela para 2026/27. O desenho, os calções e as meias estão por confirmar."
+ },
+ "PAL": {
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Vermelho, amarelo e verde; falta o desenho",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "[por confirmar]",
+  "equip_nota": "Cores anunciadas pela AREPA para 2026/27."
+ },
+ "SAM": {
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Preto e branco; falta o desenho",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "[por confirmar]",
+  "equip_nota": "Cores indicadas pelo clube na apresentação do equipamento de 2026/27."
+ },
+ "GUS": {
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Vermelho e preto; falta o desenho",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "[por confirmar]",
+  "equip_nota": "Cores indicadas pelo Grupo União Sport na apresentação do equipamento de 2026/27."
+ },
+ "OL2": {
+  "equipamentos": [
+   {
+    "tipo": "Usado em jogo",
+    "desc": "Vermelho, calção branco, meias vermelhas",
+    "camisola": {
+     "base": "#d3202a",
+     "manga": "#d3202a",
+     "gola": "#d3202a"
+    },
+    "calcao": "#ffffff",
+    "meias": "#d3202a"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "[por confirmar]",
+  "equip_nota": "Fotografia no site oficial da AD Oliveirense 1952, sem época indicada."
+ },
+ "ARM": {
+  "equipamentos": [
+   {
+    "tipo": "Clube, azul",
+    "desc": "Azul com pormenores brancos nos lados e nas mangas",
+    "camisola": {
+     "base": "#2146a8",
+     "manga": "#2146a8",
+     "gola": "#ffffff"
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Clube, branco",
+    "desc": "Branco com pormenores azuis nos lados e nas mangas",
+    "camisola": {
+     "base": "#f4f4f6",
+     "manga": "#2f57b0",
+     "gola": "#2f57b0"
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Feminino",
+    "desc": "O clube diz que as equipas femininas têm equipamento próprio; falta a cor",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "[por confirmar]",
+  "equip_nota": "Camisolas à venda na loja oficial em dezembro de 2026. A loja não indica a época."
  }
 }
