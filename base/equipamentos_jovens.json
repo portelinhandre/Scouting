@@ -1923,6 +1923,40 @@
    ],
    "marca": "[por confirmar]",
    "equip_nota": "Fotografia do jogo da equipa sénior feminina com o Vitória do Pico da Pedra (Correio dos Açores, 1 de outubro de 2026), tirada de longe: o tom da camisola é aproximado. Falta confirmar qual é o principal."
+  },
+  "ALCAINS": {
+   "equipamentos": [
+    {
+     "tipo": "Usado em jogo",
+     "desc": "Amarelo com vivos azuis e brancos, calção e meias azuis",
+     "camisola": {
+      "base": "#f2d414",
+      "manga": "#f2d414",
+      "gola": "#2347a8"
+     },
+     "calcao": "#2347a8",
+     "meias": "#2f5fc4"
+    }
+   ],
+   "marca": "Playoff",
+   "equip_nota": "Fotografias dos iniciados e da equipa sénior nas notícias da Rádio Cova da Beira, novembro e dezembro de 2026. Falta confirmar qual é o principal."
+  },
+  "ACSANT": {
+   "equipamentos": [
+    {
+     "tipo": "Usado em jogo",
+     "desc": "Preto, com calção azul",
+     "camisola": {
+      "base": "#17181b",
+      "manga": "#17181b",
+      "gola": "#17181b"
+     },
+     "calcao": "#1f4fc0",
+     "meias": null
+    }
+   ],
+   "marca": "[por confirmar]",
+   "equip_nota": "Fotografia da equipa de Sub-17 depois do jogo que deu o apuramento, em dezembro de 2026 (Correio do Ribatejo). Falta confirmar qual é o principal."
   }
  },
  "usa": {
@@ -1968,7 +2002,8 @@
    "MOU": "MOU",
    "ALC": "ALC",
    "QUA": "QUA",
-   "ARR": "ARF"
+   "ARR": "ARF",
+   "SAT": "ACSANT"
   },
   "sub17": {
    "FCP": "FCP",
@@ -2012,7 +2047,8 @@
    "ESP": "ESC",
    "TAB": "TBE",
    "CAD": "CADE",
-   "BOR": "BOR"
+   "BOR": "BOR",
+   "SAN": "ACSANT"
   },
   "sub15": {
    "FCP": "FCP",
@@ -2027,7 +2063,8 @@
    "FAR": "FAR",
    "POR": "POR",
    "ANC": "ANC",
-   "TAB": "TBE"
+   "TAB": "TBE",
+   "SAN": "ACSANT"
   },
   "sub15b": {
    "MOR": "MOR",
@@ -2057,7 +2094,8 @@
    "CEL": "CEL",
    "ODI": "ODI",
    "RAN": "RAN",
-   "SAC": "SGS"
+   "SAC": "SGS",
+   "ALC": "ALCAINS"
   },
   "sub23": {
    "SCP": "SCP",

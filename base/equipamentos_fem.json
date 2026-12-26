@@ -2330,5 +2330,23 @@
   ],
   "marca": "[por confirmar]",
   "equip_nota": "Fotografia do jogo da equipa sénior feminina com o Vitória do Pico da Pedra (Correio dos Açores, 1 de outubro de 2026), tirada de longe: o tom da camisola é aproximado. Falta confirmar qual é o principal."
+ },
+ "SMT": {
+  "equipamentos": [
+   {
+    "tipo": "Usado em jogo",
+    "desc": "Verde-escuro com faixas horizontais amarelo-claras, calção e meias pretos",
+    "camisola": {
+     "base": "#1f5a48",
+     "manga": "#1f5a48",
+     "gola": "#1f5a48",
+     "aneis": "#e0d27a"
+    },
+    "calcao": "#1b1b1e",
+    "meias": "#1b1b1e"
+   }
+  ],
+  "marca": "[por confirmar]",
+  "equip_nota": "Fotografia do jogo da equipa sénior feminina com o Marco 09, em 8 de novembro de 2026 (Marcoense FM). Falta confirmar qual é o principal."
  }
 }
