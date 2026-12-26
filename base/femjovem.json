@@ -3608,8 +3608,10 @@
      "data": "2026-09-26",
      "casa": "CCM",
      "fora": "BVA",
-     "golos": null,
-     "des": "V"
+     "golos": [
+      7,
+      1
+     ]
     },
     {
      "j": 1,
@@ -3679,16 +3681,20 @@
      "data": "2026-10-03",
      "casa": "ILH",
      "fora": "CCM",
-     "golos": null,
-     "des": "D"
+     "golos": [
+      0,
+      6
+     ]
     },
     {
      "j": 3,
      "data": "2026-10-11",
      "casa": "CCM",
      "fora": "ADF",
-     "golos": null,
-     "des": "V"
+     "golos": [
+      9,
+      0
+     ]
     },
     {
      "j": 3,
@@ -3715,8 +3721,11 @@
      "data": "2026-10-11",
      "casa": "VGF",
      "fora": "ILH",
-     "golos": null,
-     "des": "V"
+     "golos": [
+      3,
+      1
+     ],
+     "ded": true
     },
     {
      "j": 4,
@@ -3743,16 +3752,22 @@
      "data": "2026-10-17",
      "casa": "BVA",
      "fora": "ALM",
-     "golos": null,
-     "des": "V"
+     "golos": [
+      7,
+      2
+     ],
+     "ded": true
     },
     {
      "j": 4,
      "data": "2026-10-17",
      "casa": "ADF",
      "fora": "VGF",
-     "golos": null,
-     "des": "D"
+     "golos": [
+      0,
+      3
+     ],
+     "ded": true
     },
     {
      "j": 5,
@@ -3830,8 +3845,11 @@
      "data": "2026-10-31",
      "casa": "ADF",
      "fora": "ALM",
-     "golos": null,
-     "des": "E"
+     "golos": [
+      2,
+      2
+     ],
+     "ded": true
     },
     {
      "j": 7,
@@ -4052,7 +4070,7 @@
     }
    },
    "zona": "A linha separa as três equipas apuradas para a 2.ª fase das que seguem para a Taça Nacional.",
-   "aviso": "Conhecem-se 29 dos 36 resultados; de mais 7 sabe-se quem ganhou ou se houve empate, mas falta o marcador. 4 marcadores saíram das contas da tabela, sem notícia direta. O calendário e os desfechos sem marcador saem da grelha do sorteio e das contas da tabela.",
+   "aviso": "Conhecem-se os 36 resultados. 8 marcadores saíram das contas da tabela, sem notícia direta.",
    "notas": {
     "BVA": "Segue para a Taça Nacional Feminina Sub-19: o primeiro jogo conhecido é com a Naval 1893, a 31 de janeiro.",
     "VGF": "Segue para a Taça Nacional Feminina Sub-19.",
@@ -5335,7 +5353,10 @@
     "2026-12-05",
     "CCM",
     "VID",
-    null,
+    [
+     1,
+     2
+    ],
     1
    ],
    [
@@ -5376,10 +5397,23 @@
     2
    ],
    [
+    "2026-12-12",
+    "FER",
+    "CCM",
+    [
+     3,
+     2
+    ],
+    2
+   ],
+   [
     "2026-12-19",
     "CCM",
     "TON",
-    null,
+    [
+     0,
+     2
+    ],
     3
    ],
    [
@@ -5431,9 +5465,23 @@
     5
    ],
    [
+    "2027-01-09",
+    "CCM",
+    "AMO",
+    null,
+    5
+   ],
+   [
     "2027-01-16",
     "CPI",
     "VID",
+    null,
+    6
+   ],
+   [
+    "2027-01-16",
+    "CCM",
+    "OUR",
     null,
     6
    ],
@@ -5445,6 +5493,13 @@
     7
    ],
    [
+    "2027-01-31",
+    "ALV",
+    "CCM",
+    null,
+    7
+   ],
+   [
     "2027-02-13",
     "TON",
     "CPI",
@@ -5452,9 +5507,30 @@
     8
    ],
    [
+    "2027-02-13",
+    "VID",
+    "CCM",
+    null,
+    8
+   ],
+   [
+    "2027-02-20",
+    "CCM",
+    "FER",
+    null,
+    9
+   ],
+   [
     "2027-03-07",
     "CPI",
     "AMO",
+    null,
+    10
+   ],
+   [
+    "2027-03-07",
+    "TON",
+    "CCM",
     null,
     10
    ],
@@ -5473,6 +5549,13 @@
     12
    ],
    [
+    "2027-04-03",
+    "AMO",
+    "CCM",
+    null,
+    12
+   ],
+   [
     "2027-04-10",
     "VID",
     "CPI",
@@ -5480,9 +5563,23 @@
     13
    ],
    [
+    "2027-04-10",
+    "OUR",
+    "CCM",
+    null,
+    13
+   ],
+   [
     "2027-05-01",
     "CPI",
     "FER",
+    null,
+    14
+   ],
+   [
+    "2027-05-01",
+    "CCM",
+    "ALV",
     null,
     14
    ]
