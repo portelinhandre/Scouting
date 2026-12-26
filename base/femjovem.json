@@ -1595,8 +1595,10 @@
      "data": "2026-10-11",
      "casa": "GIL",
      "fora": "RON",
-     "golos": null,
-     "des": "V"
+     "golos": [
+      5,
+      3
+     ]
     },
     {
      "j": 4,
@@ -1647,8 +1649,10 @@
      "data": "2026-10-24",
      "casa": "GIL",
      "fora": "VSCB",
-     "golos": null,
-     "des": "D"
+     "golos": [
+      1,
+      2
+     ]
     },
     {
      "j": 6,
@@ -1665,8 +1669,10 @@
      "data": "2026-10-31",
      "casa": "BRAB",
      "fora": "GIL",
-     "golos": null,
-     "des": "V"
+     "golos": [
+      4,
+      0
+     ]
     },
     {
      "j": 6,
@@ -1701,8 +1707,10 @@
      "data": "2026-11-07",
      "casa": "GIL",
      "fora": "OL2",
-     "golos": null,
-     "des": "V"
+     "golos": [
+      6,
+      0
+     ]
     },
     {
      "j": 8,
@@ -1737,8 +1745,10 @@
      "data": "2026-11-14",
      "casa": "FIN",
      "fora": "GIL",
-     "golos": null,
-     "des": "D"
+     "golos": [
+      0,
+      6
+     ]
     },
     {
      "j": 9,
@@ -1859,7 +1869,7 @@
     }
    },
    "zona": "A linha separa as duas equipas apuradas para a 2.ª fase das que seguem para a Taça Nacional.",
-   "aviso": "O FC Ferreirense desistiu, por isso cada equipa fez sete jogos. Conhecem-se 14 dos 28 resultados; de mais 14 sabe-se quem ganhou ou se houve empate, mas falta o marcador. 2 marcadores saíram das contas da tabela, sem notícia direta. O calendário e os desfechos sem marcador saem da grelha do sorteio e das contas da tabela.",
+   "aviso": "O FC Ferreirense desistiu, por isso cada equipa fez sete jogos. Conhecem-se 19 dos 28 resultados; de mais 9 sabe-se quem ganhou ou se houve empate, mas falta o marcador. 2 marcadores saíram das contas da tabela, sem notícia direta. O calendário e os desfechos sem marcador saem da grelha do sorteio e das contas da tabela.",
    "notas": {
     "GIL": "Segue para a Taça Nacional Feminina Sub-19.",
     "MIR": "Segue para a Taça Nacional Feminina Sub-19.",
@@ -2148,8 +2158,10 @@
      "data": "2026-10-31",
      "casa": "SRO",
      "fora": "NOG",
-     "golos": null,
-     "des": "D"
+     "golos": [
+      2,
+      6
+     ]
     },
     {
      "j": 6,
@@ -2237,7 +2249,8 @@
      "data": "2026-11-14",
      "casa": "FAMB",
      "fora": "NOG",
-     "golos": null
+     "golos": null,
+     "des": "D"
     },
     {
      "j": 9,
@@ -2378,7 +2391,7 @@
     }
    },
    "zona": "A linha separa as duas equipas apuradas para a 2.ª fase das que seguem para a Taça Nacional.",
-   "aviso": "Conhecem-se 16 dos 36 resultados; de mais 9 sabe-se quem ganhou ou se houve empate, mas falta o marcador, e de 11 não se sabe o desfecho. O calendário e os desfechos sem marcador saem da grelha do sorteio e das contas da tabela.",
+   "aviso": "Conhecem-se 17 dos 36 resultados; de mais 9 sabe-se quem ganhou ou se houve empate, mas falta o marcador, e de 10 não se sabe o desfecho. O calendário e os desfechos sem marcador saem da grelha do sorteio e das contas da tabela.",
    "notas": {
     "PAC": "Segue para a Taça Nacional Feminina Sub-19: o primeiro jogo conhecido é com o Ermesinde, fora, a 9 de janeiro.",
     "NOG": "Segue para a Taça Nacional Feminina Sub-19.",
@@ -2520,8 +2533,10 @@
      "data": "2026-10-03",
      "casa": "ALBB",
      "fora": "ARG",
-     "golos": null,
-     "des": "V"
+     "golos": [
+      5,
+      0
+     ]
     },
     {
      "j": 2,
@@ -2562,8 +2577,10 @@
      "data": "2026-10-11",
      "casa": "BOA",
      "fora": "ALBB",
-     "golos": null,
-     "des": "D"
+     "golos": [
+      1,
+      2
+     ]
     },
     {
      "j": 3,
@@ -2596,8 +2613,10 @@
      "data": "2026-10-17",
      "casa": "ALBB",
      "fora": "SAJ",
-     "golos": null,
-     "des": "V"
+     "golos": [
+      14,
+      0
+     ]
     },
     {
      "j": 4,
@@ -2750,8 +2769,10 @@
      "data": "2026-11-14",
      "casa": "ALBB",
      "fora": "HER",
-     "golos": null,
-     "des": "E"
+     "golos": [
+      1,
+      1
+     ]
     },
     {
      "j": 9,
@@ -2892,7 +2913,7 @@
     }
    },
    "zona": "A linha separa as três equipas apuradas para a 2.ª fase das que seguem para a Taça Nacional.",
-   "aviso": "Conhecem-se 15 dos 36 resultados; de mais 21 sabe-se quem ganhou ou se houve empate, mas falta o marcador. O calendário e os desfechos sem marcador saem da grelha do sorteio e das contas da tabela.",
+   "aviso": "Conhecem-se 19 dos 36 resultados; de mais 17 sabe-se quem ganhou ou se houve empate, mas falta o marcador. O calendário e os desfechos sem marcador saem da grelha do sorteio e das contas da tabela.",
    "notas": {
     "SAM": "Segue para a Taça Nacional Feminina Sub-19.",
     "BOA": "Segue para a Taça Nacional Feminina Sub-19.",
@@ -3595,24 +3616,33 @@
      "data": "2026-09-26",
      "casa": "VGF",
      "fora": "VID",
-     "golos": null,
-     "des": "D"
+     "golos": [
+      0,
+      6
+     ],
+     "ded": true
     },
     {
      "j": 1,
      "data": "2026-09-26",
      "casa": "OUR",
      "fora": "ALM",
-     "golos": null,
-     "des": "V"
+     "golos": [
+      6,
+      0
+     ],
+     "ded": true
     },
     {
      "j": 1,
      "data": "2026-09-26",
      "casa": "CDE",
      "fora": "ILH",
-     "golos": null,
-     "des": "V"
+     "golos": [
+      4,
+      0
+     ],
+     "ded": true
     },
     {
      "j": 2,
@@ -3665,16 +3695,20 @@
      "data": "2026-10-11",
      "casa": "ALM",
      "fora": "VID",
-     "golos": null,
-     "des": "D"
+     "golos": [
+      1,
+      12
+     ]
     },
     {
      "j": 3,
      "data": "2026-10-11",
      "casa": "OUR",
      "fora": "BVA",
-     "golos": null,
-     "des": "V"
+     "golos": [
+      2,
+      1
+     ]
     },
     {
      "j": 3,
@@ -3689,16 +3723,20 @@
      "data": "2026-10-17",
      "casa": "CDE",
      "fora": "CCM",
-     "golos": null,
-     "des": "D"
+     "golos": [
+      0,
+      6
+     ]
     },
     {
      "j": 4,
      "data": "2026-10-17",
      "casa": "ILH",
      "fora": "OUR",
-     "golos": null,
-     "des": "D"
+     "golos": [
+      0,
+      3
+     ]
     },
     {
      "j": 4,
@@ -3713,69 +3751,87 @@
      "data": "2026-10-17",
      "casa": "ADF",
      "fora": "VGF",
-     "golos": null
+     "golos": null,
+     "des": "D"
     },
     {
      "j": 5,
      "data": "2026-10-24",
      "casa": "VID",
      "fora": "BVA",
-     "golos": null,
-     "des": "V"
+     "golos": [
+      5,
+      1
+     ]
     },
     {
      "j": 5,
      "data": "2026-10-24",
      "casa": "OUR",
      "fora": "ADF",
-     "golos": null,
-     "des": "V"
+     "golos": [
+      8,
+      0
+     ]
     },
     {
      "j": 5,
      "data": "2026-10-24",
      "casa": "VGF",
      "fora": "CDE",
-     "golos": null
+     "golos": [
+      1,
+      1
+     ]
     },
     {
      "j": 5,
      "data": "2026-10-24",
      "casa": "ALM",
      "fora": "ILH",
-     "golos": null,
-     "des": "V"
+     "golos": [
+      2,
+      0
+     ]
     },
     {
      "j": 6,
      "data": "2026-10-31",
      "casa": "CCM",
      "fora": "VGF",
-     "golos": null,
-     "des": "V"
+     "golos": [
+      9,
+      2
+     ]
     },
     {
      "j": 6,
      "data": "2026-10-31",
      "casa": "ILH",
      "fora": "VID",
-     "golos": null,
-     "des": "D"
+     "golos": [
+      0,
+      8
+     ],
+     "ded": true
     },
     {
      "j": 6,
      "data": "2026-10-31",
      "casa": "CDE",
      "fora": "OUR",
-     "golos": null,
-     "des": "D"
+     "golos": [
+      4,
+      7
+     ]
     },
     {
      "j": 6,
      "data": "2026-10-31",
      "casa": "ADF",
      "fora": "ALM",
-     "golos": null
+     "golos": null,
+     "des": "E"
     },
     {
      "j": 7,
@@ -3792,8 +3848,10 @@
      "data": "2026-11-07",
      "casa": "OUR",
      "fora": "CCM",
-     "golos": null,
-     "des": "D"
+     "golos": [
+      1,
+      3
+     ]
     },
     {
      "j": 7,
@@ -3810,7 +3868,10 @@
      "data": "2026-11-07",
      "casa": "ALM",
      "fora": "CDE",
-     "golos": null
+     "golos": [
+      2,
+      1
+     ]
     },
     {
      "j": 8,
@@ -3827,24 +3888,30 @@
      "data": "2026-11-14",
      "casa": "CCM",
      "fora": "ALM",
-     "golos": null,
-     "des": "V"
+     "golos": [
+      8,
+      3
+     ]
     },
     {
      "j": 8,
      "data": "2026-11-14",
      "casa": "CDE",
      "fora": "VID",
-     "golos": null,
-     "des": "D"
+     "golos": [
+      0,
+      6
+     ]
     },
     {
      "j": 8,
      "data": "2026-11-14",
      "casa": "VGF",
      "fora": "OUR",
-     "golos": null,
-     "des": "D"
+     "golos": [
+      0,
+      2
+     ]
     },
     {
      "j": 9,
@@ -3985,7 +4052,7 @@
     }
    },
    "zona": "A linha separa as três equipas apuradas para a 2.ª fase das que seguem para a Taça Nacional.",
-   "aviso": "Conhecem-se 10 dos 36 resultados; de mais 22 sabe-se quem ganhou ou se houve empate, mas falta o marcador, e de 4 não se sabe o desfecho. O calendário e os desfechos sem marcador saem da grelha do sorteio e das contas da tabela.",
+   "aviso": "Conhecem-se 29 dos 36 resultados; de mais 7 sabe-se quem ganhou ou se houve empate, mas falta o marcador. 4 marcadores saíram das contas da tabela, sem notícia direta. O calendário e os desfechos sem marcador saem da grelha do sorteio e das contas da tabela.",
    "notas": {
     "BVA": "Segue para a Taça Nacional Feminina Sub-19: o primeiro jogo conhecido é com a Naval 1893, a 31 de janeiro.",
     "VGF": "Segue para a Taça Nacional Feminina Sub-19.",
@@ -5299,6 +5366,16 @@
     2
    ],
    [
+    "2026-12-12",
+    "VID",
+    "ALV",
+    [
+     2,
+     0
+    ],
+    2
+   ],
+   [
     "2026-12-19",
     "CCM",
     "TON",
@@ -5319,7 +5396,10 @@
     "2026-12-19",
     "OUR",
     "VID",
-    null,
+    [
+     3,
+     9
+    ],
     3
    ],
    [
