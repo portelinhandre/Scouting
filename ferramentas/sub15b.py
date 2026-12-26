@@ -23,7 +23,8 @@ for t,n,c in F3['playoff']['extra']: nomes[t]=(n,c)
 CA=F3['campeao'];MA=F3['manutencao'];manut=[t for t in nomes if t not in CA['equipas']]
 if len(CA['equipas'])!=10 or any(t not in nomes for t in CA['equipas']): erros.append('apuramento de campeão: têm de ser 10 equipas conhecidas')
 sm=[t for s in MA['series'] for t in s['equipas']]
-if sm and sorted(sm)!=sorted(manut): erros.append(f"séries da manutenção: faltam {set(manut)-set(sm)}, a mais {set(sm)-set(manut)}")
+if len(set(sm))!=len(sm) or set(sm)-set(manut): erros.append(f"séries da manutenção: repetidas ou a mais {set(sm)-set(manut)}")
+resto=[t for t in manut if t not in sm] if sm else []   # séries ainda por divulgar
 grupo={t:CA['equipas'] for t in CA['equipas']}|{t:s['equipas'] for s in MA['series'] for t in s['equipas']}
 jf=[('campeao',q) for q in CA['jogos']]+[('manut',q) for q in MA['jogos']]
 for _,q in jf:
@@ -95,5 +96,5 @@ if erros: print('ERRO:','\n'.join(erros));sys.exit(1)
 fase3=dict(id='s2f',escalao='Sub-15',nome='3.ª fase',curto='II Div. 3.ª fase',titulo='Nacional Sub-15, II\u00a0Divisão: 3.ª\u00a0fase',lead='Dez equipas vão ao apuramento de campeão e quarenta à manutenção.',resumo='Apuramento de campeão, manutenção e play-off',eq={K(t):dict(nome=n,curto=c,sig=t,emblema=tem(t),serie=onde.get(t)) for t,(n,c) in nomes.items()},
   playoff=dict(texto=F3['playoff']['texto'],ordem=[K(t) for t in F3['playoff']['ordem']],jogos=[jogo(q) for q in F3['playoff']['jogos']]),
   campeao=dict(texto=CA['texto'],inicio=CA['inicio'],tabela=tabela(CA['equipas'],CA['jogos']),jogos=[jogo(q) for q in CA['jogos']]),
-  manutencao=dict(texto=MA['texto'],inicio=MA['inicio'],equipas=[K(t) for t in manut],series=[dict(nome=s['nome'],tabela=tabela(s['equipas'],[q for q in MA['jogos'] if q[1] in s['equipas']])) for s in MA['series']],jogos=[jogo(q) for q in MA['jogos']]))
+  manutencao=dict(texto=MA['texto'],inicio=MA['inicio'],equipas=[K(t) for t in manut],series=[dict(nome=s['nome'],tabela=tabela(s['equipas'],[q for q in MA['jogos'] if q[1] in s['equipas']])) for s in MA['series']]+([dict(nome='Série por confirmar',tabela=tabela(resto,[]))] if resto else []),jogos=[jogo(q) for q in MA['jogos']]))
 json.dump(dict(atualizado=hoje,provas=out,fase3=fase3),open(os.path.join(R,'sub15b.json'),'w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'));print('escrito')

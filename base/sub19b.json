@@ -3410,287 +3410,602 @@
      1
     ],
     [
-     null,
+     "2027-01-16",
      "CSM",
      "LOU",
      null,
      2
     ],
     [
-     null,
+     "2027-01-16",
      "BEL",
      "EST",
      null,
      2
     ],
     [
-     null,
+     "2027-01-16",
      "MIC",
      "ATL",
      null,
      2
     ],
     [
-     null,
+     "2027-01-16",
      "TON",
      "AMA",
      null,
      2
     ],
     [
-     null,
+     "2027-01-16",
      "PAC",
      "MOR",
      null,
      2
     ],
     [
-     null,
+     "2027-01-23",
      "CSM",
      "BEL",
      null,
      3
     ],
     [
-     null,
+     "2027-01-23",
      "EST",
      "MIC",
      null,
      3
     ],
     [
-     null,
+     "2027-01-23",
      "ATL",
      "TON",
      null,
      3
     ],
     [
-     null,
+     "2027-01-23",
      "AMA",
      "PAC",
      null,
      3
     ],
     [
-     null,
+     "2027-01-23",
      "LOU",
      "MOR",
      null,
      3
     ],
     [
-     null,
+     "2027-01-30",
      "BEL",
      "LOU",
      null,
      4
     ],
     [
-     null,
+     "2027-01-30",
      "MIC",
      "CSM",
      null,
      4
     ],
     [
-     null,
+     "2027-01-30",
      "TON",
      "EST",
      null,
      4
     ],
     [
-     null,
+     "2027-01-30",
      "PAC",
      "ATL",
      null,
      4
     ],
     [
-     null,
+     "2027-01-30",
      "MOR",
      "AMA",
      null,
      4
     ],
     [
-     null,
+     "2027-02-06",
      "BEL",
      "MIC",
      null,
      5
     ],
     [
-     null,
+     "2027-02-06",
      "CSM",
      "TON",
      null,
      5
     ],
     [
-     null,
+     "2027-02-06",
      "EST",
      "PAC",
      null,
      5
     ],
     [
-     null,
+     "2027-02-06",
      "ATL",
      "MOR",
      null,
      5
     ],
     [
-     null,
+     "2027-02-06",
      "LOU",
      "AMA",
      null,
      5
     ],
     [
-     null,
+     "2027-02-20",
      "MIC",
      "LOU",
      null,
      6
     ],
     [
-     null,
+     "2027-02-20",
      "TON",
      "BEL",
      null,
      6
     ],
     [
-     null,
+     "2027-02-20",
      "PAC",
      "CSM",
      null,
      6
     ],
     [
-     null,
+     "2027-02-20",
      "MOR",
      "EST",
      null,
      6
     ],
     [
-     null,
+     "2027-02-20",
      "AMA",
      "ATL",
      null,
      6
     ],
     [
-     null,
+     "2027-02-27",
      "MIC",
      "TON",
      null,
      7
     ],
     [
-     null,
+     "2027-02-27",
      "BEL",
      "PAC",
      null,
      7
     ],
     [
-     null,
+     "2027-02-27",
      "CSM",
      "MOR",
      null,
      7
     ],
     [
-     null,
+     "2027-02-27",
      "EST",
      "AMA",
      null,
      7
     ],
     [
-     null,
+     "2027-02-27",
      "LOU",
      "ATL",
      null,
      7
     ],
     [
-     null,
+     "2027-03-06",
      "LOU",
      "TON",
      null,
      8
     ],
     [
-     null,
+     "2027-03-06",
      "PAC",
      "MIC",
      null,
      8
     ],
     [
-     null,
+     "2027-03-06",
      "MOR",
      "BEL",
      null,
      8
     ],
     [
-     null,
+     "2027-03-06",
      "AMA",
      "CSM",
      null,
      8
     ],
     [
-     null,
+     "2027-03-06",
      "ATL",
      "EST",
      null,
      8
     ],
     [
-     null,
+     "2027-03-13",
      "TON",
      "PAC",
      null,
      9
     ],
     [
-     null,
+     "2027-03-13",
      "MIC",
      "MOR",
      null,
      9
     ],
     [
-     null,
+     "2027-03-13",
      "BEL",
      "AMA",
      null,
      9
     ],
     [
-     null,
+     "2027-03-13",
      "CSM",
      "ATL",
      null,
      9
     ],
     [
-     null,
+     "2027-03-13",
      "EST",
      "LOU",
      null,
      9
+    ],
+    [
+     "2027-03-20",
+     "CSM",
+     "EST",
+     null,
+     10
+    ],
+    [
+     "2027-03-20",
+     "BEL",
+     "ATL",
+     null,
+     10
+    ],
+    [
+     "2027-03-20",
+     "MIC",
+     "AMA",
+     null,
+     10
+    ],
+    [
+     "2027-03-20",
+     "TON",
+     "MOR",
+     null,
+     10
+    ],
+    [
+     "2027-03-20",
+     "PAC",
+     "LOU",
+     null,
+     10
+    ],
+    [
+     "2027-04-03",
+     "LOU",
+     "CSM",
+     null,
+     11
+    ],
+    [
+     "2027-04-03",
+     "EST",
+     "BEL",
+     null,
+     11
+    ],
+    [
+     "2027-04-03",
+     "ATL",
+     "MIC",
+     null,
+     11
+    ],
+    [
+     "2027-04-03",
+     "AMA",
+     "TON",
+     null,
+     11
+    ],
+    [
+     "2027-04-03",
+     "MOR",
+     "PAC",
+     null,
+     11
+    ],
+    [
+     "2027-04-10",
+     "BEL",
+     "CSM",
+     null,
+     12
+    ],
+    [
+     "2027-04-10",
+     "MIC",
+     "EST",
+     null,
+     12
+    ],
+    [
+     "2027-04-10",
+     "TON",
+     "ATL",
+     null,
+     12
+    ],
+    [
+     "2027-04-10",
+     "PAC",
+     "AMA",
+     null,
+     12
+    ],
+    [
+     "2027-04-10",
+     "MOR",
+     "LOU",
+     null,
+     12
+    ],
+    [
+     "2027-04-17",
+     "LOU",
+     "BEL",
+     null,
+     13
+    ],
+    [
+     "2027-04-17",
+     "CSM",
+     "MIC",
+     null,
+     13
+    ],
+    [
+     "2027-04-17",
+     "EST",
+     "TON",
+     null,
+     13
+    ],
+    [
+     "2027-04-17",
+     "ATL",
+     "PAC",
+     null,
+     13
+    ],
+    [
+     "2027-04-17",
+     "AMA",
+     "MOR",
+     null,
+     13
+    ],
+    [
+     "2027-04-24",
+     "MIC",
+     "BEL",
+     null,
+     14
+    ],
+    [
+     "2027-04-24",
+     "TON",
+     "CSM",
+     null,
+     14
+    ],
+    [
+     "2027-04-24",
+     "PAC",
+     "EST",
+     null,
+     14
+    ],
+    [
+     "2027-04-24",
+     "MOR",
+     "ATL",
+     null,
+     14
+    ],
+    [
+     "2027-04-24",
+     "AMA",
+     "LOU",
+     null,
+     14
+    ],
+    [
+     "2027-05-01",
+     "LOU",
+     "MIC",
+     null,
+     15
+    ],
+    [
+     "2027-05-01",
+     "BEL",
+     "TON",
+     null,
+     15
+    ],
+    [
+     "2027-05-01",
+     "CSM",
+     "PAC",
+     null,
+     15
+    ],
+    [
+     "2027-05-01",
+     "EST",
+     "MOR",
+     null,
+     15
+    ],
+    [
+     "2027-05-01",
+     "ATL",
+     "AMA",
+     null,
+     15
+    ],
+    [
+     "2027-05-15",
+     "TON",
+     "MIC",
+     null,
+     16
+    ],
+    [
+     "2027-05-15",
+     "PAC",
+     "BEL",
+     null,
+     16
+    ],
+    [
+     "2027-05-15",
+     "MOR",
+     "CSM",
+     null,
+     16
+    ],
+    [
+     "2027-05-15",
+     "AMA",
+     "EST",
+     null,
+     16
+    ],
+    [
+     "2027-05-15",
+     "ATL",
+     "LOU",
+     null,
+     16
+    ],
+    [
+     "2027-05-22",
+     "TON",
+     "LOU",
+     null,
+     17
+    ],
+    [
+     "2027-05-22",
+     "MIC",
+     "PAC",
+     null,
+     17
+    ],
+    [
+     "2027-05-22",
+     "BEL",
+     "MOR",
+     null,
+     17
+    ],
+    [
+     "2027-05-22",
+     "CSM",
+     "AMA",
+     null,
+     17
+    ],
+    [
+     "2027-05-22",
+     "EST",
+     "ATL",
+     null,
+     17
+    ],
+    [
+     "2027-05-29",
+     "PAC",
+     "TON",
+     null,
+     18
+    ],
+    [
+     "2027-05-29",
+     "MOR",
+     "MIC",
+     null,
+     18
+    ],
+    [
+     "2027-05-29",
+     "AMA",
+     "BEL",
+     null,
+     18
+    ],
+    [
+     "2027-05-29",
+     "ATL",
+     "CSM",
+     null,
+     18
+    ],
+    [
+     "2027-05-29",
+     "LOU",
+     "EST",
+     null,
+     18
     ]
    ],
-   "texto": "Dez equipas: oito da primeira fase, o Marítimo pela Madeira e o União Micaelense pelos Açores. Jogam todas contra todas a uma volta, em nove jornadas, a partir de 9 de janeiro. As datas depois da 1.ª jornada estão por confirmar."
+   "texto": "Dez equipas: oito da primeira fase, o Marítimo pela Madeira e o União Micaelense pelos Açores. Jogam todas contra todas a duas voltas, em 18 jornadas, de 9 de janeiro a 29 de maio. As datas são as do calendário divulgado pelo Moreirense; nos outros jogos, o dia pode mudar."
   },
   "manutencao": {
    "inicio": "2027-01-09",

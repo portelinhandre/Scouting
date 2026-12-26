@@ -11,12 +11,12 @@ from equip_jovens import eqj
 KIT=dict(BRB='NAC-BRB',VSB='NAC-VSB',LIM='NAC-LIM',OLI='NAC-OLI',SAJ='NAC-SAJ',SER='NAC-SER',CAL='NAC-CAL',BEL='NAC-BEL',JUV='NAC-JUV',LDC='NAC-LOU',VAS='VGA')
 def tabela(L,jogos):
     T={t:dict(t=K(t),j=0,v=0,e=0,d=0,gm=0,gs=0,pts=0) for t in L}
-    for d,a,b,g in jogos:
+    for d,a,b,g,*_ in jogos:
         if not g: continue
         for t,(m,s) in((a,g),(b,g[::-1])):
             x=T[t];x['j']+=1;x['v']+=m>s;x['e']+=m==s;x['d']+=m<s;x['gm']+=m;x['gs']+=s;x['pts']+=3*(m>s)+(m==s)
     return sorted(T.values(),key=lambda x:(-x['pts'],x['gs']-x['gm'],-x['gm']))
-def jogo(q): return dict(data=q[0],casa=K(q[1]),fora=K(q[2]),golos=q[3])
+def jogo(q): return dict(data=q[0],casa=K(q[1]),fora=K(q[2]),golos=q[3],j=q[4])
 for S in B['series']:
     for t,n,c in S['equipas']: nomes[t]=(n,c);onde[t]=S['serie']
 CA=F3['campeao'];ilha={}
@@ -29,7 +29,7 @@ grupo={t:CA['equipas'] for t in CA['equipas']}|{t:s['equipas'] for s in MA['seri
 jf=[('campeao',q) for q in CA['jogos']]+[('manut',q) for q in MA['jogos']]
 for _,q in jf:
     if q[1] not in grupo or q[2] not in grupo.get(q[1],[]) or q[1]==q[2]: erros.append(f'jogo da 2.ª fase com equipas de grupos diferentes: {q}')
-    if q[3] and q[0]>hoje: erros.append(f'resultado com data futura: {q}')
+    if q[3] and (q[0] or '9')>hoje: erros.append(f'resultado com data futura: {q}')
 if len({(q[1],q[2]) for _,q in jf})!=len(jf): erros.append('jogos repetidos na 2.ª fase')
 if erros: print('ERRO:','\n'.join(erros));sys.exit(1)
 for S in B['series']:
@@ -82,7 +82,7 @@ for S in B['series']:
             p=sum(3*(q['r']=='V')+(q['r']=='E') for q in u);txt=f"Últimos cinco jogos: {pl(p,'ponto','pontos')}"+(f", golos {sum(q['o'][0] for q in u)}–{sum(q['o'][1] for q in u)}." if all(q['o'] for q in u) else '.')
             (F if p>=10 else W if p<=4 else []).append(txt)
         for q in res: q.pop('o')
-        fc='campeao' if t in CA['equipas'] else 'manut';mj=sorted([q for _,q in jf if t in q[1:3]],key=lambda q:q[0])
+        fc='campeao' if t in CA['equipas'] else 'manut';mj=sorted([q for _,q in jf if t in q[1:3]],key=lambda q:q[4])
         f3=dict(fase=fc,serie=next((s['nome'] for s in MA['series'] if t in s['equipas']),None),adv=[K(a) for a in grupo.get(t,[]) if a!=t],jogos=[jogo(q) for q in mj])
         if any(q[3] for q in mj):
             G=grupo[t];f3['reg']=next(dict(y,pos=i) for i,y in enumerate(tabela(G,[q for _,q in jf if q[1] in G]),1) if y['t']==K(t))

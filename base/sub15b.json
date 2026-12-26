@@ -3886,10 +3886,31 @@
    "texto": "Dez equipas lutam pelo título e pela subida à I Divisão. O calendário e o número de subidas estão por confirmar; em 2025/26 jogou-se a duas voltas."
   },
   "manutencao": {
-   "series": [],
+   "series": [
+    {
+     "nome": "Série 3",
+     "equipas": [
+      "ALC",
+      "VIE",
+      "MAR",
+      "MRZ",
+      "MON",
+      "CAL",
+      "UDL",
+      "AMI"
+     ]
+    }
+   ],
    "inicio": "2027-01-09",
-   "jogos": [],
-   "texto": "As outras 40 equipas lutam pela manutenção. Começa a 9 de janeiro. As séries estão por confirmar; em 2025/26 foram cinco, de oito equipas, com 18 descidas."
+   "jogos": [
+    [
+     "2027-01-10",
+     "AMI",
+     "ALC",
+     null
+    ]
+   ],
+   "texto": "As outras 40 equipas lutam pela manutenção, em séries de oito, a duas voltas (14 jornadas). Começa no fim de semana de 9 e 10 de janeiro. Só se conhece a Série 3; as outras séries e o número de descidas estão por confirmar (em 2025/26 desceram 18)."
   }
  }
 }

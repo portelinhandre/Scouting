@@ -3929,13 +3929,15 @@
      "2027-01-10",
      "POB",
      "GIL",
-     null
+     null,
+     1
     ],
     [
      "2027-01-10",
      "BEL",
      "SAN",
-     null
+     null,
+     1
     ]
    ],
    "texto": "Dez equipas: oito da primeira fase, o Andorinha pela Madeira e o Santa Clara pelos Açores. Sobem três à I Divisão. Começa a 10 de janeiro; faltam confirmar três jogos da 1.ª jornada."
@@ -3947,91 +3949,470 @@
      "2027-01-10",
      "AVS",
      "VSB",
-     null
-    ],
-    [
-     "2027-01-10",
-     "MOR",
-     "VIZ",
-     null
-    ],
-    [
-     "2027-01-10",
-     "LIM",
-     "SMA",
-     null
+     null,
+     1
     ],
     [
      "2027-01-10",
      "FAM",
      "MAE",
-     null
+     null,
+     1
+    ],
+    [
+     "2027-01-10",
+     "LIM",
+     "SMA",
+     null,
+     1
+    ],
+    [
+     "2027-01-10",
+     "MOR",
+     "VIZ",
+     null,
+     1
+    ],
+    [
+     "2027-01-24",
+     "SMA",
+     "FAM",
+     null,
+     2
+    ],
+    [
+     "2027-01-24",
+     "VSB",
+     "MOR",
+     null,
+     2
+    ],
+    [
+     "2027-01-24",
+     "VIZ",
+     "LIM",
+     null,
+     2
+    ],
+    [
+     "2027-01-24",
+     "MAE",
+     "AVS",
+     null,
+     2
+    ],
+    [
+     "2027-01-31",
+     "MOR",
+     "MAE",
+     null,
+     3
+    ],
+    [
+     "2027-01-31",
+     "AVS",
+     "SMA",
+     null,
+     3
+    ],
+    [
+     "2027-01-31",
+     "VIZ",
+     "VSB",
+     null,
+     3
+    ],
+    [
+     "2027-01-31",
+     "LIM",
+     "FAM",
+     null,
+     3
+    ],
+    [
+     "2027-02-06",
+     "SMA",
+     "MOR",
+     null,
+     4
+    ],
+    [
+     "2027-02-06",
+     "VSB",
+     "LIM",
+     null,
+     4
+    ],
+    [
+     "2027-02-06",
+     "MAE",
+     "VIZ",
+     null,
+     4
+    ],
+    [
+     "2027-02-06",
+     "FAM",
+     "AVS",
+     null,
+     4
+    ],
+    [
+     "2027-02-21",
+     "MOR",
+     "FAM",
+     null,
+     5
+    ],
+    [
+     "2027-02-21",
+     "LIM",
+     "AVS",
+     null,
+     5
+    ],
+    [
+     "2027-02-21",
+     "VIZ",
+     "SMA",
+     null,
+     5
+    ],
+    [
+     "2027-02-21",
+     "VSB",
+     "MAE",
+     null,
+     5
+    ],
+    [
+     "2027-02-28",
+     "FAM",
+     "VIZ",
+     null,
+     6
+    ],
+    [
+     "2027-02-28",
+     "AVS",
+     "MOR",
+     null,
+     6
+    ],
+    [
+     "2027-02-28",
+     "LIM",
+     "MAE",
+     null,
+     6
+    ],
+    [
+     "2027-02-28",
+     "SMA",
+     "VSB",
+     null,
+     6
+    ],
+    [
+     "2027-03-07",
+     "VIZ",
+     "AVS",
+     null,
+     7
+    ],
+    [
+     "2027-03-07",
+     "MAE",
+     "SMA",
+     null,
+     7
+    ],
+    [
+     "2027-03-07",
+     "MOR",
+     "LIM",
+     null,
+     7
+    ],
+    [
+     "2027-03-07",
+     "VSB",
+     "FAM",
+     null,
+     7
+    ],
+    [
+     null,
+     "VSB",
+     "AVS",
+     null,
+     8
+    ],
+    [
+     null,
+     "MAE",
+     "FAM",
+     null,
+     8
+    ],
+    [
+     null,
+     "SMA",
+     "LIM",
+     null,
+     8
+    ],
+    [
+     null,
+     "VIZ",
+     "MOR",
+     null,
+     8
+    ],
+    [
+     "2027-04-11",
+     "FAM",
+     "SMA",
+     null,
+     9
+    ],
+    [
+     "2027-04-11",
+     "MOR",
+     "VSB",
+     null,
+     9
+    ],
+    [
+     "2027-04-11",
+     "LIM",
+     "VIZ",
+     null,
+     9
+    ],
+    [
+     "2027-04-11",
+     "AVS",
+     "MAE",
+     null,
+     9
+    ],
+    [
+     "2027-04-18",
+     "MAE",
+     "MOR",
+     null,
+     10
+    ],
+    [
+     "2027-04-18",
+     "SMA",
+     "AVS",
+     null,
+     10
+    ],
+    [
+     "2027-04-18",
+     "VSB",
+     "VIZ",
+     null,
+     10
+    ],
+    [
+     "2027-04-18",
+     "FAM",
+     "LIM",
+     null,
+     10
+    ],
+    [
+     "2027-04-25",
+     "MOR",
+     "SMA",
+     null,
+     11
+    ],
+    [
+     "2027-04-25",
+     "LIM",
+     "VSB",
+     null,
+     11
+    ],
+    [
+     "2027-04-25",
+     "VIZ",
+     "MAE",
+     null,
+     11
+    ],
+    [
+     "2027-04-25",
+     "AVS",
+     "FAM",
+     null,
+     11
+    ],
+    [
+     "2027-05-16",
+     "FAM",
+     "MOR",
+     null,
+     12
+    ],
+    [
+     "2027-05-16",
+     "AVS",
+     "LIM",
+     null,
+     12
+    ],
+    [
+     "2027-05-16",
+     "SMA",
+     "VIZ",
+     null,
+     12
+    ],
+    [
+     "2027-05-16",
+     "MAE",
+     "VSB",
+     null,
+     12
+    ],
+    [
+     "2027-05-23",
+     "VIZ",
+     "FAM",
+     null,
+     13
+    ],
+    [
+     "2027-05-23",
+     "MOR",
+     "AVS",
+     null,
+     13
+    ],
+    [
+     "2027-05-23",
+     "MAE",
+     "LIM",
+     null,
+     13
+    ],
+    [
+     "2027-05-23",
+     "VSB",
+     "SMA",
+     null,
+     13
+    ],
+    [
+     "2027-05-30",
+     "AVS",
+     "VIZ",
+     null,
+     14
+    ],
+    [
+     "2027-05-30",
+     "SMA",
+     "MAE",
+     null,
+     14
+    ],
+    [
+     "2027-05-30",
+     "LIM",
+     "MOR",
+     null,
+     14
+    ],
+    [
+     "2027-05-30",
+     "FAM",
+     "VSB",
+     null,
+     14
     ],
     [
      "2027-01-10",
      "SAJ",
      "PEN",
-     null
+     null,
+     1
     ],
     [
      "2027-01-10",
      "RIO",
      "ESP",
-     null
+     null,
+     1
     ],
     [
      "2027-01-10",
      "LOU",
      "DIO",
-     null
+     null,
+     1
     ],
     [
      "2027-01-10",
      "ACA",
      "CAD",
-     null
+     null,
+     1
     ],
     [
      "2027-01-10",
      "CAL",
      "OEI",
-     null
+     null,
+     1
     ],
     [
      "2027-01-10",
      "EST",
      "CAR",
-     null
+     null,
+     1
     ],
     [
      "2027-01-10",
      "BOR",
      "ARR",
-     null
+     null,
+     1
     ],
     [
      "2027-01-10",
      "SPB",
      "MAR",
-     null
+     null,
+     1
     ],
     [
      "2027-01-10",
      "LDC",
      "JUV",
-     null
+     null,
+     1
     ],
     [
      "2027-01-10",
      "POR",
      "AEF",
-     null
+     null,
+     1
     ],
     [
      "2027-01-10",
      "FAR",
      "DES",
-     null
+     null,
+     1
     ]
    ],
    "series": [
@@ -4101,7 +4482,7 @@
      ]
     }
    ],
-   "texto": "As outras 40 equipas jogam em cinco séries de oito. Descem 18: as três últimas de cada série e os três piores quintos lugares. Começa no fim de semana de 9 e 10 de janeiro. A composição das Séries 1 e 2 foi deduzida dos jogos marcados e está por confirmar. Na Série 5, o jogo que falta na 1.ª jornada é entre o AD Almada 2015 e o Vasco da Gama, com o campo por confirmar."
+   "texto": "As outras 40 equipas jogam em cinco séries de oito, a duas voltas. Descem 18: as três últimas de cada série e os três piores quintos lugares. Começa no fim de semana de 9 e 10 de janeiro. Na Série 1, os jogos do Moreirense são do calendário divulgado pelo clube; os outros, depois da 1.ª jornada, foram deduzidos da grelha do sorteio e podem mudar de dia. A composição da Série 2 foi deduzida dos jogos marcados e está por confirmar. Na Série 5, o jogo que falta na 1.ª jornada é entre o AD Almada 2015 e o Vasco da Gama, com o campo por confirmar."
   }
  }
 }
