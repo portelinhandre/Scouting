@@ -1798,6 +1798,41 @@
    ],
    "marca": "[por confirmar]",
    "equip_nota": "Cores do clube na ficha do FutAlgarve, consultada em dezembro de 2026."
+  },
+  "TBE": {
+   "equipamentos": [
+    {
+     "tipo": "Usado em jogo",
+     "desc": "Branco com gola verde, calção e meias verdes",
+     "camisola": {
+      "base": "#f7f7f5",
+      "manga": "#f7f7f5",
+      "gola": "#0f8a6a"
+     },
+     "calcao": "#0f8a6a",
+     "meias": "#0f8a6a"
+    }
+   ],
+   "marca": "[por confirmar]",
+   "equip_nota": "Imagem da AFA TV na notícia da 16.ª jornada distrital de Sub-19, em dezembro de 2026. Falta confirmar qual é o principal."
+  },
+  "ARF": {
+   "equipamentos": [
+    {
+     "tipo": "Usado em jogo",
+     "desc": "Listas horizontais verdes e brancas, calção e meias pretos",
+     "camisola": {
+      "base": "#f4f6f4",
+      "manga": "#1c8a4c",
+      "gola": "#1c8a4c",
+      "aneis": "#1c8a4c"
+     },
+     "calcao": "#17181b",
+     "meias": "#17181b"
+    }
+   ],
+   "marca": "[por confirmar]",
+   "equip_nota": "Imagem da AFA TV na notícia da 15.ª jornada distrital de Sub-17 (Feirense B–Arrifanense), em dezembro de 2026. Falta confirmar qual é o principal."
   }
  },
  "usa": {
@@ -1842,7 +1877,8 @@
    "LUS": "LUSA",
    "MOU": "MOU",
    "ALC": "ALC",
-   "QUA": "QUA"
+   "QUA": "QUA",
+   "ARR": "ARF"
   },
   "sub17": {
    "FCP": "FCP",
@@ -1883,7 +1919,8 @@
    "GOU": "GOU",
    "ANC": "ANC",
    "ACA": "ASF",
-   "ESP": "ESC"
+   "ESP": "ESC",
+   "TAB": "TBE"
   },
   "sub15": {
    "FCP": "FCP",
@@ -1897,7 +1934,8 @@
    "EST": "EST",
    "FAR": "FAR",
    "POR": "POR",
-   "ANC": "ANC"
+   "ANC": "ANC",
+   "TAB": "TBE"
   },
   "sub15b": {
    "MOR": "MOR",

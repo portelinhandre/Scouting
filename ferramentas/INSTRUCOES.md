@@ -265,7 +265,7 @@ Páginas `/sport-football/<nome>`, 5 segundos entre pedidos (regras em "Fonte do
 - footballkitarchive.com recusa o Claude no robots.txt: não abrir.
 - Quando só há a legenda do clube, escreve as cores na descrição e deixa `camisola: null`.
 - O que mais rende: a imprensa local, com fotografias datadas desta época. Onde o `robots.txt` o permite, procura em `https://<site>/wp-json/wp/v2/posts?search=…&after=…` e em `/media?search=…`; o `og:image` do artigo dá a fotografia. Funcionaram: asbeiras.pt (Coimbra), ointerior.pt (Guarda), derbydeourem.pt, gazetadascaldas.pt, almeirinense.com, osetubalense.com, acores.rtp.pt, acorianooriental.pt, defesadeespinho.pt, terrasdegaia.pt, diariodominho.pt, noticiasdoberco.pt e amorafcsad.pt.
-- afatv.pt: a miniatura de cada jogo da 1.ª distrital de Aveiro mostra as camisolas da época. claw.pt: loja oficial com os conjuntos de jogo.
+- afatv.pt: a miniatura de cada jogo da 1.ª distrital de Aveiro mostra as camisolas da época. As notícias (`/noticias-futebol`) trazem fotografias dos escalões de formação. claw.pt: loja oficial com os conjuntos de jogo.
 - jornaldeca.pt (Cartaxo e Ouriquense) e record.pt (Taça feminina, com os adversários dos grandes) têm fotografias desta época. badaladas.pt proíbe leitura automática: não abrir.
 - Recusam robôs, não abrir: radiocondestavel.pt, futeboldistritaldeleiria.pt, coresdoespinho.com, rede11.pt.
 - **O equipamento do clube vale para todas as equipas dele: masculino, feminino e formação** (decisão do dono da plataforma). Basta uma fotografia desta época de qualquer uma; não escrevas "falta confirmar na feminina" nem "nos jovens".
