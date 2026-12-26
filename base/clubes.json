@@ -440,34 +440,52 @@
   "equipamentos": [
    {
     "tipo": "Principal",
-    "desc": "Camisola branca com pormenores amarelos, calção e meias amarelos",
+    "desc": "Riscas pretas e brancas, mangas pretas, calção e meias pretos",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#17181a",
+     "gola": "#17181a",
+     "riscas": "#17181a"
+    },
+    "calcao": "#17181a",
+    "meias": "#17181a"
+   },
+   {
+    "tipo": "Usado em jogo",
+    "desc": "Branco com pormenores amarelos, calção e meias amarelos",
     "camisola": {
      "base": "#ffffff",
      "manga": "#ffffff",
-     "gola": "#f4d316",
-     "riscas": null,
-     "ombro": null
+     "gola": "#f4d316"
     },
     "calcao": "#f4d316",
     "meias": "#f4d316"
    },
    {
-    "tipo": "Alternativo",
-    "desc": "[por confirmar]",
-    "camisola": null,
+    "tipo": "Guarda-redes",
+    "desc": "Amarelo com padrão",
+    "camisola": {
+     "base": "#f0d400",
+     "manga": "#f0d400",
+     "gola": "#f0d400"
+    },
     "calcao": null,
     "meias": null
    },
    {
     "tipo": "Guarda-redes",
-    "desc": "[por confirmar]",
-    "camisola": null,
+    "desc": "Vermelho com padrão",
+    "camisola": {
+     "base": "#d3202a",
+     "manga": "#d3202a",
+     "gola": "#d3202a"
+    },
     "calcao": null,
     "meias": null
    }
   ],
   "marca": "Claw",
-  "equip_nota": "Fotografias do Jornal de Desporto de 3 e 4 de outubro de 2026, em dois jogos fora. Falta confirmar se é este o principal.",
+  "equip_nota": "Principal e guarda-redes: loja oficial da Claw, kit de jogo de setembro de 2026. O branco foi fotografado pelo Jornal de Desporto em outubro de 2026, em dois jogos fora.",
   "pos_fonte": "zerozero"
  },
  "CMO": {
@@ -1224,11 +1242,15 @@
   "alcunhas": {},
   "equipamentos": [
    {
-    "tipo": "Principal",
-    "desc": "[por confirmar]",
-    "camisola": null,
+    "tipo": "Usado em jogo",
+    "desc": "Azul com vivos brancos, meias azuis",
+    "camisola": {
+     "base": "#1f4fb0",
+     "manga": "#1f4fb0",
+     "gola": "#1f4fb0"
+    },
     "calcao": null,
-    "meias": null
+    "meias": "#1f4fb0"
    },
    {
     "tipo": "Alternativo",
@@ -1246,7 +1268,7 @@
    }
   ],
   "marca": "Adidas",
-  "equip_nota": "Equipamentos por confirmar: não há modelos de jogo deste clube na Desportiva.",
+  "equip_nota": "Fotografia publicada pela Amora FC SAD nas notícias da equipa B, em novembro de 2026.",
   "nota": "Equipa B: sujeita às regras próprias das equipas B."
  },
  "LAG": {
@@ -1261,9 +1283,14 @@
   "alcunhas": {},
   "equipamentos": [
    {
-    "tipo": "Principal",
-    "desc": "[por confirmar]",
-    "camisola": null,
+    "tipo": "Camisola do clube",
+    "desc": "Riscas vermelhas e azuis",
+    "camisola": {
+     "base": "#c8202c",
+     "manga": "#c8202c",
+     "gola": "#c8202c",
+     "riscas": "#1f4fc8"
+    },
     "calcao": null,
     "meias": null
    },
@@ -1282,7 +1309,7 @@
     "meias": null
    }
   ],
-  "marca": null,
-  "equip_nota": "Equipamentos por confirmar: não há modelos de jogo deste clube na Desportiva."
+  "marca": "Select",
+  "equip_nota": "Camisola vestida pelo treinador na apresentação da equipa, em O Setubalense de 1 de setembro de 2026. Falta confirmar se é a de jogo."
  }
 }

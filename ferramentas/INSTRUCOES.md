@@ -264,3 +264,7 @@ Páginas `/sport-football/<nome>`, 5 segundos entre pedidos (regras em "Fonte do
 - Lojas que abrem: fcarouca.eu, www.boru.pt (catálogo de clubes regionais; Ançã e Alcanenense ainda sem produtos), amiense.pt, cfarmacenenses.pt/loja. A loja de www.clubedealbergaria.pt só tem camisolas de 2022/23 e 2025/26, e a do Espinho só 2025/26: **não usar**.
 - footballkitarchive.com recusa o Claude no robots.txt: não abrir.
 - Quando só há a legenda do clube, escreve as cores na descrição e deixa `camisola: null`.
+- O que mais rende: a imprensa local, com fotografias datadas desta época. Onde o `robots.txt` o permite, procura em `https://<site>/wp-json/wp/v2/posts?search=…&after=…` e em `/media?search=…`; o `og:image` do artigo dá a fotografia. Funcionaram: asbeiras.pt (Coimbra), ointerior.pt (Guarda), derbydeourem.pt, gazetadascaldas.pt, almeirinense.com, osetubalense.com, acores.rtp.pt, acorianooriental.pt, defesadeespinho.pt, terrasdegaia.pt, diariodominho.pt, noticiasdoberco.pt e amorafcsad.pt.
+- afatv.pt: a miniatura de cada jogo da 1.ª distrital de Aveiro mostra as camisolas da época. claw.pt: loja oficial com os conjuntos de jogo.
+- Recusam robôs, não abrir: radiocondestavel.pt, futeboldistritaldeleiria.pt, coresdoespinho.com, rede11.pt.
+- Se a fotografia for da equipa sénior ou masculina, di-lo na nota. Vê a data da fotografia, e não só a do artigo.

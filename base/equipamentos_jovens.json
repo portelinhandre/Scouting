@@ -1464,6 +1464,288 @@
    ],
    "marca": "[por confirmar]",
    "equip_nota": "Cores indicadas pela ADC Correlhã na apresentação do alternativo de 2026/27."
+  },
+  "U19": {
+   "equipamentos": [
+    {
+     "tipo": "Usado em jogo",
+     "desc": "Riscas azuis e vermelhas, calção azul, meias vermelhas",
+     "camisola": {
+      "base": "#c8202c",
+      "manga": "#1f55b0",
+      "gola": "#e8b81e",
+      "riscas": "#1f55b0"
+     },
+     "calcao": "#2a6cc8",
+     "meias": "#d3202a"
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "[por confirmar]",
+     "camisola": null,
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "[por confirmar]",
+   "equip_nota": "Fotografias do Diário As Beiras de dezembro de 2026. É da equipa sénior; falta confirmar se os escalões jovens usam o mesmo."
+  },
+  "GOU": {
+   "equipamentos": [
+    {
+     "tipo": "Usado em jogo",
+     "desc": "Todo roxo",
+     "camisola": {
+      "base": "#6a35a0",
+      "manga": "#6a35a0",
+      "gola": "#6a35a0"
+     },
+     "calcao": "#6a35a0",
+     "meias": "#6a35a0"
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "[por confirmar]",
+     "camisola": null,
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "[por confirmar]",
+   "equip_nota": "Fotografia de O Interior de dezembro de 2026. É da equipa sénior; falta confirmar se os escalões jovens usam o mesmo."
+  },
+  "MNT": {
+   "equipamentos": [
+    {
+     "tipo": "Usado em jogo",
+     "desc": "Verde-escuro com punhos brancos, calção branco, meias verdes",
+     "camisola": {
+      "base": "#14533c",
+      "manga": "#14533c",
+      "gola": "#14533c"
+     },
+     "calcao": "#ffffff",
+     "meias": "#14533c"
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "[por confirmar]",
+     "camisola": null,
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "[por confirmar]",
+   "equip_nota": "Fotografias do Diário As Beiras de setembro e outubro de 2026. É da equipa sénior; falta confirmar se os escalões jovens usam o mesmo."
+  },
+  "ANC": {
+   "equipamentos": [
+    {
+     "tipo": "Usado em jogo",
+     "desc": "Listas horizontais verdes e brancas, calção preto, meias verdes",
+     "camisola": {
+      "base": "#f4f6f4",
+      "manga": "#1c7d45",
+      "gola": "#1c7d45",
+      "aneis": "#1c7d45"
+     },
+     "calcao": "#17181a",
+     "meias": "#1f9a50"
+    },
+    {
+     "tipo": "Usado em jogo",
+     "desc": "Verde com padrão, calção e meias verdes",
+     "camisola": {
+      "base": "#1f8a5c",
+      "manga": "#1f8a5c",
+      "gola": "#1f8a5c"
+     },
+     "calcao": "#1f8a5c",
+     "meias": "#2aa870"
+    }
+   ],
+   "marca": "[por confirmar]",
+   "equip_nota": "Fotografias do Diário As Beiras de setembro a dezembro de 2026. É da equipa sénior; falta confirmar se os escalões jovens usam o mesmo."
+  },
+  "ASF": {
+   "equipamentos": [
+    {
+     "tipo": "Usado em jogo",
+     "desc": "Todo preto",
+     "camisola": {
+      "base": "#17181a",
+      "manga": "#17181a",
+      "gola": "#17181a"
+     },
+     "calcao": "#17181a",
+     "meias": "#17181a"
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "[por confirmar]",
+     "camisola": null,
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "Puma",
+   "equip_nota": "Fotografia do Diário As Beiras do jogo com o União 1919, em dezembro de 2026. É da equipa sénior; falta confirmar se os escalões jovens usam o mesmo."
+  },
+  "ESC": {
+   "equipamentos": [
+    {
+     "tipo": "Usado em jogo",
+     "desc": "Riscas pretas e brancas, calção e meias pretos",
+     "camisola": {
+      "base": "#f6f6f8",
+      "manga": "#f6f6f8",
+      "gola": "#17181a",
+      "riscas": "#17181a"
+     },
+     "calcao": "#17181a",
+     "meias": "#17181a"
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "[por confirmar]",
+     "camisola": null,
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "[por confirmar]",
+   "equip_nota": "Fotografias da Defesa de Espinho de setembro a dezembro de 2026. É da equipa sénior; falta confirmar se os escalões jovens usam o mesmo."
+  },
+  "TRA": {
+   "equipamentos": [
+    {
+     "tipo": "Usado em jogo",
+     "desc": "Vermelho com vivos pretos, calção branco ou preto",
+     "camisola": {
+      "base": "#d3202a",
+      "manga": "#d3202a",
+      "gola": "#17181a"
+     },
+     "calcao": "#ffffff",
+     "meias": "#d3202a"
+    },
+    {
+     "tipo": "Usado em jogo",
+     "desc": "Todo branco",
+     "camisola": {
+      "base": "#f6f6f8",
+      "manga": "#f6f6f8",
+      "gola": "#f6f6f8"
+     },
+     "calcao": "#f6f6f8",
+     "meias": "#f6f6f8"
+    }
+   ],
+   "marca": "[por confirmar]",
+   "equip_nota": "Fotografias de O Interior: vermelho em dezembro e branco em outubro de 2026. É da equipa sénior; falta confirmar se os escalões jovens usam o mesmo."
+  },
+  "CEL": {
+   "equipamentos": [
+    {
+     "tipo": "Usado em jogo",
+     "desc": "Listas horizontais verdes e brancas, calção preto ou branco",
+     "camisola": {
+      "base": "#f4f6f4",
+      "manga": "#1c9a50",
+      "gola": "#17181a",
+      "aneis": "#1c9a50"
+     },
+     "calcao": "#17181a",
+     "meias": "#1c9a50"
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "[por confirmar]",
+     "camisola": null,
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "[por confirmar]",
+   "equip_nota": "Fotografias de O Interior de novembro e dezembro de 2026. É da equipa sénior; falta confirmar se os escalões jovens usam o mesmo."
+  },
+  "CON": {
+   "equipamentos": [
+    {
+     "tipo": "Usado em jogo",
+     "desc": "Listas horizontais verdes e brancas, calção e meias verdes",
+     "camisola": {
+      "base": "#f4f6f4",
+      "manga": "#1c9a50",
+      "gola": "#1c9a50",
+      "aneis": "#1c9a50"
+     },
+     "calcao": "#1c9a50",
+     "meias": "#1c9a50"
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "[por confirmar]",
+     "camisola": null,
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "[por confirmar]",
+   "equip_nota": "Fotografia de A Voz de Trás-os-Montes do jogo em Vila Real, em novembro de 2026. É da equipa sénior; falta confirmar se os escalões jovens usam o mesmo."
+  },
+  "LUSA": {
+   "equipamentos": [
+    {
+     "tipo": "Usado em jogo",
+     "desc": "Listas horizontais verdes e brancas, calção verde ou preto",
+     "camisola": {
+      "base": "#f4f6f4",
+      "manga": "#1c8a4c",
+      "gola": "#1c8a4c",
+      "aneis": "#1c8a4c"
+     },
+     "calcao": "#1c8a4c",
+     "meias": "#1c8a4c"
+    },
+    {
+     "tipo": "Usado em jogo",
+     "desc": "Verde",
+     "camisola": {
+      "base": "#1c8a4c",
+      "manga": "#1c8a4c",
+      "gola": "#1c8a4c"
+     },
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "[por confirmar]",
+   "equip_nota": "Imagens da RTP Açores de jogos dos juniores em novembro e dezembro de 2026."
+  },
+  "MOU": {
+   "equipamentos": [
+    {
+     "tipo": "Usado em jogo",
+     "desc": "Amarelo, calção e meias pretos",
+     "camisola": {
+      "base": "#f2cf1c",
+      "manga": "#f2cf1c",
+      "gola": "#17181a"
+     },
+     "calcao": "#17181a",
+     "meias": "#17181a"
+    },
+    {
+     "tipo": "Alternativo",
+     "desc": "[por confirmar]",
+     "camisola": null,
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "Adidas",
+   "equip_nota": "Fotografias da Amora FC SAD do jogo de Sub-19, em outubro de 2026."
   }
  },
  "usa": {
@@ -1500,7 +1782,13 @@
    "LOU": "LUL",
    "GON": "GON",
    "POR": "POR",
-   "MIR": "MIR"
+   "MIR": "MIR",
+   "UNI": "U19",
+   "GOU": "GOU",
+   "TRA": "TRA",
+   "CON": "CON",
+   "LUS": "LUSA",
+   "MOU": "MOU"
   },
   "sub17": {
    "FCP": "FCP",
@@ -1537,7 +1825,11 @@
    "BOA": "BOA",
    "OEI": "OEI",
    "POR": "POR",
-   "ALM": "ADA"
+   "ALM": "ADA",
+   "GOU": "GOU",
+   "ANC": "ANC",
+   "ACA": "ASF",
+   "ESP": "ESC"
   },
   "sub15": {
    "FCP": "FCP",
@@ -1550,7 +1842,8 @@
    "SCP": "SCP",
    "EST": "EST",
    "FAR": "FAR",
-   "POR": "POR"
+   "POR": "POR",
+   "ANC": "ANC"
   },
   "sub15b": {
    "MOR": "MOR",
@@ -1575,7 +1868,9 @@
    "AMI": "AMI",
    "MAR": "MRH",
    "UNI": "GUS",
-   "COR": "CRL"
+   "COR": "CRL",
+   "MON": "MNT",
+   "CEL": "CEL"
   },
   "sub23": {
    "SCP": "SCP",

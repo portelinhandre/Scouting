@@ -341,10 +341,14 @@
  "RAC": {
   "equipamentos": [
    {
-    "tipo": "Principal",
-    "desc": "[por confirmar]",
-    "camisola": null,
-    "calcao": null,
+    "tipo": "Usado em jogo",
+    "desc": "Laranja, calção preto",
+    "camisola": {
+     "base": "#e8641e",
+     "manga": "#e8641e",
+     "gola": "#17181a"
+    },
+    "calcao": "#17181a",
     "meias": null
    },
    {
@@ -356,14 +360,18 @@
    }
   ],
   "marca": "Claw",
-  "equip_nota": "Cores desta época por confirmar."
+  "equip_nota": "Fotografia de jogo publicada por O Setubalense em novembro de 2026."
  },
  "VAL": {
   "equipamentos": [
    {
-    "tipo": "Principal",
-    "desc": "[por confirmar]",
-    "camisola": null,
+    "tipo": "Usado em jogo",
+    "desc": "Amarelo com gola e números azuis",
+    "camisola": {
+     "base": "#f0cc1c",
+     "manga": "#f0cc1c",
+     "gola": "#263a86"
+    },
     "calcao": null,
     "meias": null
    },
@@ -375,8 +383,8 @@
     "meias": null
    }
   ],
-  "marca": "",
-  "equip_nota": "Cores e marca desta época por confirmar."
+  "marca": "[por confirmar]",
+  "equip_nota": "Fotografia do Terras de Gaia da vitória sobre o Rio Ave, em setembro de 2026."
  },
  "SLBB": {
   "equipamentos": [
@@ -1688,5 +1696,360 @@
   ],
   "marca": "[por confirmar]",
   "equip_nota": "Camisolas à venda na loja oficial em dezembro de 2026. A loja não indica a época."
+ },
+ "OUR": {
+  "equipamentos": [
+   {
+    "tipo": "Usado em jogo",
+    "desc": "Azul com vivos brancos, calção e meias azuis",
+    "camisola": {
+     "base": "#2a78cf",
+     "manga": "#2a78cf",
+     "gola": "#2a78cf"
+    },
+    "calcao": "#2a78cf",
+    "meias": "#2a78cf"
+   },
+   {
+    "tipo": "Usado em jogo",
+    "desc": "Vermelho com mangas pretas, calção preto",
+    "camisola": {
+     "base": "#c81e35",
+     "manga": "#17181a",
+     "gola": "#17181a"
+    },
+    "calcao": "#17181a",
+    "meias": null
+   }
+  ],
+  "marca": "Joma",
+  "equip_nota": "Fotografias do Derby de Ourém de setembro, novembro e dezembro de 2026. Falta confirmar qual é o principal."
+ },
+ "VGF": {
+  "equipamentos": [
+   {
+    "tipo": "Usado em jogo",
+    "desc": "Branco com faixa preta na diagonal",
+    "camisola": {
+     "base": "#f6f6f8",
+     "manga": "#f6f6f8",
+     "gola": "#17181a",
+     "faixa": "#17181a"
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "Adidas",
+  "equip_nota": "Fotografias do Derby de Ourém de setembro e outubro de 2026, da equipa masculina. Falta confirmar se a feminina usa o mesmo."
+ },
+ "ADF": {
+  "equipamentos": [
+   {
+    "tipo": "Usado em jogo",
+    "desc": "Todo preto",
+    "camisola": {
+     "base": "#1b1c20",
+     "manga": "#1b1c20",
+     "gola": "#1b1c20"
+    },
+    "calcao": "#1b1c20",
+    "meias": "#1b1c20"
+   },
+   {
+    "tipo": "Usado em jogo",
+    "desc": "Todo laranja-avermelhado",
+    "camisola": {
+     "base": "#e8401c",
+     "manga": "#e8401c",
+     "gola": "#e8401c"
+    },
+    "calcao": "#e8401c",
+    "meias": "#e8401c"
+   }
+  ],
+  "marca": "[por confirmar]",
+  "equip_nota": "Fotografias da Gazeta das Caldas: preto em setembro e laranja em outubro de 2026, no jogo da Taça em Sacavém. O laranja é da Adidas."
+ },
+ "VPP": {
+  "equipamentos": [
+   {
+    "tipo": "Usado em jogo",
+    "desc": "Riscas verdes e brancas, com vivos amarelos, calção e meias verdes",
+    "camisola": {
+     "base": "#f4f6f4",
+     "manga": "#1f9a50",
+     "gola": "#f0c81e",
+     "riscas": "#1f9a50"
+    },
+    "calcao": "#1f9a50",
+    "meias": "#1f9a50"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "Juvan",
+  "equip_nota": "Fotografias do Açoriano Oriental de novembro de 2026. Marca anunciada pelo clube."
+ },
+ "CAC": {
+  "equipamentos": [
+   {
+    "tipo": "Usado em jogo",
+    "desc": "Amarelo, calção azul, meias amarelas",
+    "camisola": {
+     "base": "#f2d21a",
+     "manga": "#f2d21a",
+     "gola": "#f2d21a"
+    },
+    "calcao": "#1f4aa0",
+    "meias": "#f2d21a"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "[por confirmar]",
+  "equip_nota": "Imagem da RTP Açores do jogo com o Vitória do Pico da Pedra, em outubro de 2026."
+ },
+ "MOC": {
+  "equipamentos": [
+   {
+    "tipo": "Usado em jogo",
+    "desc": "Amarelo; falta o pormenor",
+    "camisola": {
+     "base": "#f2cf1c",
+     "manga": "#f2cf1c",
+     "gola": "#f2cf1c"
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "[por confirmar]",
+  "equip_nota": "Fotografia da Rádio Hertz do jogo da equipa masculina em Tomar, em novembro de 2026. Falta confirmar se a feminina usa o mesmo."
+ },
+ "ALM": {
+  "equipamentos": [
+   {
+    "tipo": "Usado em jogo",
+    "desc": "Todo azul",
+    "camisola": {
+     "base": "#1f4fc0",
+     "manga": "#1f4fc0",
+     "gola": "#1f4fc0"
+    },
+    "calcao": "#1f4fc0",
+    "meias": "#1f4fc0"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "[por confirmar]",
+  "equip_nota": "Fotografia da equipa sénior masculina em O Almeirinense, em outubro de 2026. Falta confirmar se os escalões femininos usam o mesmo."
+ },
+ "UNI": {
+  "equipamentos": [
+   {
+    "tipo": "Usado em jogo",
+    "desc": "Riscas azuis e vermelhas, calção azul, meias vermelhas",
+    "camisola": {
+     "base": "#c8202c",
+     "manga": "#1f55b0",
+     "gola": "#e8b81e",
+     "riscas": "#1f55b0"
+    },
+    "calcao": "#2a6cc8",
+    "meias": "#d3202a"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "[por confirmar]",
+  "equip_nota": "Fotografias do Diário As Beiras de dezembro de 2026. É da equipa sénior; falta confirmar se os escalões jovens usam o mesmo."
+ },
+ "GOU": {
+  "equipamentos": [
+   {
+    "tipo": "Usado em jogo",
+    "desc": "Todo roxo",
+    "camisola": {
+     "base": "#6a35a0",
+     "manga": "#6a35a0",
+     "gola": "#6a35a0"
+    },
+    "calcao": "#6a35a0",
+    "meias": "#6a35a0"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "[por confirmar]",
+  "equip_nota": "Fotografia de O Interior de dezembro de 2026. É da equipa sénior; falta confirmar se os escalões jovens usam o mesmo."
+ },
+ "MER": {
+  "equipamentos": [
+   {
+    "tipo": "Usado em jogo",
+    "desc": "Todo preto",
+    "camisola": {
+     "base": "#17181a",
+     "manga": "#17181a",
+     "gola": "#17181a"
+    },
+    "calcao": "#17181a",
+    "meias": "#17181a"
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Todo laranja",
+    "camisola": {
+     "base": "#f07a28",
+     "manga": "#f07a28",
+     "gola": "#f07a28"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "Puma",
+  "equip_nota": "Fotografia do Diário do Minho da equipa sénior masculina, de 28 de outubro de 2026. Falta confirmar se a feminina usa o mesmo."
+ },
+ "LOB": {
+  "equipamentos": [
+   {
+    "tipo": "Usado em jogo",
+    "desc": "Azul com padrão e gola branca, calção azul",
+    "camisola": {
+     "base": "#1f4a9c",
+     "manga": "#1f4a9c",
+     "gola": "#f6f6f8"
+    },
+    "calcao": "#1f55a8",
+    "meias": null
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "Zemig",
+  "equip_nota": "Imagens da AFA TV dos jogos da equipa sénior masculina em 2026/27. Falta confirmar se a feminina usa o mesmo."
+ },
+ "ARG": {
+  "equipamentos": [
+   {
+    "tipo": "Usado em jogo",
+    "desc": "Preto com gola e punhos brancos, calção preto",
+    "camisola": {
+     "base": "#1b1c20",
+     "manga": "#1b1c20",
+     "gola": "#f6f6f8"
+    },
+    "calcao": "#1b1c20",
+    "meias": null
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "Playoff",
+  "equip_nota": "Imagens da AFA TV dos jogos da equipa sénior masculina em 2026/27. Falta confirmar se a feminina usa o mesmo."
+ },
+ "RON": {
+  "equipamentos": [
+   {
+    "tipo": "Usado em jogo",
+    "desc": "Todo preto",
+    "camisola": {
+     "base": "#17181f",
+     "manga": "#17181f",
+     "gola": "#17181f"
+    },
+    "calcao": "#17181f",
+    "meias": "#17181f"
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Roxo, meias brancas",
+    "camisola": {
+     "base": "#6a2fa0",
+     "manga": "#6a2fa0",
+     "gola": "#6a2fa0"
+    },
+    "calcao": "#6a2fa0",
+    "meias": "#f6f6f8"
+   }
+  ],
+  "marca": "[por confirmar]",
+  "equip_nota": "Fotografia do Notícias do Berço da equipa Sub-19 feminina, em setembro de 2026."
+ },
+ "ADE": {
+  "equipamentos": [
+   {
+    "tipo": "Camisola do clube",
+    "desc": "Verde, calção preto, meias verdes",
+    "camisola": {
+     "base": "#1f8a4c",
+     "manga": "#1f8a4c",
+     "gola": "#1f8a4c"
+    },
+    "calcao": "#17181a",
+    "meias": "#1f8a4c"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "[por confirmar]",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "[por confirmar]",
+  "equip_nota": "Cartaz do clube para o início dos treinos da formação, em setembro de 2026. Falta confirmar se é o equipamento de jogo da equipa feminina."
  }
 }
