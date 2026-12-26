@@ -621,7 +621,10 @@
      "data": "2026-12-08",
      "casa": "RAC",
      "fora": "MAR",
-     "golos": null
+     "golos": [
+      3,
+      0
+     ]
     },
     {
      "j": 9,
@@ -753,12 +756,8 @@
     }
    ],
    "zona": "A linha separa os seis primeiros, que jogam o apuramento de campeão, dos seis da manutenção e descida.",
-   "aviso": "Falta um resultado (Racing Power–Marítimo) e o Albergaria–Vitória SC, adiado para 3 de janeiro. A tabela conta os 64 jogos com resultado; os seis apurados já estão decididos.",
+   "aviso": "Só falta o Albergaria–Vitória SC, adiado para 3 de janeiro. Os seis apurados já estão decididos.",
    "notas": {
-    "TOR": "O 1–1 com o SC Braga (9.ª jornada) vem de uma só fonte.",
-    "BRA": "O 1–1 com o Torreense (9.ª jornada) vem de uma só fonte.",
-    "RAC": "Do Racing Power–Marítimo (9.ª jornada) só se conhece o 1–0 ao intervalo; falta o resultado final.",
-    "MAR": "Do Racing Power–Marítimo (9.ª jornada) só se conhece o 1–0 ao intervalo; falta o resultado final.",
     "ALB": "O jogo com o Vitória SC foi adiado para 3 de janeiro.",
     "VSC": "O jogo com o Albergaria foi adiado para 3 de janeiro."
    },

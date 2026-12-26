@@ -1647,9 +1647,11 @@
      "j": 8,
      "casa": "TOR",
      "fora": "VFC",
-     "golos": null,
-     "data": null,
-     "desfecho": "V"
+     "golos": [
+      2,
+      1
+     ],
+     "data": null
     },
     {
      "j": 9,
@@ -1736,11 +1738,10 @@
      "casa": "REA",
      "fora": "TOR",
      "golos": [
-      0,
+      1,
       2
      ],
-     "data": null,
-     "deduzido": true
+     "data": null
     },
     {
      "j": 10,
@@ -1808,7 +1809,7 @@
      "fora": "TOR",
      "golos": [
       0,
-      1
+      2
      ],
      "data": null
     },
@@ -1916,9 +1917,11 @@
      "j": 14,
      "casa": "AMO",
      "fora": "TOR",
-     "golos": null,
-     "data": null,
-     "desfecho": "D"
+     "golos": [
+      1,
+      2
+     ],
+     "data": null
     },
     {
      "j": 14,
@@ -1975,11 +1978,10 @@
      "casa": "REA",
      "fora": "ALV",
      "golos": [
-      3,
+      2,
       1
      ],
-     "data": null,
-     "deduzido": true
+     "data": null
     },
     {
      "j": 15,
@@ -1995,9 +1997,12 @@
      "j": 15,
      "casa": "VFC",
      "fora": "AMO",
-     "golos": null,
+     "golos": [
+      0,
+      0
+     ],
      "data": null,
-     "desfecho": "E"
+     "deduzido": true
     },
     {
      "j": 16,
