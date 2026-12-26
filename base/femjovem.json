@@ -902,12 +902,82 @@
    "jogos": [
     {
      "j": 1,
+     "data": "2026-09-19",
+     "casa": "AMO",
+     "fora": "SEI",
+     "golos": [
+      2,
+      0
+     ]
+    },
+    {
+     "j": 1,
+     "data": "2026-09-19",
+     "casa": "TOR",
+     "fora": "FEI",
+     "golos": [
+      12,
+      0
+     ]
+    },
+    {
+     "j": 1,
+     "data": "2026-09-19",
+     "casa": "EST",
+     "fora": "BRA",
+     "golos": [
+      2,
+      8
+     ]
+    },
+    {
+     "j": 1,
+     "data": "2026-09-19",
+     "casa": "LPS",
+     "fora": "RTI",
+     "golos": [
+      1,
+      1
+     ]
+    },
+    {
+     "j": 1,
+     "data": "2026-09-19",
+     "casa": "SLB",
+     "fora": "VAL",
+     "golos": [
+      6,
+      0
+     ]
+    },
+    {
+     "j": 1,
      "data": "2026-09-20",
      "casa": "FCP",
      "fora": "SCP",
      "golos": [
       2,
       1
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-09-27",
+     "casa": "SCP",
+     "fora": "LPS",
+     "golos": [
+      2,
+      0
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-09-27",
+     "casa": "VAL",
+     "fora": "EST",
+     "golos": [
+      0,
+      3
      ]
     },
     {
@@ -921,6 +991,56 @@
      ]
     },
     {
+     "j": 2,
+     "data": "2026-09-27",
+     "casa": "RTI",
+     "fora": "AMO",
+     "golos": [
+      0,
+      0
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-09-27",
+     "casa": "FEI",
+     "fora": "SLB",
+     "golos": [
+      0,
+      3
+     ]
+    },
+    {
+     "j": 2,
+     "data": "2026-09-27",
+     "casa": "SEI",
+     "fora": "TOR",
+     "golos": [
+      0,
+      8
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-17",
+     "casa": "SLB",
+     "fora": "SEI",
+     "golos": [
+      14,
+      0
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-18",
+     "casa": "TOR",
+     "fora": "RTI",
+     "golos": [
+      3,
+      0
+     ]
+    },
+    {
      "j": 3,
      "data": "2026-10-18",
      "casa": "EST",
@@ -931,12 +1051,92 @@
      ]
     },
     {
+     "j": 3,
+     "data": "2026-10-18",
+     "casa": "VAL",
+     "fora": "FEI",
+     "golos": [
+      2,
+      1
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-18",
+     "casa": "LPS",
+     "fora": "BRA",
+     "golos": [
+      3,
+      2
+     ]
+    },
+    {
+     "j": 3,
+     "data": "2026-10-18",
+     "casa": "AMO",
+     "fora": "SCP",
+     "golos": [
+      0,
+      3
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-10-25",
+     "casa": "TOR",
+     "fora": "SLB",
+     "golos": [
+      1,
+      3
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-10-25",
+     "casa": "BRA",
+     "fora": "RTI",
+     "golos": [
+      1,
+      0
+     ]
+    },
+    {
      "j": 4,
      "data": "2026-10-25",
      "casa": "FCP",
      "fora": "SEI",
      "golos": [
       5,
+      0
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-10-25",
+     "casa": "EST",
+     "fora": "SCP",
+     "golos": [
+      1,
+      3
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-10-25",
+     "casa": "AMO",
+     "fora": "VAL",
+     "golos": [
+      3,
+      3
+     ]
+    },
+    {
+     "j": 4,
+     "data": "2026-10-25",
+     "casa": "LPS",
+     "fora": "FEI",
+     "golos": [
+      9,
       0
      ]
     },
@@ -951,146 +1151,24 @@
      ]
     },
     {
-     "j": 6,
-     "data": "2026-11-07",
-     "casa": "FCP",
+     "j": 5,
+     "data": "2026-10-31",
+     "casa": "SEI",
      "fora": "LPS",
      "golos": [
-      1,
-      0
+      0,
+      4
      ]
     },
     {
-     "j": 7,
-     "data": "2026-11-14",
-     "casa": "AMO",
-     "fora": "FCP",
-     "golos": [
-      2,
-      2
-     ]
-    },
-    {
-     "j": 8,
-     "data": "2026-11-21",
-     "casa": "FCP",
-     "fora": "TOR",
-     "golos": [
-      1,
-      2
-     ]
-    },
-    {
-     "j": 9,
-     "data": "2026-12-05",
-     "casa": "SLB",
-     "fora": "FCP",
-     "golos": [
-      5,
-      0
-     ]
-    },
-    {
-     "j": 10,
-     "data": "2026-11-29",
-     "casa": "FCP",
-     "fora": "VAL",
-     "golos": [
-      2,
-      0
-     ]
-    },
-    {
-     "j": 11,
-     "data": "2027-01-10",
+     "j": 5,
+     "data": "2026-10-31",
      "casa": "FEI",
-     "fora": "FCP",
-     "golos": null,
-     "hora": "15:00"
-    },
-    {
-     "j": 12,
-     "data": "2027-01-16",
-     "casa": "SCP",
-     "fora": "FCP",
-     "golos": null
-    },
-    {
-     "j": 13,
-     "data": "2027-01-30",
-     "casa": "FCP",
-     "fora": "BRA",
-     "golos": null
-    },
-    {
-     "j": 14,
-     "data": "2027-02-13",
-     "casa": "FCP",
-     "fora": "EST",
-     "golos": null
-    },
-    {
-     "j": 15,
-     "data": "2027-02-20",
-     "casa": "SEI",
-     "fora": "FCP",
-     "golos": null
-    },
-    {
-     "j": 16,
-     "data": "2027-03-13",
-     "casa": "FCP",
-     "fora": "RTI",
-     "golos": null
-    },
-    {
-     "j": 17,
-     "data": "2027-04-03",
-     "casa": "LPS",
-     "fora": "FCP",
-     "golos": null
-    },
-    {
-     "j": 18,
-     "data": "2027-04-10",
-     "casa": "FCP",
      "fora": "AMO",
-     "golos": null
-    },
-    {
-     "j": 19,
-     "data": "2027-05-02",
-     "casa": "TOR",
-     "fora": "FCP",
-     "golos": null
-    },
-    {
-     "j": 20,
-     "data": "2027-05-16",
-     "casa": "FCP",
-     "fora": "SLB",
-     "golos": null
-    },
-    {
-     "j": 21,
-     "data": "2027-05-22",
-     "casa": "VAL",
-     "fora": "FCP",
-     "golos": null
-    },
-    {
-     "j": 22,
-     "data": "2027-05-29",
-     "casa": "FCP",
-     "fora": "FEI",
-     "golos": null
-    },
-    {
-     "j": 1,
-     "data": "2026-09-19",
-     "casa": "LPS",
-     "fora": "RTI",
-     "golos": null
+     "golos": [
+      1,
+      3
+     ]
     },
     {
      "j": 5,
@@ -1105,21 +1183,41 @@
     {
      "j": 5,
      "data": "2026-10-31",
-     "casa": "SEI",
-     "fora": "LPS",
+     "casa": "VAL",
+     "fora": "TOR",
      "golos": [
       0,
-      4
+      6
      ]
     },
     {
-     "j": 4,
-     "data": "2026-10-25",
-     "casa": "EST",
-     "fora": "SCP",
+     "j": 5,
+     "data": "2026-11-01",
+     "casa": "SCP",
+     "fora": "BRA",
      "golos": [
       1,
-      3
+      0
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-07",
+     "casa": "RTI",
+     "fora": "SLB",
+     "golos": [
+      2,
+      5
+     ]
+    },
+    {
+     "j": 6,
+     "data": "2026-11-07",
+     "casa": "FCP",
+     "fora": "LPS",
+     "golos": [
+      1,
+      0
      ]
     },
     {
@@ -1130,174 +1228,6 @@
      "golos": [
       7,
       1
-     ]
-    },
-    {
-     "j": 7,
-     "data": "2026-11-14",
-     "casa": "TOR",
-     "fora": "BRA",
-     "golos": [
-      0,
-      3
-     ]
-    },
-    {
-     "j": 8,
-     "data": "2026-11-21",
-     "casa": "BRA",
-     "fora": "SLB",
-     "golos": [
-      1,
-      2
-     ]
-    },
-    {
-     "j": 8,
-     "data": "2026-11-22",
-     "casa": "SCP",
-     "fora": "VAL",
-     "golos": [
-      5,
-      1
-     ]
-    },
-    {
-     "j": 9,
-     "data": "2026-12-06",
-     "casa": "VAL",
-     "fora": "BRA",
-     "golos": null,
-     "des": "D"
-    },
-    {
-     "j": 9,
-     "data": "2026-12-06",
-     "casa": "FEI",
-     "fora": "SCP",
-     "golos": [
-      0,
-      8
-     ]
-    },
-    {
-     "j": null,
-     "data": "2026-11-28",
-     "casa": "SLB",
-     "fora": "SCP",
-     "golos": [
-      1,
-      0
-     ]
-    },
-    {
-     "j": null,
-     "data": null,
-     "casa": "SLB",
-     "fora": "TOR",
-     "golos": [
-      3,
-      1
-     ]
-    },
-    {
-     "j": 10,
-     "data": "2026-12-20",
-     "casa": "AMO",
-     "fora": "TOR",
-     "golos": [
-      0,
-      2
-     ]
-    },
-    {
-     "j": 10,
-     "data": "2027-01-03",
-     "casa": "BRA",
-     "fora": "FEI",
-     "golos": null,
-     "hora": "15:00"
-    },
-    {
-     "j": 10,
-     "data": "2027-01-03",
-     "casa": "EST",
-     "fora": "RTI",
-     "golos": null,
-     "hora": "15:00"
-    },
-    {
-     "j": 10,
-     "data": "2027-01-03",
-     "casa": "LPS",
-     "fora": "SLB",
-     "golos": null,
-     "hora": "15:00"
-    },
-    {
-     "j": 11,
-     "data": "2027-01-10",
-     "casa": "SCP",
-     "fora": "RTI",
-     "golos": null,
-     "hora": "15:00"
-    },
-    {
-     "j": 12,
-     "data": "2027-01-16",
-     "casa": "VAL",
-     "fora": "SLB",
-     "golos": null,
-     "hora": "15:00"
-    },
-    {
-     "j": 2,
-     "data": "2026-09-27",
-     "casa": "FEI",
-     "fora": "SLB",
-     "golos": [
-      0,
-      3
-     ]
-    },
-    {
-     "j": 3,
-     "data": "2026-10-18",
-     "casa": "VAL",
-     "fora": "FEI",
-     "golos": [
-      2,
-      1
-     ]
-    },
-    {
-     "j": 4,
-     "data": "2026-10-25",
-     "casa": "LPS",
-     "fora": "FEI",
-     "golos": [
-      9,
-      0
-     ]
-    },
-    {
-     "j": 4,
-     "data": "2026-10-25",
-     "casa": "AMO",
-     "fora": "VAL",
-     "golos": [
-      3,
-      3
-     ]
-    },
-    {
-     "j": 5,
-     "data": "2026-10-31",
-     "casa": "FEI",
-     "fora": "AMO",
-     "golos": [
-      1,
-      3
      ]
     },
     {
@@ -1321,14 +1251,11 @@
      ]
     },
     {
-     "j": 7,
-     "data": "2026-11-14",
-     "casa": "FEI",
-     "fora": "SEI",
-     "golos": [
-      3,
-      0
-     ]
+     "j": 6,
+     "data": "2027-04-04",
+     "casa": "SCP",
+     "fora": "TOR",
+     "golos": null
     },
     {
      "j": 7,
@@ -1343,8 +1270,68 @@
     {
      "j": 7,
      "data": "2026-11-14",
+     "casa": "AMO",
+     "fora": "FCP",
+     "golos": [
+      2,
+      2
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-11-14",
+     "casa": "TOR",
+     "fora": "BRA",
+     "golos": [
+      0,
+      3
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-11-14",
      "casa": "VAL",
      "fora": "RTI",
+     "golos": [
+      1,
+      2
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-11-14",
+     "casa": "FEI",
+     "fora": "SEI",
+     "golos": [
+      3,
+      0
+     ]
+    },
+    {
+     "j": 7,
+     "data": "2026-11-28",
+     "casa": "SLB",
+     "fora": "SCP",
+     "golos": [
+      1,
+      0
+     ]
+    },
+    {
+     "j": 8,
+     "data": "2026-11-21",
+     "casa": "FCP",
+     "fora": "TOR",
+     "golos": [
+      1,
+      2
+     ]
+    },
+    {
+     "j": 8,
+     "data": "2026-11-21",
+     "casa": "BRA",
+     "fora": "SLB",
      "golos": [
       1,
       2
@@ -1361,6 +1348,162 @@
      ]
     },
     {
+     "j": 8,
+     "data": "2026-11-22",
+     "casa": "RTI",
+     "fora": "FEI",
+     "golos": [
+      4,
+      2
+     ]
+    },
+    {
+     "j": 8,
+     "data": "2026-11-22",
+     "casa": "SCP",
+     "fora": "VAL",
+     "golos": [
+      5,
+      1
+     ]
+    },
+    {
+     "j": 8,
+     "data": "2026-11-29",
+     "casa": "LPS",
+     "fora": "AMO",
+     "golos": [
+      2,
+      2
+     ]
+    },
+    {
+     "j": 9,
+     "data": "2026-12-05",
+     "casa": "SLB",
+     "fora": "FCP",
+     "golos": [
+      5,
+      0
+     ]
+    },
+    {
+     "j": 9,
+     "data": "2026-12-05",
+     "casa": "TOR",
+     "fora": "LPS",
+     "golos": [
+      1,
+      0
+     ]
+    },
+    {
+     "j": 9,
+     "data": "2026-12-05",
+     "casa": "SEI",
+     "fora": "RTI",
+     "golos": [
+      1,
+      1
+     ]
+    },
+    {
+     "j": 9,
+     "data": "2026-12-06",
+     "casa": "EST",
+     "fora": "AMO",
+     "golos": [
+      3,
+      0
+     ]
+    },
+    {
+     "j": 9,
+     "data": "2026-12-06",
+     "casa": "FEI",
+     "fora": "SCP",
+     "golos": [
+      0,
+      8
+     ]
+    },
+    {
+     "j": 9,
+     "data": "2026-12-06",
+     "casa": "VAL",
+     "fora": "BRA",
+     "golos": [
+      0,
+      7
+     ]
+    },
+    {
+     "j": 10,
+     "data": "2026-11-29",
+     "casa": "FCP",
+     "fora": "VAL",
+     "golos": [
+      2,
+      0
+     ]
+    },
+    {
+     "j": 10,
+     "data": "2026-12-20",
+     "casa": "AMO",
+     "fora": "TOR",
+     "golos": [
+      0,
+      2
+     ]
+    },
+    {
+     "j": 10,
+     "data": "2027-01-03",
+     "casa": "LPS",
+     "fora": "SLB",
+     "golos": null,
+     "hora": "15:00"
+    },
+    {
+     "j": 10,
+     "data": "2027-01-03",
+     "casa": "EST",
+     "fora": "RTI",
+     "golos": null,
+     "hora": "15:00"
+    },
+    {
+     "j": 10,
+     "data": "2027-01-03",
+     "casa": "BRA",
+     "fora": "FEI",
+     "golos": null,
+     "hora": "15:00"
+    },
+    {
+     "j": 10,
+     "data": "2027-01-23",
+     "casa": "SCP",
+     "fora": "SEI",
+     "golos": null
+    },
+    {
+     "j": 11,
+     "data": "2027-01-10",
+     "casa": "SLB",
+     "fora": "AMO",
+     "golos": null
+    },
+    {
+     "j": 11,
+     "data": "2027-01-10",
+     "casa": "FEI",
+     "fora": "FCP",
+     "golos": null,
+     "hora": "15:00"
+    },
+    {
      "j": 11,
      "data": "2027-01-10",
      "casa": "SEI",
@@ -1368,69 +1511,500 @@
      "golos": null
     },
     {
-     "j": 1,
-     "data": null,
+     "j": 11,
+     "data": "2027-01-10",
+     "casa": "RTI",
+     "fora": "SCP",
+     "golos": null,
+     "hora": "15:00"
+    },
+    {
+     "j": 11,
+     "data": "2027-01-10",
+     "casa": "VAL",
+     "fora": "LPS",
+     "golos": null
+    },
+    {
+     "j": 11,
+     "data": "2027-01-10",
+     "casa": "TOR",
+     "fora": "EST",
+     "golos": null
+    },
+    {
+     "j": 12,
+     "data": "2027-01-16",
+     "casa": "VAL",
+     "fora": "SLB",
+     "golos": null,
+     "hora": "15:00"
+    },
+    {
+     "j": 12,
+     "data": "2027-01-16",
+     "casa": "SCP",
+     "fora": "FCP",
+     "golos": null
+    },
+    {
+     "j": 12,
+     "data": "2027-01-16",
+     "casa": "BRA",
+     "fora": "EST",
+     "golos": null
+    },
+    {
+     "j": 12,
+     "data": "2027-01-16",
+     "casa": "RTI",
+     "fora": "LPS",
+     "golos": null
+    },
+    {
+     "j": 12,
+     "data": "2027-01-16",
+     "casa": "SEI",
+     "fora": "AMO",
+     "golos": null
+    },
+    {
+     "j": 12,
+     "data": "2027-01-16",
+     "casa": "FEI",
+     "fora": "TOR",
+     "golos": null
+    },
+    {
+     "j": 13,
+     "data": "2027-01-30",
+     "casa": "SLB",
+     "fora": "FEI",
+     "golos": null
+    },
+    {
+     "j": 13,
+     "data": "2027-01-30",
+     "casa": "FCP",
+     "fora": "BRA",
+     "golos": null
+    },
+    {
+     "j": 13,
+     "data": "2027-01-30",
      "casa": "AMO",
+     "fora": "RTI",
+     "golos": null
+    },
+    {
+     "j": 13,
+     "data": "2027-01-30",
+     "casa": "TOR",
      "fora": "SEI",
+     "golos": null
+    },
+    {
+     "j": 13,
+     "data": "2027-01-30",
+     "casa": "LPS",
+     "fora": "SCP",
+     "golos": null
+    },
+    {
+     "j": 13,
+     "data": "2027-01-30",
+     "casa": "EST",
+     "fora": "VAL",
+     "golos": null
+    },
+    {
+     "j": 14,
+     "data": "2027-02-13",
+     "casa": "SCP",
+     "fora": "AMO",
+     "golos": null
+    },
+    {
+     "j": 14,
+     "data": "2027-02-13",
+     "casa": "FCP",
+     "fora": "EST",
+     "golos": null
+    },
+    {
+     "j": 14,
+     "data": "2027-02-13",
+     "casa": "SEI",
+     "fora": "SLB",
+     "golos": null
+    },
+    {
+     "j": 14,
+     "data": "2027-02-13",
+     "casa": "RTI",
+     "fora": "TOR",
+     "golos": null
+    },
+    {
+     "j": 14,
+     "data": "2027-02-13",
+     "casa": "BRA",
+     "fora": "LPS",
+     "golos": null
+    },
+    {
+     "j": 14,
+     "data": "2027-02-14",
+     "casa": "FEI",
+     "fora": "VAL",
+     "golos": null
+    },
+    {
+     "j": 15,
+     "data": "2027-02-20",
+     "casa": "SEI",
+     "fora": "FCP",
+     "golos": null
+    },
+    {
+     "j": 15,
+     "data": "2027-02-20",
+     "casa": "VAL",
+     "fora": "AMO",
+     "golos": null
+    },
+    {
+     "j": 15,
+     "data": "2027-02-20",
+     "casa": "FEI",
+     "fora": "LPS",
+     "golos": null
+    },
+    {
+     "j": 15,
+     "data": "2027-02-20",
+     "casa": "RTI",
+     "fora": "BRA",
+     "golos": null
+    },
+    {
+     "j": 15,
+     "data": "2027-02-20",
+     "casa": "SCP",
+     "fora": "EST",
+     "golos": null
+    },
+    {
+     "j": 15,
+     "data": "2027-02-20",
+     "casa": "SLB",
+     "fora": "TOR",
+     "golos": null
+    },
+    {
+     "j": 16,
+     "data": "2027-03-13",
+     "casa": "BRA",
+     "fora": "SCP",
+     "golos": null
+    },
+    {
+     "j": 16,
+     "data": "2027-03-13",
+     "casa": "FCP",
+     "fora": "RTI",
+     "golos": null
+    },
+    {
+     "j": 16,
+     "data": "2027-03-13",
+     "casa": "TOR",
+     "fora": "VAL",
+     "golos": null
+    },
+    {
+     "j": 16,
+     "data": "2027-03-13",
+     "casa": "AMO",
+     "fora": "FEI",
+     "golos": null
+    },
+    {
+     "j": 16,
+     "data": "2027-03-13",
+     "casa": "LPS",
+     "fora": "SEI",
+     "golos": null
+    },
+    {
+     "j": 16,
+     "data": "2027-03-13",
+     "casa": "EST",
+     "fora": "SLB",
+     "golos": null
+    },
+    {
+     "j": 17,
+     "data": "2026-11-07",
+     "casa": "TOR",
+     "fora": "SCP",
      "golos": [
-      2,
-      0
+      1,
+      3
      ]
     },
     {
-     "j": 6,
-     "data": "2026-11-07",
+     "j": 17,
+     "data": "2027-04-03",
+     "casa": "LPS",
+     "fora": "FCP",
+     "golos": null
+    },
+    {
+     "j": 17,
+     "data": "2027-04-03",
+     "casa": "SLB",
+     "fora": "RTI",
+     "golos": null
+    },
+    {
+     "j": 17,
+     "data": "2027-04-03",
+     "casa": "EST",
+     "fora": "FEI",
+     "golos": null
+    },
+    {
+     "j": 17,
+     "data": "2027-04-03",
+     "casa": "VAL",
+     "fora": "SEI",
+     "golos": null
+    },
+    {
+     "j": 17,
+     "data": "2027-04-03",
+     "casa": "AMO",
+     "fora": "BRA",
+     "golos": null
+    },
+    {
+     "j": 18,
+     "data": "2027-04-10",
+     "casa": "LPS",
+     "fora": "EST",
+     "golos": null
+    },
+    {
+     "j": 18,
+     "data": "2027-04-10",
+     "casa": "BRA",
+     "fora": "TOR",
+     "golos": null
+    },
+    {
+     "j": 18,
+     "data": "2027-04-10",
+     "casa": "FCP",
+     "fora": "AMO",
+     "golos": null
+    },
+    {
+     "j": 18,
+     "data": "2027-04-10",
      "casa": "RTI",
+     "fora": "VAL",
+     "golos": null
+    },
+    {
+     "j": 18,
+     "data": "2027-04-10",
+     "casa": "SEI",
+     "fora": "FEI",
+     "golos": null
+    },
+    {
+     "j": 18,
+     "data": "2027-04-10",
+     "casa": "SCP",
      "fora": "SLB",
-     "golos": [
-      2,
-      5
-     ]
+     "golos": null
+    },
+    {
+     "j": 19,
+     "data": "2027-05-02",
+     "casa": "TOR",
+     "fora": "FCP",
+     "golos": null
+    },
+    {
+     "j": 19,
+     "data": "2027-05-02",
+     "casa": "AMO",
+     "fora": "LPS",
+     "golos": null
+    },
+    {
+     "j": 19,
+     "data": "2027-05-02",
+     "casa": "VAL",
+     "fora": "SCP",
+     "golos": null
+    },
+    {
+     "j": 19,
+     "data": "2027-05-02",
+     "casa": "EST",
+     "fora": "SEI",
+     "golos": null
+    },
+    {
+     "j": 19,
+     "data": "2027-05-02",
+     "casa": "SLB",
+     "fora": "BRA",
+     "golos": null
+    },
+    {
+     "j": 19,
+     "data": "2027-05-02",
+     "casa": "FEI",
+     "fora": "RTI",
+     "golos": null
+    },
+    {
+     "j": 20,
+     "data": "2027-05-16",
+     "casa": "FCP",
+     "fora": "SLB",
+     "golos": null
+    },
+    {
+     "j": 20,
+     "data": "2027-05-16",
+     "casa": "LPS",
+     "fora": "TOR",
+     "golos": null
+    },
+    {
+     "j": 20,
+     "data": "2027-05-16",
+     "casa": "BRA",
+     "fora": "VAL",
+     "golos": null
+    },
+    {
+     "j": 20,
+     "data": "2027-05-16",
+     "casa": "AMO",
+     "fora": "EST",
+     "golos": null
+    },
+    {
+     "j": 20,
+     "data": "2027-05-16",
+     "casa": "RTI",
+     "fora": "SEI",
+     "golos": null
+    },
+    {
+     "j": 20,
+     "data": "2027-05-16",
+     "casa": "SCP",
+     "fora": "FEI",
+     "golos": null
+    },
+    {
+     "j": 21,
+     "data": "2027-05-22",
+     "casa": "SEI",
+     "fora": "SCP",
+     "golos": null
+    },
+    {
+     "j": 21,
+     "data": "2027-05-22",
+     "casa": "VAL",
+     "fora": "FCP",
+     "golos": null
+    },
+    {
+     "j": 21,
+     "data": "2027-05-22",
+     "casa": "SLB",
+     "fora": "LPS",
+     "golos": null
+    },
+    {
+     "j": 21,
+     "data": "2027-05-22",
+     "casa": "TOR",
+     "fora": "AMO",
+     "golos": null
+    },
+    {
+     "j": 21,
+     "data": "2027-05-22",
+     "casa": "RTI",
+     "fora": "EST",
+     "golos": null
+    },
+    {
+     "j": 21,
+     "data": "2027-05-22",
+     "casa": "FEI",
+     "fora": "BRA",
+     "golos": null
+    },
+    {
+     "j": 22,
+     "data": "2027-05-29",
+     "casa": "AMO",
+     "fora": "SLB",
+     "golos": null
+    },
+    {
+     "j": 22,
+     "data": "2027-05-29",
+     "casa": "LPS",
+     "fora": "VAL",
+     "golos": null
+    },
+    {
+     "j": 22,
+     "data": "2027-05-29",
+     "casa": "EST",
+     "fora": "TOR",
+     "golos": null
+    },
+    {
+     "j": 22,
+     "data": "2027-05-29",
+     "casa": "BRA",
+     "fora": "SEI",
+     "golos": null
+    },
+    {
+     "j": 22,
+     "data": "2027-05-29",
+     "casa": "SCP",
+     "fora": "RTI",
+     "golos": null
+    },
+    {
+     "j": 22,
+     "data": "2027-05-29",
+     "casa": "FCP",
+     "fora": "FEI",
+     "golos": null
     }
    ],
    "tabela": {
-    "jornada": 9,
-    "lugar": {
-     "SLB": 1,
-     "FCP": 2,
-     "SCP": 3,
-     "TOR": 4,
-     "BRA": 5,
-     "EST": 6,
-     "FEI": 11
-    },
-    "reg": {
-     "SLB": {
-      "j": 9,
-      "v": 9,
-      "e": 0,
-      "d": 0,
-      "gm": 47,
-      "gs": 6,
-      "pts": 27
-     },
-     "FCP": {
-      "j": 10,
-      "v": 7,
-      "e": 1,
-      "d": 2,
-      "gm": 25,
-      "gs": 12,
-      "pts": 22
-     },
-     "BRA": {
-      "j": 8,
-      "v": 4,
-      "e": 0,
-      "d": 4,
-      "gm": 23,
-      "gs": 11,
-      "pts": 12
-     }
-    }
+    "calc": true,
+    "jornada": 10
    },
-   "zona": "São os lugares e os números publicados que se encontraram, nem todos do mesmo dia; um traço marca o que está por confirmar.",
-   "aviso": "Prova a duas voltas, em 22 jornadas. Da maioria das equipas só se conhece parte dos resultados.",
+   "zona": "Tabela calculada com os resultados de todos os jogos já disputados.",
+   "aviso": "Prova a duas voltas, em 22 jornadas. Há jogos em atraso, por isso as equipas não têm todas o mesmo número de jogos.",
    "notas": {},
    "tecnica": {
     "FCP": [

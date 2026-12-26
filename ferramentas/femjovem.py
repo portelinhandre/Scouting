@@ -43,7 +43,7 @@ F=B['fase'];F2=B.get('fase2');TN=B.get('taca')
 # Com "final", a tabela publicada é a do fim da fase: confere as contas da série. "emb" aponta para um emblema já existente (0 = só a sigla) e "kit" para a equipa sénior com equipamentos.
 TX=dict(campeao='Os seis primeiros da 1.ª fase, a duas voltas, em 10 jornadas, de 9 de janeiro a 1 de maio. Só se conhece o calendário do FC Porto; o resto está por confirmar.',manutencao='Os seis últimos da 1.ª fase, a duas voltas. O calendário está quase todo por confirmar.')
 for S in B['provas']:
-    K=lambda t:S['k']+'-'+t;nm={t:x for t,*x in S['equipas']};G=S['jogos'];P=S.get('tabela');fi=S.get('final');n=len(nm);em={t:S.get('emb',{}).get(t,'FEM-'+t) for t in nm};H={t:[] for t in nm};X={t:[] for t in nm}
+    K=lambda t:S['k']+'-'+t;nm={t:x for t,*x in S['equipas']};G=S['jogos'];P=S.get('tabela');fi=S.get('final');n=len(nm);cal=bool(P and P.get('calc'));em={t:S.get('emb',{}).get(t,'FEM-'+t) for t in nm};H={t:[] for t in nm};X={t:[] for t in nm}
     erros+=[f'falta o emblema {em[t]}' for t in nm if em[t] and not os.path.exists(os.path.join(R,'emblemas',em[t]+'.png'))]
     erros+=[f'equipa técnica de equipa desconhecida: {t}' for t in S['tecnica'] if t not in nm]
     vis=set()
@@ -65,6 +65,8 @@ for S in B['provas']:
         T=tab(list(nm),[(g['casa'],g['fora'],g['golos']) for g in G if g['golos']]);REG={x['t']:x for x in T};LUG={x['t']:i for i,x in enumerate(T,1)};ordem=[x['t'] for x in T];jor=S['jornadas']
         if ordem[:6]!=F['campeao']: erros.append('os seis primeiros não são os apurados: '+' '.join(ordem))
     else:
+        if cal:
+            T=tab(list(nm),[(g['casa'],g['fora'],g['golos']) for g in G if g['golos']]);P=dict(P,reg={x['t']:{k:v for k,v in x.items() if k in('j','v','e','d','gm','gs','pts')} for x in T},lugar={x['t']:i for i,x in enumerate(T,1)})
         jor=P['jornada'];LUG={t:P['lugar'].get(t) for t in nm};REG={t:dict(P['reg'].get(t) or dict.fromkeys(('j','v','e','d','gm','gs','pts'))) for t in nm}
         sem=[t for t in nm if not LUG[t]];ordem=sorted((t for t in nm if LUG[t]),key=LUG.get);i=next((i for i,t in enumerate(ordem) if LUG[t]!=i+1),len(ordem));ordem[i:i]=sorted(sem,key=lambda t:nm[t][1])
         for t,x in P['reg'].items():
@@ -77,7 +79,7 @@ for S in B['provas']:
             if any((t in F2['campeao']+F2['manutencao'])!=(LUG[t]<=S['apuram']) for t in nm): erros.append(f"{S['id']}: apurados não batem com a 2.ª fase")
     AT=lambda t:1+sum(y['gm']>REG[t]['gm'] for y in REG.values());DF=lambda t:1+sum(y['gs']<REG[t]['gs'] for y in REG.values());EQ={}
     for t in ordem:
-        x=REG[t];L=sorted(H[t],key=lambda y:(y['data'] or '9',y['j'] or 99));V,W=leitura(L,x,None if P and not fi else (AT(t),DF(t),n)) if x['j'] else (['Por confirmar: faltam resultados desta equipa.'],)*2;cc=sum(bool(y['r']) for y in L)
+        x=REG[t];L=sorted(H[t],key=lambda y:(y['data'] or '9',y['j'] or 99));V,W=leitura(L,x,None if P and not fi and not cal else (AT(t),DF(t),n)) if x['j'] else (['Por confirmar: faltam resultados desta equipa.'],)*2;cc=sum(bool(y['r']) for y in L)
         u5=[y for y in L if y['data']][-5:];u=[y['r'] for y in u5];f3={}
         if P and len(u)==5 and x['v']!=x['j']:
             # A forma só vale se não faltar nenhum jogo desde o primeiro dos cinco: uma jornada sem jogo só passa se for folga provada (todas as adversárias por defrontar jogaram com outras).
@@ -101,10 +103,10 @@ for S in B['provas']:
                 z=next(dict(y,pos=n_) for n_,y in enumerate(tab(sr['equipas'],[(q[1],q[2],q[3]) for q in sr['jogos'] if q[3]]),1) if y['t']==t)
                 if z['j']: f3['f3']['reg']=z
         kt_=S.get('kit',{}).get(t) or KIT.get(t)
-        EQ[K(t)]=dict(sig=t,emblema=True if em[t]=='FEM-'+t else em[t] or False,nome=nm[t][0],curto=nm[t][1],cor=nm[t][2],cor2=nm[t][3],pos=LUG[t],reg={c:x[c] for c in('j','v','e','d','gm','gs','pts')},agora=None,forma=u if len(u)==5 and all(u) and x['j'] is not None else [],fortes=V,vigiar=W,res=L,conhecidos=cc,proximos=sorted(X[t],key=lambda y:y['data']),distancia=None,tecnica=[dict(nome=a,funcao=f) for a,f in S['tecnica'].get(t,[])],**f3,**({'nota':S['notas'][t]} if t in S['notas'] else {}),**({'kit':kt_} if kt_ else QF.get(t,{})),**(dict(ratq=AT(t),rdef=DF(t)) if fi else {}))
+        EQ[K(t)]=dict(sig=t,emblema=True if em[t]=='FEM-'+t else em[t] or False,nome=nm[t][0],curto=nm[t][1],cor=nm[t][2],cor2=nm[t][3],pos=LUG[t],reg={c:x[c] for c in('j','v','e','d','gm','gs','pts')},agora=None,forma=u if len(u)==5 and all(u) and x['j'] is not None else [],fortes=V,vigiar=W,res=L,conhecidos=cc,proximos=sorted(X[t],key=lambda y:y['data']),distancia=None,tecnica=[dict(nome=a,funcao=f) for a,f in S['tecnica'].get(t,[])],**f3,**({'nota':S['notas'][t]} if t in S['notas'] else {}),**({'kit':kt_} if kt_ else QF.get(t,{})),**(dict(ratq=AT(t),rdef=DF(t)) if fi or cal else {}))
     jg=lambda g:dict(j=g['j'],data=g['data'],casa=K(g['casa']),fora=K(g['fora']),golos=g['golos'],hora=g.get('hora'));FE_=[g for g in G if g['golos'] and g['data']];fut=sorted((g for g in G if g['data'] and g['data']>=hoje and not g['golos']),key=lambda g:g['data'])
     ul=sorted((g for g in FE_ if g['j']>=jor-1),key=lambda g:(-g['j'],g['data'])) if not P else sorted(FE_,key=lambda g:(g['data'],g['j'] or 0),reverse=True)[:12]
-    out.append(dict(id=S['id'],**(dict(f3=F2['id'],fase=True,final=True,**(dict(tn=TN['id']) if TN else {})) if fi else {} if P else dict(f3=F['id'],fase=True)),simples=True,fem=True,jovem=True,nivel='Formação',fim=not P,parcial=True,inc=bool(P),prova=S['prova'],curto=S['curto'],assoc='FPF, futebol feminino',escalao=S['escalao'],jornada=jor,apuram=S['apuram'],zona=S['zona'],aviso=S['aviso'],ordem=[K(t) for t in ordem],equipas=EQ,jogos={},ultimos=[jg(g) for g in ul],proxima=[jg(g) for g in fut if g['data']==fut[0]['data']] if P and fut else [],marcadores=[]))
+    out.append(dict(id=S['id'],**(dict(f3=F2['id'],fase=True,final=True,**(dict(tn=TN['id']) if TN else {})) if fi else {} if P else dict(f3=F['id'],fase=True)),simples=True,fem=True,jovem=True,nivel='Formação',fim=not P,parcial=True,inc=bool(P) and not cal,prova=S['prova'],curto=S['curto'],assoc='FPF, futebol feminino',escalao=S['escalao'],jornada=jor,apuram=S['apuram'],zona=S['zona'],aviso=S['aviso'],ordem=[K(t) for t in ordem],equipas=EQ,jogos={},ultimos=[jg(g) for g in ul],proxima=[jg(g) for g in fut if g['data']==fut[0]['data']] if P and fut else [],marcadores=[]))
     print(S['id'],len(FE_),'resultados;',' '.join(ordem))
 if erros: print('ERRO:','\n'.join(erros));sys.exit(1)
 S=B['provas'][0];K=lambda t:S['k']+'-'+t;nm={t:x for t,*x in S['equipas']};lug={t:out[0]['equipas'][K(t)]['pos'] for t in nm};jg=lambda q:dict(j=q[4],data=q[0],casa=K(q[1]),fora=K(q[2]),golos=q[3]);kt=lambda T:[dict(x,t=K(x['t'])) for x in T];tf=lambda k,j:kt(tab(F[k],[(q[1],q[2],q[3]) for q in F[j] if q[3]]))
