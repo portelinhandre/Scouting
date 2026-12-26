@@ -5874,6 +5874,124 @@
     ]
    ],
    "f": "Portal da Cidade Brusque, 23/12/2026"
+  },
+  "PAC": {
+   "l": [
+    [
+     "Rafael Fonseca",
+     "Treinador"
+    ],
+    [
+     "Luís Gigante",
+     "Treinador-adjunto"
+    ],
+    [
+     "Rui Salvador",
+     "Treinador-adjunto"
+    ],
+    [
+     "João Soares",
+     "Treinador de guarda-redes"
+    ]
+   ],
+   "f": "zerozero, 2026/27 (excerto de pesquisa)"
+  },
+  "VFC": {
+   "l": [
+    [
+     "Jaime Figueiredo",
+     "Treinador"
+    ],
+    [
+     "Pedro Santos",
+     "Treinador-adjunto"
+    ],
+    [
+     "Pedro Cruz",
+     "Treinador-adjunto"
+    ],
+    [
+     "João Contreiras",
+     "Treinador-adjunto"
+    ]
+   ],
+   "f": "zerozero, 2026/27 (excerto de pesquisa)"
+  },
+  "LEI": {
+   "l": [
+    [
+     "Ismael Campos",
+     "Treinador"
+    ],
+    [
+     "Miguel Lopes",
+     "Treinador-adjunto"
+    ],
+    [
+     "Diogo Gama",
+     "Treinador-adjunto"
+    ],
+    [
+     "João Correia",
+     "Treinador-adjunto"
+    ],
+    [
+     "Nuno Cochofel",
+     "Analista"
+    ]
+   ],
+   "f": "zerozero, 2026/27 (excerto de pesquisa)"
+  },
+  "GON": {
+   "l": [
+    [
+     "Rafael Moreira",
+     "Treinador"
+    ],
+    [
+     "João Seabra",
+     "Equipa técnica"
+    ],
+    [
+     "Francisco Martins",
+     "Treinador de guarda-redes"
+    ]
+   ],
+   "f": "zerozero, 2026/27 (excerto de pesquisa)"
+  },
+  "SAT": {
+   "l": [
+    [
+     "Hugo Duarte",
+     "Treinador"
+    ]
+   ],
+   "f": "zerozero, 2026/27 (excerto de pesquisa)"
+  },
+  "BEL": {
+   "l": [
+    [
+     "Diogo Freitas",
+     "Treinador"
+    ],
+    [
+     "Daniel Jorge",
+     "Treinador-adjunto"
+    ],
+    [
+     "Diogo Maurício",
+     "Equipa técnica"
+    ],
+    [
+     "Valter Manaia",
+     "Treinador de guarda-redes"
+    ],
+    [
+     "Silvio Fernandes",
+     "Preparador físico"
+    ]
+   ],
+   "f": "zerozero, 2026/27 (excerto de pesquisa)"
   }
  }
 }

@@ -278,3 +278,10 @@ Páginas `/sport-football/<nome>`, 5 segundos entre pedidos (regras em "Fonte do
 - Sem fotografias de equipamentos: futebolviseu.pt, magazineserrano.pt, tvesposende.com, dianafm.com e futalgarve.pt (este dá as cores de cada clube).
 - O `robots.txt` recusa, não abrir: mdb.pt, gdvidreiros.pt, jornaldoalgarve.pt, maisribatejo.pt, novumcanal.pt, ominho.pt, oregioes.pt, rederegional.com e sulinformacao.pt.
 - Se a fotografia for da equipa sénior ou masculina, di-lo na nota. Vê a data da fotografia, e não só a do artigo.
+
+## Procurar equipas técnicas
+
+- O que rende: pesquisa normal por «equipas técnicas formação 2026/27 <clube>» e por «<clube> (Jun.A S19) II Divisão 26/27 treinador». Uma equipa de cada vez.
+- Só gravar nomes ligados a 2026/27 (data da notícia ou prova 26/27 no excerto). Fichas sem época ficam de fora.
+- As equipas B dos nacionais são as de sub-16 (na prova de Sub-17) e de sub-14 (na de Sub-15). Indicar isso na fonte.
+- Boas fontes: maisbeiras.sapo.pt («Mercado of Sport's»), gazetadascaldas.pt, terrasdoave.pt, cidadehoje.sapo.pt, rum.pt, csmaritimo.pt, afsfut.pt, vitoriasc.pt e bragatv.pt.
