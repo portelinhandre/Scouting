@@ -164,7 +164,7 @@ def prova(PV):
     prox=sorted((x for x in CAL if (x['casa'],x['fora']) not in {(e['casa'],e['fora']) for e in J}),key=lambda x:(x['data'],x['j']))
     pj=prox[0]['j'] if prox else None
     tudo=sorted(((n,t,q,PEN[(n,t)]) for (n,t),q in MARC.items()),key=lambda x:(-x[2],n_(x[0])))
-    out=dict({k:PV.get(k) for k in('id','prova','curto','apuram','zona','adm','golos_nota','seguinte','cal_nota')},sem_ficha=sum(1 for e in J if e.get('sem_ficha')),aviso=OF.get('aviso'),jornada=ult,recente=cron[-1]['j'],ordem=ordem,equipas=EQ,jogos=jg,proxima=[x for x in prox if x['j']==pj],marcadores=tudo,avisos=avisos)
+    out=dict({k:PV.get(k) for k in('id','prova','curto','apuram','linhas','zona','adm','golos_nota','seguinte','cal_nota')},sem_ficha=sum(1 for e in J if e.get('sem_ficha')),aviso=OF.get('aviso'),jornada=ult,recente=cron[-1]['j'],ordem=ordem,equipas=EQ,jogos=jg,proxima=[x for x in prox if x['j']==pj],marcadores=tudo,avisos=avisos)
     print(f"ok {PV['curto']}: jornada {ult} | {len(J)} jogos | {sum(sum(e['golos']) for e in val)} golos")
     return out
 S=[prova(p) for p in PROVAS]
