@@ -1581,22 +1581,35 @@
  "PAL": {
   "equipamentos": [
    {
-    "tipo": "Principal",
-    "desc": "Vermelho, amarelo e verde; falta o desenho",
-    "camisola": null,
-    "calcao": null,
-    "meias": null
+    "tipo": "Usado em jogo",
+    "desc": "Preto com faixa central ao alto em vermelho, amarelo e verde; calção e meias pretos",
+    "camisola": {
+     "base": "#17181b",
+     "manga": "#17181b",
+     "gola": "#c8202b",
+     "centro": [
+      "#c8202b",
+      "#e8c21f",
+      "#1f9a55"
+     ]
+    },
+    "calcao": "#17181b",
+    "meias": "#17181b"
    },
    {
-    "tipo": "Alternativo",
-    "desc": "[por confirmar]",
-    "camisola": null,
+    "tipo": "Guarda-redes",
+    "desc": "Azul-claro",
+    "camisola": {
+     "base": "#7fc4e8",
+     "manga": "#7fc4e8",
+     "gola": "#7fc4e8"
+    },
     "calcao": null,
     "meias": null
    }
   ],
   "marca": "[por confirmar]",
-  "equip_nota": "Cores anunciadas pela AREPA para 2026/27."
+  "equip_nota": "Fotografias da Rádio Hertz do jogo da equipa sénior masculina com o União de Tomar, em 25 de outubro de 2026. Falta confirmar qual é o principal."
  },
  "SAM": {
   "equipamentos": [
@@ -1748,7 +1761,7 @@
    }
   ],
   "marca": "Adidas",
-  "equip_nota": "Fotografias do Derby de Ourém de setembro e outubro de 2026, da equipa masculina. Falta confirmar se a feminina usa o mesmo."
+  "equip_nota": "Fotografias do Derby de Ourém de setembro e outubro de 2026, da equipa masculina."
  },
  "ADF": {
   "equipamentos": [
@@ -1849,7 +1862,7 @@
    }
   ],
   "marca": "[por confirmar]",
-  "equip_nota": "Fotografia da Rádio Hertz do jogo da equipa masculina em Tomar, em novembro de 2026. Falta confirmar se a feminina usa o mesmo."
+  "equip_nota": "Fotografia da Rádio Hertz do jogo da equipa masculina em Tomar, em novembro de 2026."
  },
  "ALM": {
   "equipamentos": [
@@ -1873,7 +1886,7 @@
    }
   ],
   "marca": "[por confirmar]",
-  "equip_nota": "Fotografia da equipa sénior masculina em O Almeirinense, em outubro de 2026. Falta confirmar se os escalões femininos usam o mesmo."
+  "equip_nota": "Fotografia da equipa sénior masculina em O Almeirinense, em outubro de 2026."
  },
  "UNI": {
   "equipamentos": [
@@ -1898,7 +1911,7 @@
    }
   ],
   "marca": "[por confirmar]",
-  "equip_nota": "Fotografias do Diário As Beiras de dezembro de 2026. É da equipa sénior; falta confirmar se os escalões jovens usam o mesmo."
+  "equip_nota": "Fotografias do Diário As Beiras de dezembro de 2026. É da equipa sénior do clube."
  },
  "GOU": {
   "equipamentos": [
@@ -1922,7 +1935,7 @@
    }
   ],
   "marca": "[por confirmar]",
-  "equip_nota": "Fotografia de O Interior de dezembro de 2026. É da equipa sénior; falta confirmar se os escalões jovens usam o mesmo."
+  "equip_nota": "Fotografia de O Interior de dezembro de 2026. É da equipa sénior do clube."
  },
  "MER": {
   "equipamentos": [
@@ -1950,7 +1963,7 @@
    }
   ],
   "marca": "Puma",
-  "equip_nota": "Fotografia do Diário do Minho da equipa sénior masculina, de 28 de outubro de 2026. Falta confirmar se a feminina usa o mesmo."
+  "equip_nota": "Fotografia do Diário do Minho da equipa sénior masculina, de 28 de outubro de 2026."
  },
  "LOB": {
   "equipamentos": [
@@ -1974,7 +1987,7 @@
    }
   ],
   "marca": "Zemig",
-  "equip_nota": "Imagens da AFA TV dos jogos da equipa sénior masculina em 2026/27. Falta confirmar se a feminina usa o mesmo."
+  "equip_nota": "Imagens da AFA TV dos jogos da equipa sénior masculina em 2026/27."
  },
  "ARG": {
   "equipamentos": [
@@ -1998,7 +2011,7 @@
    }
   ],
   "marca": "Playoff",
-  "equip_nota": "Imagens da AFA TV dos jogos da equipa sénior masculina em 2026/27. Falta confirmar se a feminina usa o mesmo."
+  "equip_nota": "Imagens da AFA TV dos jogos da equipa sénior masculina em 2026/27."
  },
  "RON": {
   "equipamentos": [
@@ -2050,7 +2063,7 @@
    }
   ],
   "marca": "[por confirmar]",
-  "equip_nota": "Cartaz do clube para o início dos treinos da formação, em setembro de 2026. Falta confirmar se é o equipamento de jogo da equipa feminina."
+  "equip_nota": "Cartaz do clube para o início dos treinos da formação, em setembro de 2026."
  },
  "JUV": {
   "equipamentos": [
@@ -2084,7 +2097,7 @@
    }
   ],
   "marca": "[por confirmar]",
-  "equip_nota": "Fotografia da equipa Sub-17 masculina do clube (Notícias do Berço, 20/12/2026). Falta confirmar na equipa feminina."
+  "equip_nota": "Fotografia da equipa Sub-17 masculina do clube (Notícias do Berço, 20/12/2026)."
  },
  "OUQ": {
   "equipamentos": [
@@ -2102,6 +2115,85 @@
    }
   ],
   "marca": "[por confirmar]",
-  "equip_nota": "Fotografia da equipa sénior masculina do clube (Jornal de Cá, 14/9/2026). Falta confirmar na equipa feminina."
+  "equip_nota": "Fotografia da equipa sénior masculina do clube (Jornal de Cá, 14/9/2026)."
+ },
+ "SMC": {
+  "equipamentos": [
+   {
+    "tipo": "Usado em jogo",
+    "desc": "Todo branco, com lista lateral escura",
+    "camisola": {
+     "base": "#f7f7f5",
+     "manga": "#f7f7f5",
+     "gola": "#f7f7f5"
+    },
+    "calcao": "#f7f7f5",
+    "meias": "#f7f7f5"
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Laranja",
+    "camisola": {
+     "base": "#f08a24",
+     "manga": "#f08a24",
+     "gola": "#f08a24"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "Hummel",
+  "equip_nota": "Fotografias da Rádio Hertz do jogo da equipa sénior masculina em Tomar, em 8 de novembro de 2026. Falta confirmar qual é o principal."
+ },
+ "CER": {
+  "equipamentos": [
+   {
+    "tipo": "Usado em jogo",
+    "desc": "Amarelo com manchas onduladas verdes, gola verde, calção e meias amarelos",
+    "camisola": {
+     "base": "#f2dc2e",
+     "manga": "#f2dc2e",
+     "gola": "#1f9a55",
+     "centro": [
+      "#8ccb4c",
+      "#1f9a55",
+      "#8ccb4c"
+     ]
+    },
+    "calcao": "#f2dc2e",
+    "meias": "#d8c228"
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Todo cor-de-rosa, mangas mais escuras",
+    "camisola": {
+     "base": "#f2a6cf",
+     "manga": "#e8479f",
+     "gola": "#1f9a55"
+    },
+    "calcao": "#f2a6cf",
+    "meias": "#ee7fb4"
+   }
+  ],
+  "marca": "Lusosport",
+  "equip_nota": "Fonte: Álvaro Amorim Desporto, fotografia da equipa sénior masculina, setembro e novembro de 2026. Falta confirmar qual é o principal."
+ },
+ "MEG": {
+  "equipamentos": [
+   {
+    "tipo": "Camisola do clube",
+    "desc": "Azul com riscas verticais vermelhas",
+    "camisola": {
+     "base": "#1f3fd0",
+     "manga": "#1f3fd0",
+     "gola": "#1f3fd0",
+     "riscas": "#a82238"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "Lusosport",
+  "equip_nota": "Fonte: Álvaro Amorim Desporto, fotografia da equipa sénior masculina, 14 de outubro de 2026. A fotografia não mostra os calções nem as meias."
  }
 }

@@ -1448,22 +1448,19 @@
   "CRL": {
    "equipamentos": [
     {
-     "tipo": "Principal",
-     "desc": "[por confirmar]",
-     "camisola": null,
-     "calcao": null,
-     "meias": null
-    },
-    {
-     "tipo": "Alternativo",
-     "desc": "Vermelho e preto; falta o desenho",
-     "camisola": null,
-     "calcao": null,
-     "meias": null
+     "tipo": "Usado em jogo",
+     "desc": "Todo vermelho, com gola e remates pretos",
+     "camisola": {
+      "base": "#e01f26",
+      "manga": "#e01f26",
+      "gola": "#17181b"
+     },
+     "calcao": "#e01f26",
+     "meias": "#e01f26"
     }
    ],
    "marca": "[por confirmar]",
-   "equip_nota": "Cores indicadas pela ADC Correlhã na apresentação do alternativo de 2026/27."
+   "equip_nota": "Fonte: Álvaro Amorim Desporto, fotografia da equipa sénior masculina, 23 de setembro de 2026. Falta confirmar qual é o principal."
   },
   "U19": {
    "equipamentos": [
@@ -1488,7 +1485,7 @@
     }
    ],
    "marca": "[por confirmar]",
-   "equip_nota": "Fotografias do Diário As Beiras de dezembro de 2026. É da equipa sénior; falta confirmar se os escalões jovens usam o mesmo."
+   "equip_nota": "Fotografias do Diário As Beiras de dezembro de 2026. É da equipa sénior do clube."
   },
   "GOU": {
    "equipamentos": [
@@ -1512,7 +1509,7 @@
     }
    ],
    "marca": "[por confirmar]",
-   "equip_nota": "Fotografia de O Interior de dezembro de 2026. É da equipa sénior; falta confirmar se os escalões jovens usam o mesmo."
+   "equip_nota": "Fotografia de O Interior de dezembro de 2026. É da equipa sénior do clube."
   },
   "MNT": {
    "equipamentos": [
@@ -1536,7 +1533,7 @@
     }
    ],
    "marca": "[por confirmar]",
-   "equip_nota": "Fotografias do Diário As Beiras de setembro e outubro de 2026. É da equipa sénior; falta confirmar se os escalões jovens usam o mesmo."
+   "equip_nota": "Fotografias do Diário As Beiras de setembro e outubro de 2026. É da equipa sénior do clube."
   },
   "ANC": {
    "equipamentos": [
@@ -1565,7 +1562,7 @@
     }
    ],
    "marca": "[por confirmar]",
-   "equip_nota": "Fotografias do Diário As Beiras de setembro a dezembro de 2026. É da equipa sénior; falta confirmar se os escalões jovens usam o mesmo."
+   "equip_nota": "Fotografias do Diário As Beiras de setembro a dezembro de 2026. É da equipa sénior do clube."
   },
   "ASF": {
    "equipamentos": [
@@ -1589,7 +1586,7 @@
     }
    ],
    "marca": "Puma",
-   "equip_nota": "Fotografia do Diário As Beiras do jogo com o União 1919, em dezembro de 2026. É da equipa sénior; falta confirmar se os escalões jovens usam o mesmo."
+   "equip_nota": "Fotografia do Diário As Beiras do jogo com o União 1919, em dezembro de 2026. É da equipa sénior do clube."
   },
   "ESC": {
    "equipamentos": [
@@ -1614,7 +1611,7 @@
     }
    ],
    "marca": "[por confirmar]",
-   "equip_nota": "Fotografias da Defesa de Espinho de setembro a dezembro de 2026. É da equipa sénior; falta confirmar se os escalões jovens usam o mesmo."
+   "equip_nota": "Fotografias da Defesa de Espinho de setembro a dezembro de 2026. É da equipa sénior do clube."
   },
   "TRA": {
    "equipamentos": [
@@ -1642,7 +1639,7 @@
     }
    ],
    "marca": "[por confirmar]",
-   "equip_nota": "Fotografias de O Interior: vermelho em dezembro e branco em outubro de 2026. É da equipa sénior; falta confirmar se os escalões jovens usam o mesmo."
+   "equip_nota": "Fotografias de O Interior: vermelho em dezembro e branco em outubro de 2026. É da equipa sénior do clube."
   },
   "CEL": {
    "equipamentos": [
@@ -1667,7 +1664,7 @@
     }
    ],
    "marca": "[por confirmar]",
-   "equip_nota": "Fotografias de O Interior de novembro e dezembro de 2026. É da equipa sénior; falta confirmar se os escalões jovens usam o mesmo."
+   "equip_nota": "Fotografias de O Interior de novembro e dezembro de 2026. É da equipa sénior do clube."
   },
   "CON": {
    "equipamentos": [
@@ -1692,7 +1689,7 @@
     }
    ],
    "marca": "[por confirmar]",
-   "equip_nota": "Fotografia de A Voz de Trás-os-Montes do jogo em Vila Real, em novembro de 2026. É da equipa sénior; falta confirmar se os escalões jovens usam o mesmo."
+   "equip_nota": "Fotografia de A Voz de Trás-os-Montes do jogo em Vila Real, em novembro de 2026. É da equipa sénior do clube."
   },
   "LUSA": {
    "equipamentos": [
@@ -1746,6 +1743,61 @@
    ],
    "marca": "Adidas",
    "equip_nota": "Fotografias da Amora FC SAD do jogo de Sub-19, em outubro de 2026."
+  },
+  "ALC": {
+   "equipamentos": [
+    {
+     "tipo": "Usado em jogo",
+     "desc": "Riscas verticais amarelas e pretas, mangas amarelas, calção e meias pretos",
+     "camisola": {
+      "base": "#f4cf1f",
+      "manga": "#f4cf1f",
+      "gola": "#17181b",
+      "riscas": "#17181b"
+     },
+     "calcao": "#17181b",
+     "meias": "#17181b"
+    },
+    {
+     "tipo": "Guarda-redes",
+     "desc": "Verde",
+     "camisola": {
+      "base": "#35a853",
+      "manga": "#35a853",
+      "gola": "#35a853"
+     },
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "[por confirmar]",
+   "equip_nota": "Fotografias da Rádio Hertz do jogo da equipa sénior em Tomar, em 4 de outubro de 2026. Falta confirmar qual é o principal."
+  },
+  "QUA": {
+   "equipamentos": [
+    {
+     "tipo": "Principal",
+     "desc": "Azul e branco; falta o desenho",
+     "camisola": null,
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "[por confirmar]",
+   "equip_nota": "Cores do clube na ficha do FutAlgarve, consultada em dezembro de 2026."
+  },
+  "ODI": {
+   "equipamentos": [
+    {
+     "tipo": "Principal",
+     "desc": "Vermelho e preto; falta o desenho",
+     "camisola": null,
+     "calcao": null,
+     "meias": null
+    }
+   ],
+   "marca": "[por confirmar]",
+   "equip_nota": "Cores do clube na ficha do FutAlgarve, consultada em dezembro de 2026."
   }
  },
  "usa": {
@@ -1788,7 +1840,9 @@
    "TRA": "TRA",
    "CON": "CON",
    "LUS": "LUSA",
-   "MOU": "MOU"
+   "MOU": "MOU",
+   "ALC": "ALC",
+   "QUA": "QUA"
   },
   "sub17": {
    "FCP": "FCP",
@@ -1870,7 +1924,8 @@
    "UNI": "GUS",
    "COR": "CRL",
    "MON": "MNT",
-   "CEL": "CEL"
+   "CEL": "CEL",
+   "ODI": "ODI"
   },
   "sub23": {
    "SCP": "SCP",

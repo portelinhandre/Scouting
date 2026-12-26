@@ -268,4 +268,8 @@ Páginas `/sport-football/<nome>`, 5 segundos entre pedidos (regras em "Fonte do
 - afatv.pt: a miniatura de cada jogo da 1.ª distrital de Aveiro mostra as camisolas da época. claw.pt: loja oficial com os conjuntos de jogo.
 - jornaldeca.pt (Cartaxo e Ouriquense) e record.pt (Taça feminina, com os adversários dos grandes) têm fotografias desta época. badaladas.pt proíbe leitura automática: não abrir.
 - Recusam robôs, não abrir: radiocondestavel.pt, futeboldistritaldeleiria.pt, coresdoespinho.com, rede11.pt.
+- **O equipamento do clube vale para todas as equipas dele: masculino, feminino e formação** (decisão do dono da plataforma). Basta uma fotografia desta época de qualquer uma; não escrevas "falta confirmar na feminina" nem "nos jovens".
+- radiohertz.pt (distrital de Santarém) e alvaroamorimdesporto.pt (distrital de Viana: "Destaques da Semana", imagens em `/wp-json/wp/v2/media?parent=ID`) têm fotografias desta época.
+- Sem fotografias de equipamentos: futebolviseu.pt, magazineserrano.pt, tvesposende.com, dianafm.com e futalgarve.pt (este dá as cores de cada clube).
+- O `robots.txt` recusa, não abrir: mdb.pt, gdvidreiros.pt, jornaldoalgarve.pt, maisribatejo.pt, novumcanal.pt, ominho.pt, oregioes.pt, rederegional.com e sulinformacao.pt.
 - Se a fotografia for da equipa sénior ou masculina, di-lo na nota. Vê a data da fotografia, e não só a do artigo.
