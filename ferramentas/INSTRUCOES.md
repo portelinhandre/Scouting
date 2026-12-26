@@ -285,3 +285,5 @@ Páginas `/sport-football/<nome>`, 5 segundos entre pedidos (regras em "Fonte do
 - Só gravar nomes ligados a 2026/27 (data da notícia ou prova 26/27 no excerto). Fichas sem época ficam de fora.
 - As equipas B dos nacionais são as de sub-16 (na prova de Sub-17) e de sub-14 (na de Sub-15). Indicar isso na fonte.
 - Boas fontes: maisbeiras.sapo.pt («Mercado of Sport's»), gazetadascaldas.pt, terrasdoave.pt, cidadehoje.sapo.pt, rum.pt, csmaritimo.pt, afsfut.pt, vitoriasc.pt e bragatv.pt.
+- Procurar a ficha pelo título («Equipa A vs Equipa B» e data) quase não rende: em 26/12/2026, 12 jogos pesquisados e nenhum treinador desta época.
+- Para a formação feminina, usar os nomes do ogol: «<clube> (Feminino S19) Liga Feminina Juniores A 2026/27 técnico».
