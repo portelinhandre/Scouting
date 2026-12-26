@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25",
+ "atualizado": "2026-12-26",
  "matriz": "1-3 10-5 8-7 6-9 4-11 12-2|3-12 5-1 7-10 9-8 11-6 2-4|3-5 1-7 10-9 8-11 6-2 12-4|5-12 7-3 9-1 11-10 2-8 4-6|5-7 3-9 1-11 10-2 8-4 12-6|7-12 9-5 11-3 2-1 4-10 6-8|7-9 5-11 3-2 1-4 10-6 12-8|9-12 11-7 2-5 4-3 6-1 8-10|9-11 7-2 5-4 3-6 1-8 12-10|12-11 2-9 4-7 6-5 8-3 10-1|11-2 9-4 7-6 5-8 3-10 1-12",
  "datas": [
   "2026-09-12",
@@ -3881,6 +3881,20 @@
      1
     ],
     [
+     "2027-01-09",
+     "CON",
+     "LEI",
+     null,
+     1
+    ],
+    [
+     "2027-01-09",
+     "NOG",
+     "FRE",
+     null,
+     1
+    ],
+    [
      "2027-01-16",
      "MNH",
      "AFS",
@@ -4000,6 +4014,20 @@
      2
     ],
     [
+     "2027-01-16",
+     "FRE",
+     "CON",
+     null,
+     2
+    ],
+    [
+     "2027-01-16",
+     "GON",
+     "NOG",
+     null,
+     2
+    ],
+    [
      "2027-01-23",
      "LIM",
      "MNH",
@@ -4112,6 +4140,27 @@
      3
     ],
     [
+     "2027-01-23",
+     "NAC",
+     "LEI",
+     null,
+     3
+    ],
+    [
+     "2027-01-23",
+     "NOG",
+     "ARR",
+     null,
+     3
+    ],
+    [
+     "2027-01-23",
+     "FRE",
+     "GON",
+     null,
+     3
+    ],
+    [
      "2027-01-30",
      "MNH",
      "VAR",
@@ -4224,6 +4273,27 @@
      4
     ],
     [
+     "2027-01-30",
+     "LEI",
+     "NOG",
+     null,
+     4
+    ],
+    [
+     "2027-01-30",
+     "CON",
+     "NAC",
+     null,
+     4
+    ],
+    [
+     "2027-01-30",
+     "ARR",
+     "GON",
+     null,
+     4
+    ],
+    [
      "2027-02-13",
      "CHA",
      "MNH",
@@ -4336,6 +4406,27 @@
      5
     ],
     [
+     "2027-02-13",
+     "GON",
+     "LEI",
+     null,
+     5
+    ],
+    [
+     "2027-02-13",
+     "NOG",
+     "CON",
+     null,
+     5
+    ],
+    [
+     "2027-02-13",
+     "FRE",
+     "ARR",
+     null,
+     5
+    ],
+    [
      "2027-02-20",
      "MNH",
      "MIR",
@@ -4448,6 +4539,27 @@
      6
     ],
     [
+     "2027-02-20",
+     "LEI",
+     "ARR",
+     null,
+     6
+    ],
+    [
+     "2027-02-20",
+     "CON",
+     "GON",
+     null,
+     6
+    ],
+    [
+     "2027-02-20",
+     "NAC",
+     "FRE",
+     null,
+     6
+    ],
+    [
      "2027-03-06",
      "STM",
      "MNH",
@@ -4556,6 +4668,27 @@
      "2027-03-06",
      "COI",
      "MOU",
+     null,
+     7
+    ],
+    [
+     "2027-03-06",
+     "FRE",
+     "LEI",
+     null,
+     7
+    ],
+    [
+     "2027-03-06",
+     "ARR",
+     "CON",
+     null,
+     7
+    ],
+    [
+     "2027-03-06",
+     "NOG",
+     "NAC",
      null,
      7
     ],
@@ -4567,9 +4700,261 @@
      8
     ],
     [
+     "2027-03-13",
+     "MNH",
+     "LAG",
+     null,
+     8
+    ],
+    [
+     "2027-03-13",
+     "MIR",
+     "AFS",
+     null,
+     8
+    ],
+    [
+     "2027-03-13",
+     "CHA",
+     "LIM",
+     null,
+     8
+    ],
+    [
+     "2027-03-13",
+     "STM",
+     "VAR",
+     null,
+     8
+    ],
+    [
+     "2027-03-13",
+     "MRV",
+     "ACV",
+     null,
+     8
+    ],
+    [
+     "2027-03-13",
+     "SAN",
+     "TRA",
+     null,
+     8
+    ],
+    [
+     "2027-03-13",
+     "GOU",
+     "BMR",
+     null,
+     8
+    ],
+    [
+     "2027-03-13",
+     "ALC",
+     "ELV",
+     null,
+     8
+    ],
+    [
+     "2027-03-13",
+     "AMO",
+     "CAL",
+     null,
+     8
+    ],
+    [
+     "2027-03-13",
+     "SER",
+     "MON",
+     null,
+     8
+    ],
+    [
+     "2027-03-13",
+     "SAT",
+     "LUS",
+     null,
+     8
+    ],
+    [
+     "2027-03-13",
+     "LDC",
+     "JUV",
+     null,
+     8
+    ],
+    [
+     "2027-03-13",
+     "LGC",
+     "VFC",
+     null,
+     8
+    ],
+    [
+     "2027-03-13",
+     "QUA",
+     "MOU",
+     null,
+     8
+    ],
+    [
+     "2027-03-13",
+     "POR",
+     "COI",
+     null,
+     8
+    ],
+    [
+     "2027-03-13",
+     "GON",
+     "NAC",
+     null,
+     8
+    ],
+    [
+     "2027-03-13",
+     "LEI",
+     "CON",
+     null,
+     8
+    ],
+    [
+     "2027-03-13",
+     "FRE",
+     "NOG",
+     null,
+     8
+    ],
+    [
      "2027-03-20",
      "ACA",
      "SAN",
+     null,
+     9
+    ],
+    [
+     "2027-03-20",
+     "AFS",
+     "MNH",
+     null,
+     9
+    ],
+    [
+     "2027-03-20",
+     "LAG",
+     "STM",
+     null,
+     9
+    ],
+    [
+     "2027-03-20",
+     "LIM",
+     "MIR",
+     null,
+     9
+    ],
+    [
+     "2027-03-20",
+     "VAR",
+     "CHA",
+     null,
+     9
+    ],
+    [
+     "2027-03-20",
+     "TRA",
+     "MRV",
+     null,
+     9
+    ],
+    [
+     "2027-03-20",
+     "ACV",
+     "GOU",
+     null,
+     9
+    ],
+    [
+     "2027-03-20",
+     "BMR",
+     "UNI",
+     null,
+     9
+    ],
+    [
+     "2027-03-20",
+     "CAL",
+     "ALC",
+     null,
+     9
+    ],
+    [
+     "2027-03-20",
+     "ELV",
+     "SAT",
+     null,
+     9
+    ],
+    [
+     "2027-03-20",
+     "MON",
+     "AMO",
+     null,
+     9
+    ],
+    [
+     "2027-03-20",
+     "LUS",
+     "SER",
+     null,
+     9
+    ],
+    [
+     "2027-03-20",
+     "VFC",
+     "LDC",
+     null,
+     9
+    ],
+    [
+     "2027-03-20",
+     "JUV",
+     "POR",
+     null,
+     9
+    ],
+    [
+     "2027-03-20",
+     "MOU",
+     "LGC",
+     null,
+     9
+    ],
+    [
+     "2027-03-20",
+     "COI",
+     "QUA",
+     null,
+     9
+    ],
+    [
+     "2027-03-20",
+     "NAC",
+     "ARR",
+     null,
+     9
+    ],
+    [
+     "2027-03-20",
+     "CON",
+     "FRE",
+     null,
+     9
+    ],
+    [
+     "2027-03-20",
+     "NOG",
+     "GON",
      null,
      9
     ],
@@ -4581,9 +4966,261 @@
      10
     ],
     [
+     "2027-04-03",
+     "MNH",
+     "LIM",
+     null,
+     10
+    ],
+    [
+     "2027-04-03",
+     "LAG",
+     "AFS",
+     null,
+     10
+    ],
+    [
+     "2027-04-03",
+     "MIR",
+     "VAR",
+     null,
+     10
+    ],
+    [
+     "2027-04-03",
+     "CHA",
+     "STM",
+     null,
+     10
+    ],
+    [
+     "2027-04-03",
+     "ACV",
+     "TRA",
+     null,
+     10
+    ],
+    [
+     "2027-04-03",
+     "SAN",
+     "BMR",
+     null,
+     10
+    ],
+    [
+     "2027-04-03",
+     "UNI",
+     "GOU",
+     null,
+     10
+    ],
+    [
+     "2027-04-03",
+     "ALC",
+     "MON",
+     null,
+     10
+    ],
+    [
+     "2027-04-03",
+     "ELV",
+     "CAL",
+     null,
+     10
+    ],
+    [
+     "2027-04-03",
+     "AMO",
+     "LUS",
+     null,
+     10
+    ],
+    [
+     "2027-04-03",
+     "SER",
+     "SAT",
+     null,
+     10
+    ],
+    [
+     "2027-04-03",
+     "LDC",
+     "MOU",
+     null,
+     10
+    ],
+    [
+     "2027-04-03",
+     "JUV",
+     "VFC",
+     null,
+     10
+    ],
+    [
+     "2027-04-03",
+     "LGC",
+     "COI",
+     null,
+     10
+    ],
+    [
+     "2027-04-03",
+     "QUA",
+     "POR",
+     null,
+     10
+    ],
+    [
+     "2027-04-03",
+     "LEI",
+     "NAC",
+     null,
+     10
+    ],
+    [
+     "2027-04-03",
+     "ARR",
+     "NOG",
+     null,
+     10
+    ],
+    [
+     "2027-04-03",
+     "GON",
+     "FRE",
+     null,
+     10
+    ],
+    [
      "2027-04-10",
      "ACA",
      "ACV",
+     null,
+     11
+    ],
+    [
+     "2027-04-10",
+     "VAR",
+     "MNH",
+     null,
+     11
+    ],
+    [
+     "2027-04-10",
+     "LIM",
+     "LAG",
+     null,
+     11
+    ],
+    [
+     "2027-04-10",
+     "STM",
+     "AFS",
+     null,
+     11
+    ],
+    [
+     "2027-04-10",
+     "CHA",
+     "MIR",
+     null,
+     11
+    ],
+    [
+     "2027-04-10",
+     "BMR",
+     "MRV",
+     null,
+     11
+    ],
+    [
+     "2027-04-10",
+     "GOU",
+     "TRA",
+     null,
+     11
+    ],
+    [
+     "2027-04-10",
+     "UNI",
+     "SAN",
+     null,
+     11
+    ],
+    [
+     "2027-04-10",
+     "LUS",
+     "ALC",
+     null,
+     11
+    ],
+    [
+     "2027-04-10",
+     "MON",
+     "ELV",
+     null,
+     11
+    ],
+    [
+     "2027-04-10",
+     "SAT",
+     "CAL",
+     null,
+     11
+    ],
+    [
+     "2027-04-10",
+     "SER",
+     "AMO",
+     null,
+     11
+    ],
+    [
+     "2027-04-10",
+     "COI",
+     "LDC",
+     null,
+     11
+    ],
+    [
+     "2027-04-10",
+     "MOU",
+     "JUV",
+     null,
+     11
+    ],
+    [
+     "2027-04-10",
+     "POR",
+     "VFC",
+     null,
+     11
+    ],
+    [
+     "2027-04-10",
+     "QUA",
+     "LGC",
+     null,
+     11
+    ],
+    [
+     "2027-04-10",
+     "NOG",
+     "LEI",
+     null,
+     11
+    ],
+    [
+     "2027-04-10",
+     "NAC",
+     "CON",
+     null,
+     11
+    ],
+    [
+     "2027-04-10",
+     "GON",
+     "ARR",
      null,
      11
     ],
@@ -4595,9 +5232,261 @@
      12
     ],
     [
+     "2027-04-24",
+     "MNH",
+     "CHA",
+     null,
+     12
+    ],
+    [
+     "2027-04-24",
+     "LAG",
+     "VAR",
+     null,
+     12
+    ],
+    [
+     "2027-04-24",
+     "AFS",
+     "LIM",
+     null,
+     12
+    ],
+    [
+     "2027-04-24",
+     "MIR",
+     "STM",
+     null,
+     12
+    ],
+    [
+     "2027-04-24",
+     "MRV",
+     "UNI",
+     null,
+     12
+    ],
+    [
+     "2027-04-24",
+     "ACV",
+     "BMR",
+     null,
+     12
+    ],
+    [
+     "2027-04-24",
+     "SAN",
+     "GOU",
+     null,
+     12
+    ],
+    [
+     "2027-04-24",
+     "ALC",
+     "SER",
+     null,
+     12
+    ],
+    [
+     "2027-04-24",
+     "ELV",
+     "LUS",
+     null,
+     12
+    ],
+    [
+     "2027-04-24",
+     "CAL",
+     "MON",
+     null,
+     12
+    ],
+    [
+     "2027-04-24",
+     "AMO",
+     "SAT",
+     null,
+     12
+    ],
+    [
+     "2027-04-24",
+     "LDC",
+     "QUA",
+     null,
+     12
+    ],
+    [
+     "2027-04-24",
+     "JUV",
+     "COI",
+     null,
+     12
+    ],
+    [
+     "2027-04-24",
+     "VFC",
+     "MOU",
+     null,
+     12
+    ],
+    [
+     "2027-04-24",
+     "LGC",
+     "POR",
+     null,
+     12
+    ],
+    [
+     "2027-04-24",
+     "LEI",
+     "GON",
+     null,
+     12
+    ],
+    [
+     "2027-04-24",
+     "CON",
+     "NOG",
+     null,
+     12
+    ],
+    [
+     "2027-04-24",
+     "ARR",
+     "FRE",
+     null,
+     12
+    ],
+    [
      "2027-05-08",
      "GOU",
      "ACA",
+     null,
+     13
+    ],
+    [
+     "2027-05-08",
+     "MIR",
+     "MNH",
+     null,
+     13
+    ],
+    [
+     "2027-05-08",
+     "CHA",
+     "LAG",
+     null,
+     13
+    ],
+    [
+     "2027-05-08",
+     "VAR",
+     "AFS",
+     null,
+     13
+    ],
+    [
+     "2027-05-08",
+     "STM",
+     "LIM",
+     null,
+     13
+    ],
+    [
+     "2027-05-08",
+     "SAN",
+     "MRV",
+     null,
+     13
+    ],
+    [
+     "2027-05-08",
+     "UNI",
+     "ACV",
+     null,
+     13
+    ],
+    [
+     "2027-05-08",
+     "BMR",
+     "TRA",
+     null,
+     13
+    ],
+    [
+     "2027-05-08",
+     "AMO",
+     "ALC",
+     null,
+     13
+    ],
+    [
+     "2027-05-08",
+     "SER",
+     "ELV",
+     null,
+     13
+    ],
+    [
+     "2027-05-08",
+     "LUS",
+     "CAL",
+     null,
+     13
+    ],
+    [
+     "2027-05-08",
+     "SAT",
+     "MON",
+     null,
+     13
+    ],
+    [
+     "2027-05-08",
+     "LGC",
+     "LDC",
+     null,
+     13
+    ],
+    [
+     "2027-05-08",
+     "QUA",
+     "JUV",
+     null,
+     13
+    ],
+    [
+     "2027-05-08",
+     "COI",
+     "VFC",
+     null,
+     13
+    ],
+    [
+     "2027-05-08",
+     "POR",
+     "MOU",
+     null,
+     13
+    ],
+    [
+     "2027-05-08",
+     "ARR",
+     "LEI",
+     null,
+     13
+    ],
+    [
+     "2027-05-08",
+     "GON",
+     "CON",
+     null,
+     13
+    ],
+    [
+     "2027-05-08",
+     "FRE",
+     "NAC",
      null,
      13
     ],
@@ -4607,9 +5496,135 @@
      "BMR",
      null,
      14
+    ],
+    [
+     "2027-05-15",
+     "MNH",
+     "STM",
+     null,
+     14
+    ],
+    [
+     "2027-05-15",
+     "LAG",
+     "MIR",
+     null,
+     14
+    ],
+    [
+     "2027-05-15",
+     "AFS",
+     "CHA",
+     null,
+     14
+    ],
+    [
+     "2027-05-15",
+     "LIM",
+     "VAR",
+     null,
+     14
+    ],
+    [
+     "2027-05-15",
+     "MRV",
+     "GOU",
+     null,
+     14
+    ],
+    [
+     "2027-05-15",
+     "ACV",
+     "SAN",
+     null,
+     14
+    ],
+    [
+     "2027-05-15",
+     "TRA",
+     "UNI",
+     null,
+     14
+    ],
+    [
+     "2027-05-15",
+     "ALC",
+     "SAT",
+     null,
+     14
+    ],
+    [
+     "2027-05-15",
+     "ELV",
+     "AMO",
+     null,
+     14
+    ],
+    [
+     "2027-05-15",
+     "CAL",
+     "SER",
+     null,
+     14
+    ],
+    [
+     "2027-05-15",
+     "MON",
+     "LUS",
+     null,
+     14
+    ],
+    [
+     "2027-05-15",
+     "LDC",
+     "POR",
+     null,
+     14
+    ],
+    [
+     "2027-05-15",
+     "JUV",
+     "LGC",
+     null,
+     14
+    ],
+    [
+     "2027-05-15",
+     "VFC",
+     "QUA",
+     null,
+     14
+    ],
+    [
+     "2027-05-15",
+     "MOU",
+     "COI",
+     null,
+     14
+    ],
+    [
+     "2027-05-15",
+     "LEI",
+     "FRE",
+     null,
+     14
+    ],
+    [
+     "2027-05-15",
+     "CON",
+     "ARR",
+     null,
+     14
+    ],
+    [
+     "2027-05-15",
+     "NAC",
+     "NOG",
+     null,
+     14
     ]
    ],
-   "texto": "As outras 39 equipas jogam em cinco séries, a duas voltas, a partir de 9 de janeiro. Descem as três últimas de cada série e os três piores quintos lugares. A Série B tem sete equipas, e dela só se mostram os dois jogos anunciados pelo Nacional. Nas outras séries está a primeira volta e, na Série C, também os jogos da Académica na segunda."
+   "texto": "As outras 39 equipas jogam em cinco séries, a duas voltas, de 9 de janeiro a 15 de maio de 2027. Descem as três últimas de cada série e os três piores quintos lugares. A Série B tem sete equipas: folga uma em cada jornada. Os jogos do Nacional vêm do sorteio divulgado pelo clube. Os outros da Série B e quase toda a segunda volta foram deduzidos da grelha do sorteio e podem mudar de data."
   }
  },
  "tecnica": {
@@ -4620,22 +5635,56 @@
      "Treinador"
     ],
     [
-     "Márcio",
-     "Treinador adjunto"
+     "Márcio Alves",
+     "Treinador-adjunto"
     ],
     [
      "Tomás Vieira",
-     "Treinador adjunto"
+     "Treinador-adjunto"
+    ],
+    [
+     "Marco Esteves",
+     "Team manager"
     ]
-   ]
+   ],
+   "f": "site do Portimonense, 2026/27"
   },
   "NAC": {
    "l": [
     [
      "Bruno Abreu",
      "Treinador"
+    ],
+    [
+     "Tiago Ferro",
+     "Treinador"
+    ],
+    [
+     "Fernando León",
+     "Treinador-adjunto"
+    ],
+    [
+     "Martim Gonçalves",
+     "Treinador-adjunto"
+    ],
+    [
+     "Javier Pita",
+     "Treinador de guarda-redes"
+    ],
+    [
+     "Pedro Vasconcelos",
+     "Preparador físico"
+    ],
+    [
+     "Michael Freitas",
+     "Massagista"
+    ],
+    [
+     "Nélio Lucas",
+     "Delegado"
     ]
-   ]
+   ],
+   "f": "cdnacional.pt, dezembro de 2026"
   },
   "AMO": {
    "l": [
@@ -4706,8 +5755,29 @@
     [
      "Simão Machado",
      "Treinador"
+    ],
+    [
+     "Vítor Sá",
+     "Treinador-adjunto"
+    ],
+    [
+     "Pedro Santos",
+     "Treinador-adjunto"
+    ],
+    [
+     "Igor Gonçalves",
+     "Treinador de guarda-redes"
+    ],
+    [
+     "Francisco Costa",
+     "Fisiologista"
+    ],
+    [
+     "Rui Sousa",
+     "Analista"
     ]
-   ]
+   ],
+   "f": "site do Moreirense, 2026/27"
   },
   "LOU": {
    "l": [

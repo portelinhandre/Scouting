@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25",
+ "atualizado": "2026-12-26",
  "matriz": "1-3 10-5 8-7 6-9 4-11 12-2|3-12 5-1 7-10 9-8 11-6 2-4|3-5 1-7 10-9 8-11 6-2 12-4|5-12 7-3 9-1 11-10 2-8 4-6|5-7 3-9 1-11 10-2 8-4 12-6|7-12 9-5 11-3 2-1 4-10 6-8|7-9 5-11 3-2 1-4 10-6 12-8|9-12 11-7 2-5 4-3 6-1 8-10|9-11 7-2 5-4 3-6 1-8 12-10|12-11 2-9 4-7 6-5 8-3 10-1|11-2 9-4 7-6 5-8 3-10 1-12",
  "datas": [
   "2026-09-27",
@@ -3529,9 +3529,21 @@
     [
      "Fábio Pacheco",
      "Treinador-adjunto"
+    ],
+    [
+     "Diogo Ribeiro",
+     "Treinador de guarda-redes"
+    ],
+    [
+     "Nuno Alves",
+     "Fisiologista"
+    ],
+    [
+     "Dinis Carvalho",
+     "Analista"
     ]
    ],
-   "f": "moreirensefc.pt/formacao"
+   "f": "site do Moreirense, 2026/27"
   },
   "OLH": {
    "l": [
@@ -3584,6 +3596,64 @@
     ]
    ],
    "f": "Facebook da formação do CS Marítimo, 2026/27"
+  },
+  "CPI": {
+   "l": [
+    [
+     "Fábio Silva",
+     "Treinador"
+    ],
+    [
+     "Bruno Carvalho",
+     "Treinador-adjunto"
+    ],
+    [
+     "Filipe Marques",
+     "Treinador-adjunto"
+    ],
+    [
+     "Luís Tomás",
+     "Treinador-adjunto"
+    ],
+    [
+     "Luís Soeiro",
+     "Treinador-adjunto"
+    ],
+    [
+     "Gonçalo Mendes",
+     "Analista"
+    ],
+    [
+     "Hugo Simões",
+     "Fisiologista"
+    ],
+    [
+     "Afonso Carmo",
+     "Fisiologista"
+    ]
+   ],
+   "f": "casapiaac.pt, dezembro de 2026"
+  },
+  "VSB": {
+   "l": [
+    [
+     "Estéfano Teixeira",
+     "Treinador"
+    ],
+    [
+     "Pedro Nogueira",
+     "Equipa técnica"
+    ],
+    [
+     "Pedro Fernandes",
+     "Equipa técnica"
+    ],
+    [
+     "Tiago Ponte",
+     "Analista"
+    ]
+   ],
+   "f": "vitoriasc.pt, 13/07/2026"
   }
  },
  "fase3": {

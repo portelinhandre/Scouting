@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25",
+ "atualizado": "2026-12-26",
  "series": [
   {
    "id": "s19n",
@@ -2074,6 +2074,30 @@
     [
      "Valter Lima",
      "Treinador-adjunto"
+    ],
+    [
+     "Leonel Fernandes",
+     "Preparador físico"
+    ],
+    [
+     "Luís Silva",
+     "Preparador físico"
+    ],
+    [
+     "Bruno Brito",
+     "Analista"
+    ],
+    [
+     "Pedro Carneiro",
+     "Analista"
+    ],
+    [
+     "Xavier Campos",
+     "Departamento médico"
+    ],
+    [
+     "Bárbara",
+     "Nutricionista"
     ]
    ],
    "f": "fcfamalicao.pt, 2026/27"
@@ -2083,18 +2107,58 @@
     [
      "Sérgio Rafael",
      "Treinador"
+    ],
+    [
+     "Diogo Araújo",
+     "Treinador-adjunto"
+    ],
+    [
+     "Junior Franco",
+     "Treinador-adjunto"
+    ],
+    [
+     "Orivaldo Abreu",
+     "Treinador de guarda-redes"
+    ],
+    [
+     "Nélson Martins",
+     "Fisiologista"
+    ],
+    [
+     "Salvador Pereira",
+     "Analista"
     ]
    ],
-   "f": "moreirensefc.pt, dezembro de 2026"
+   "f": "site do Moreirense, 2026/27"
   },
   "ACV": {
    "l": [
     [
      "Vítor Oliveira",
      "Treinador"
+    ],
+    [
+     "Paulo Queirós",
+     "Treinador-adjunto"
+    ],
+    [
+     "Rafael Correia",
+     "Treinador de guarda-redes"
+    ],
+    [
+     "André Ferrão",
+     "Analista"
+    ],
+    [
+     "Fábio Fange",
+     "Preparador físico"
+    ],
+    [
+     "Mickael Pereira",
+     "Enfermeiro"
     ]
    ],
-   "f": "academicodeviseu.pt, 09/07/2026"
+   "f": "academicodeviseu.pt, dezembro de 2026"
   },
   "RIO": {
    "l": [
@@ -2110,9 +2174,25 @@
     [
      "Miki Pereira",
      "Treinador"
+    ],
+    [
+     "Diogo Azevedo",
+     "Treinador-adjunto"
+    ],
+    [
+     "Miguel Almeida",
+     "Treinador-adjunto"
+    ],
+    [
+     "João Coelho",
+     "Treinador de guarda-redes"
+    ],
+    [
+     "Cláudio Lima",
+     "Fisioterapeuta"
     ]
    ],
-   "f": "zerozero, equipa 6423"
+   "f": "fcvizela.pt, dezembro de 2026"
   },
   "FEI": {
    "l": [
@@ -2123,9 +2203,25 @@
     [
      "Luís Silva",
      "Treinador-adjunto"
+    ],
+    [
+     "Ruben Barbosa",
+     "Treinador-adjunto"
+    ],
+    [
+     "Gabriel Pinheiro",
+     "Treinador de guarda-redes"
+    ],
+    [
+     "Francisco Felgueiras",
+     "Preparador físico"
+    ],
+    [
+     "Moreira",
+     "Preparador físico"
     ]
    ],
-   "f": "zerozero, equipa 6430"
+   "f": "cdfeirensesad.pt, dezembro de 2026"
   },
   "STC": {
    "l": [
@@ -2145,9 +2241,45 @@
     [
      "Rafael Martinho",
      "Treinador"
+    ],
+    [
+     "João Carvalho",
+     "Treinador-adjunto"
+    ],
+    [
+     "Ricardo Mendonça",
+     "Treinador-adjunto"
+    ],
+    [
+     "Sebastião Zagalo",
+     "Treinador-adjunto"
+    ],
+    [
+     "Filipe Gonçalves",
+     "Treinador de guarda-redes"
+    ],
+    [
+     "Duarte Teles",
+     "Analista"
+    ],
+    [
+     "Francisco Cabrita",
+     "Analista"
+    ],
+    [
+     "Hugo Simões",
+     "Fisiologista"
+    ],
+    [
+     "Yuri Lameira",
+     "Fisiologista"
+    ],
+    [
+     "Renan Ramos",
+     "Team manager"
     ]
    ],
-   "f": "zerozero, equipa 6438"
+   "f": "casapiaac.pt, dezembro de 2026"
   },
   "ORI": {
    "l": [

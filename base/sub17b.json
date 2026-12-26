@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25",
+ "atualizado": "2026-12-26",
  "matriz": "1-3 10-5 8-7 6-9 4-11 12-2|3-12 5-1 7-10 9-8 11-6 2-4|3-5 1-7 10-9 8-11 6-2 12-4|5-12 7-3 9-1 11-10 2-8 4-6|5-7 3-9 1-11 10-2 8-4 12-6|7-12 9-5 11-3 2-1 4-10 6-8|7-9 5-11 3-2 1-4 10-6 12-8|9-12 11-7 2-5 4-3 6-1 8-10|9-11 7-2 5-4 3-6 1-8 12-10|12-11 2-9 4-7 6-5 8-3 10-1|11-2 9-4 7-6 5-8 3-10 1-12",
  "datas": [
   "2026-09-06",
@@ -3576,6 +3576,81 @@
     ]
    ],
    "f": "Facebook da Académica de Santarém, 2026/27"
+  },
+  "MOR": {
+   "l": [
+    [
+     "João Coelho",
+     "Treinador"
+    ],
+    [
+     "Luís Ribeiro",
+     "Treinador-adjunto"
+    ],
+    [
+     "Bernardo Oliveira",
+     "Treinador-adjunto"
+    ],
+    [
+     "André Costa",
+     "Treinador de guarda-redes"
+    ],
+    [
+     "Miguel Henriques",
+     "Fisiologista"
+    ],
+    [
+     "Rodrigo Postiga",
+     "Analista"
+    ]
+   ],
+   "f": "site do Moreirense, 2026/27"
+  },
+  "POR": {
+   "l": [
+    [
+     "João Nascimento",
+     "Treinador"
+    ],
+    [
+     "Gonçalo Fernandes",
+     "Treinador-adjunto"
+    ],
+    [
+     "Rodrigo Pedrosa",
+     "Treinador-adjunto"
+    ],
+    [
+     "João Santos",
+     "Treinador estagiário"
+    ]
+   ],
+   "f": "site do Portimonense, 2026/27"
+  },
+  "VSB": {
+   "l": [
+    [
+     "Rui Martins",
+     "Treinador"
+    ],
+    [
+     "Ricardo Abreu",
+     "Equipa técnica"
+    ],
+    [
+     "Rui Chaves",
+     "Equipa técnica"
+    ],
+    [
+     "Tiago Sampaio",
+     "Treinador de guarda-redes"
+    ],
+    [
+     "João Pedro Pereira",
+     "Analista"
+    ]
+   ],
+   "f": "vitoriasc.pt, 13/07/2026"
   }
  },
  "fase3": {
