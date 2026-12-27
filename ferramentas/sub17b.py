@@ -64,10 +64,10 @@ for S in B['series']:
         F,W=[],[]
         if AT[t]<=3: F.append(f"Ataque: {x['gm']} golos em {x['j']} jogos.")
         if DF[t]<=3: F.append(f"Defesa: só {x['gs']} golos sofridos em {x['j']} jogos.")
-        if AT[t]>=n-2: W.append(f"Pouco golo: {x['gm']} marcados em {x['j']} jogos.")
-        if DF[t]>=n-2: W.append(f"Defesa exposta: {x['gs']} golos sofridos em {x['j']} jogos.")
+        if AT[t]>=n-2: W.append(f"Golos: {x['gm']} marcados em {x['j']} jogos.")
+        if DF[t]>=n-2: W.append(f"Defesa: {x['gs']} golos sofridos em {x['j']} jogos.")
         if x['v']>=7: F.append(f"Ganha com regularidade: {x['v']} vitórias em {x['j']} jogos.")
-        if x['d']<=2: F.append(f"Difícil de bater: {pl(x['d'],'derrota','derrotas')} em {x['j']} jogos.")
+        if x['d']<=2: F.append(f"Perde pouco: {pl(x['d'],'derrota','derrotas')} em {x['j']} jogos.")
         if x['e']>=4: W.append(f"Muitos empates: {x['e']} em {x['j']} jogos.")
         if x['d']>=6: W.append(f"{x['d']} derrotas em {x['j']} jogos.")
         if x['v']==0: W.append('Sem vitórias na primeira fase.')
@@ -75,8 +75,8 @@ for S in B['series']:
         if certo:
             for k,nm in((True,'em casa'),(False,'fora')):
                 q=[z for z in res if z['casa']==k];p=sum(3*(z['r']=='V')+(z['r']=='E') for z in q)
-                if p>=.75*3*len(q): F.append(f"Forte {nm}: {p} pontos em {len(q)} jogos.")
-                elif p<=.2*3*len(q): W.append(f"Fraco {nm}: {pl(p,'ponto','pontos')} em {len(q)} jogos.")
+                if p>=.75*3*len(q): F.append(f"Registo {nm}: {p} pontos em {len(q)} jogos.")
+                elif p<=.2*3*len(q): W.append(f"Registo {nm}: {pl(p,'ponto','pontos')} em {len(q)} jogos.")
             z=sum(q['o'][1]==0 for q in con)
             if len(con)==11 and z>=5: F.append(f"{z} jogos sem sofrer golos.")
         if ok:

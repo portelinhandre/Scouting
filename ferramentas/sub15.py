@@ -53,10 +53,10 @@ for S in B['series']:
         if t in AT:
             if AT[t]<=3: F.append(f"Ataque: {x['gm']} golos em {x['j']} jogos.")
             if DF[t]<=3: F.append(f"Defesa: só {x['gs']} golos sofridos em {x['j']} jogos.")
-            if AT[t]>=len(g)-2: W.append(f"Pouco golo: {x['gm']} marcados em {x['j']} jogos.")
-            if DF[t]>=len(g)-2: W.append(f"Defesa exposta: {x['gs']} golos sofridos em {x['j']} jogos.")
+            if AT[t]>=len(g)-2: W.append(f"Golos: {x['gm']} marcados em {x['j']} jogos.")
+            if DF[t]>=len(g)-2: W.append(f"Defesa: {x['gs']} golos sofridos em {x['j']} jogos.")
         if x['v']/x['j']>=.6: F.append(f"Ganha com regularidade: {x['v']} vitórias em {x['j']} jogos.")
-        if x['d']<=2: F.append(f"Difícil de bater: {pl(x['d'],'derrota','derrotas')} em {x['j']} jogos.")
+        if x['d']<=2: F.append(f"Perde pouco: {pl(x['d'],'derrota','derrotas')} em {x['j']} jogos.")
         if x['e']>=4: W.append(f"Muitos empates: {x['e']} em {x['j']} jogos.")
         if x['d']/x['j']>=.5: W.append(f"{x['d']} derrotas em {x['j']} jogos.")
         if x['v']==0: W.append('Ainda sem vitórias nesse período.')

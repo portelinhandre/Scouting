@@ -303,3 +303,11 @@ Páginas `/sport-football/<nome>`, 5 segundos entre pedidos (regras em "Fonte do
 - **Formação feminina** (27/12/2026): formatos da II Divisão Sub-19 (Comunicado 182), da Liga Sub-17 e da Taça Nacional Sub-19 (Comunicado 255: 45 clubes, três séries de oito e três de sete) recebidos e aplicados.
 - **Ainda não há**: o formato final da Taça Next Gen. O documento de 2026/27 (com o nome Taça Revelação) só diz que a FPF o publica mais tarde. As outras provas têm regulamento e formato.
 - **Fases por começar**: enquanto nenhuma equipa tiver jogos, `t3()` mostra a tabela a zeros, por ordem alfabética e sem lugar. Ao primeiro resultado passa sozinha a classificação.
+
+## Público: árbitros
+
+A plataforma é para árbitros prepararem jogos. Escreve sempre com neutralidade: factos e números, nunca juízos sobre equipas ou jogadores ("fraco", "exposta", "a explorar"). Os títulos das equipas são "Como joga" e "A ter em conta"; nos JSON os campos continuam a chamar-se `fortes` e `vigiar`.
+
+- Preparação do jogo: `#jogo` (escolher) e `#jogo/CASA/FORA` (siglas em maiúsculas). Faz-se no browser com os JSON que já existem, sem motor próprio: função `modelo(c,f)` em `index.html`. O PDF/PPT usa o mesmo modelo (`exportarJogo`, em `exportar.js`). Os jogos por disputar de todas as listas abrem esta página.
+- Choque de cores: `choque(a,b)` compara base, metade, riscas, anéis e xadrez em OKLab. 2 = confundem-se; 1 = cor em comum ou duas escuras parecidas. Quanto melhor a cor em `equipamentos`, melhor o aviso; o que mais falta são os guarda-redes.
+- Disciplina: só há expulsões e penáltis nas provas com fichas (distrital) e cartões por jogador na Liga 3 e na Liga BPI. Nos menores, só totais por equipa. Os cartões passam a ser o dado mais útil das fichas que o utilizador mandar.

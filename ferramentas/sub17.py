@@ -59,17 +59,17 @@ for S in B['series']:
         P,W=[],[]
         if AT[t]<=3: P.append(f"Ataque: {x['gm']} golos em 18 jogos.")
         if DF[t]<=3: P.append(f"Defesa: só {x['gs']} golos sofridos em 18 jogos.")
-        if AT[t]>=n-2: W.append(f"Pouco golo: {x['gm']} marcados em 18 jogos.")
-        if DF[t]>=n-2: W.append(f"Defesa exposta: {x['gs']} golos sofridos em 18 jogos.")
+        if AT[t]>=n-2: W.append(f"Golos: {x['gm']} marcados em 18 jogos.")
+        if DF[t]>=n-2: W.append(f"Defesa: {x['gs']} golos sofridos em 18 jogos.")
         if x['v']>=11: P.append(f"Ganha com regularidade: {x['v']} vitórias em 18 jogos.")
-        if x['d']<=3: P.append(f"Difícil de bater: {pl(x['d'],'derrota','derrotas')} em 18 jogos.")
+        if x['d']<=3: P.append(f"Perde pouco: {pl(x['d'],'derrota','derrotas')} em 18 jogos.")
         if x['e']>=6: W.append(f"Muitos empates: {x['e']} em 18 jogos.")
         if x['d']>=9: W.append(f"{x['d']} derrotas em 18 jogos.")
         if certo:
             for k,nm in((True,'em casa'),(False,'fora')):
                 p=ps([z for z in res if z['casa']==k])
-                if p>=19: P.append(f"Forte {nm}: {p} pontos em 9 jogos.")
-                elif p<=6: W.append(f"Fraco {nm}: {pl(p,'ponto','pontos')} em 9 jogos.")
+                if p>=19: P.append(f"Registo {nm}: {p} pontos em 9 jogos.")
+                elif p<=6: W.append(f"Registo {nm}: {pl(p,'ponto','pontos')} em 9 jogos.")
         if len(con)==18:
             z=sum(q['o'][1]==0 for q in res);b=sum(q['o'][0]==0 for q in res)
             if z>=7: P.append(f"{z} jogos sem sofrer golos.")

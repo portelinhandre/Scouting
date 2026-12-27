@@ -18,18 +18,18 @@ def leitura(L,x,rk):
         a,d,n=rk
         if a<=3: V.append(f"Ataque: {x['gm']} golos em {q} jogos.")
         if d<=3: V.append(f"Defesa: só {x['gs']} golos sofridos em {q} jogos.")
-        if a>=n-2: W.append(f"Pouco golo: {x['gm']} marcados em {q} jogos.")
-        if d>=n-2: W.append(f"Defesa exposta: {x['gs']} golos sofridos em {q} jogos.")
+        if a>=n-2: W.append(f"Golos: {x['gm']} marcados em {q} jogos.")
+        if d>=n-2: W.append(f"Defesa: {x['gs']} golos sofridos em {q} jogos.")
     if x['v']>=.6*q: V.append(f"Ganha com regularidade: {pl(x['v'],'vitória','vitórias')} em {q} jogos.")
-    if x['d']<=.2*q: V.append(f"Difícil de bater: {pl(x['d'],'derrota','derrotas') if x['d'] else 'sem derrotas'} em {q} jogos.")
+    if x['d']<=.2*q: V.append(f"Perde pouco: {pl(x['d'],'derrota','derrotas') if x['d'] else 'sem derrotas'} em {q} jogos.")
     if x['e']>=.35*q: W.append(f"Muitos empates: {x['e']} em {q} jogos.")
     if x['d']>=.5*q: W.append(f"{x['d']} derrotas em {q} jogos.")
     C=[y for y in L if y['golos']]
     if len(C)==q:
         for k,c in((True,'em casa'),(False,'fora')):
             z=[y for y in C if y['casa']==k];p=ps(z)
-            if len(z)>2 and p>=.6*3*len(z): V.append(f"Forte {c}: {pl(p,'ponto','pontos')} em {len(z)} jogos.")
-            elif len(z)>2 and p<=.27*3*len(z): W.append(f"Fraco {c}: {pl(p,'ponto','pontos') if p else 'nenhum ponto'} em {len(z)} jogos.")
+            if len(z)>2 and p>=.6*3*len(z): V.append(f"Registo {c}: {pl(p,'ponto','pontos')} em {len(z)} jogos.")
+            elif len(z)>2 and p<=.27*3*len(z): W.append(f"Registo {c}: {pl(p,'ponto','pontos') if p else 'nenhum ponto'} em {len(z)} jogos.")
         m=lambda y:y['golos'] if y['casa'] else y['golos'][::-1]
         z=sum(m(y)[1]==0 for y in C);b=sum(m(y)[0]==0 for y in C)
         if z>=5: V.append(f"{z} jogos sem sofrer golos.")
