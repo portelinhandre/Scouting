@@ -2032,7 +2032,10 @@
     "calc": true,
     "jornada": 10
    },
-   "zona": "Tabela calculada com os resultados de todos os jogos já disputados.",
+   "linhas": [
+    10
+   ],
+   "zona": "O 1.º é campeão. A linha separa os dez que ficam na Liga dos dois que descem à Taça Nacional Sub-17.",
    "aviso": "Prova a duas voltas, em 22 jornadas. Há jogos em atraso, por isso as equipas não têm todas o mesmo número de jogos.",
    "notas": {},
    "tecnica": {
@@ -7842,6 +7845,6 @@
     ]
    }
   ],
-  "texto": "A primeira fase joga-se a uma volta, em sete jornadas, de 9 de janeiro a 20 de março. Passam à fase seguinte os vencedores das seis séries e os dois melhores segundos, num total de oito equipas."
+  "texto": "A primeira fase joga-se a uma volta, em sete jornadas, de 9 de janeiro a 20 de março. Passam à 2.ª fase os vencedores das seis séries e os dois melhores segundos: oito equipas, com quartos de final, meias-finais e final, sempre a duas mãos."
  }
 }
