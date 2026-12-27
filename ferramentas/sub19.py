@@ -58,7 +58,7 @@ for S in B['series']:
     ded=sum(bool(g.get('deduzido')) for g in F);atr=[g for g in G if not g['golos'] and g['j']<=jor];pj=min((g['j'] for g in G if not g['golos']),default=0)
     jg=lambda g:dict(j=g['j'],data=g['data'],casa=K(g['casa']),fora=K(g['fora']),golos=g['golos'],hora=g.get('hora'))
     out.append(dict(id=S['id'],simples=True,fim=fim,prova=f"Nacional Sub-19, I\u00a0Divisão, Série\u00a0{S['serie']}",curto=f"I Div. {S['serie']}",assoc='FPF',escalao='Sub-19',jornada=jor,apuram=4,
-      zona='A linha separa os quatro primeiros, que seguem para o apuramento de campeão, dos seis que jogam a manutenção.',
+      zona='A linha separa os quatro primeiros, que seguem para o apuramento de campeão, dos seis que jogam a manutenção, para onde levam metade dos pontos.',
       aviso=(f'Primeira fase concluída, com os 90 resultados.' if fim else f"Conhecem-se {'todos os ' if not atr else ''}{len(F)} resultados até à {jor}.ª jornada"+(f"; {pl(len(atr),'está em atraso ou por confirmar','estão em atraso ou por confirmar')}" if atr else '')+f". Faltam {18-jor} das 18 jornadas." if jor<17 else f"Conhecem-se {len(F)} dos 90 resultados. "+('Falta a última jornada.' if jor==17 else 'Faltam jogos por confirmar.'))+(f' {ded} dos resultados foram deduzidos das tabelas publicadas, sem notícia direta.' if ded else ''),
       ordem=[K(x['t']) for x in tab],equipas=EQ,jogos={},ultimos=[jg(g) for g in sorted(F,key=lambda g:(g['data'],g['j']),reverse=True)[:10]],proxima=[jg(g) for g in G if g['j']==pj and not g['golos']],marcadores=[]))
     print(S['serie'],len(F),'de 90 resultados, jornada',jor)
