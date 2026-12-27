@@ -213,6 +213,48 @@
   "campo": "Campo da Quinta da Carvalheira, Alhos Vedros"
  },
  {
+  "j": 17,
+  "data": "2027-02-28",
+  "casa": "ALM",
+  "fora": "BAN",
+  "campo": "Campo por confirmar"
+ },
+ {
+  "j": 17,
+  "data": "2027-02-28",
+  "casa": "ARR",
+  "fora": "CRI",
+  "campo": "Campo da Boa Hora, Arrentela"
+ },
+ {
+  "j": 17,
+  "data": "2027-02-28",
+  "casa": "QTC",
+  "fora": "BMA",
+  "campo": "Campo António Xavier de Lima, Quinta do Conde"
+ },
+ {
+  "j": 17,
+  "data": "2027-02-28",
+  "casa": "SCM",
+  "fora": "VIN",
+  "campo": "Complexo Municipal, Vale da Amoreira"
+ },
+ {
+  "j": 17,
+  "data": "2027-02-28",
+  "casa": "TRA",
+  "fora": "PAI",
+  "campo": "Campo Pepita, Trafaria"
+ },
+ {
+  "j": 17,
+  "data": "2027-02-28",
+  "casa": "ZAM",
+  "fora": "FAB",
+  "campo": "Campo da ACRUTZ, Zambujal"
+ },
+ {
   "j": 18,
   "data": "2027-03-07",
   "casa": "BAN",
@@ -256,6 +298,48 @@
   "campo": "Campo da Quinta da Carvalheira, Alhos Vedros"
  },
  {
+  "j": 19,
+  "data": "2027-03-14",
+  "casa": "ALM",
+  "fora": "CRI",
+  "campo": "Campo por confirmar"
+ },
+ {
+  "j": 19,
+  "data": "2027-03-14",
+  "casa": "ARR",
+  "fora": "VIN",
+  "campo": "Campo da Boa Hora, Arrentela"
+ },
+ {
+  "j": 19,
+  "data": "2027-03-14",
+  "casa": "PAI",
+  "fora": "BMA",
+  "campo": "Estádio Vale da Abelha, Paio Pires"
+ },
+ {
+  "j": 19,
+  "data": "2027-03-14",
+  "casa": "QTC",
+  "fora": "FAB",
+  "campo": "Campo António Xavier de Lima, Quinta do Conde"
+ },
+ {
+  "j": 19,
+  "data": "2027-03-14",
+  "casa": "TRA",
+  "fora": "BAN",
+  "campo": "Campo Pepita, Trafaria"
+ },
+ {
+  "j": 19,
+  "data": "2027-03-14",
+  "casa": "ZAM",
+  "fora": "SCM",
+  "campo": "Campo da ACRUTZ, Zambujal"
+ },
+ {
   "j": 20,
   "data": "2027-03-21",
   "casa": "BMA",
@@ -296,6 +380,48 @@
   "casa": "ZAM",
   "fora": "TRA",
   "campo": "Campo da ACRUTZ, Zambujal"
+ },
+ {
+  "j": 21,
+  "data": "2027-04-04",
+  "casa": "ALM",
+  "fora": "VIN",
+  "campo": "Campo por confirmar"
+ },
+ {
+  "j": 21,
+  "data": "2027-04-04",
+  "casa": "ARR",
+  "fora": "ZAM",
+  "campo": "Campo da Boa Hora, Arrentela"
+ },
+ {
+  "j": 21,
+  "data": "2027-04-04",
+  "casa": "BAN",
+  "fora": "CRI",
+  "campo": "Complexo Desportivo Avelino Costa Rodrigues, Baixa da Banheira"
+ },
+ {
+  "j": 21,
+  "data": "2027-04-04",
+  "casa": "BMA",
+  "fora": "TRA",
+  "campo": "Campo do Beira Mar AC, Cacilhas"
+ },
+ {
+  "j": 21,
+  "data": "2027-04-04",
+  "casa": "PAI",
+  "fora": "FAB",
+  "campo": "Estádio Vale da Abelha, Paio Pires"
+ },
+ {
+  "j": 21,
+  "data": "2027-04-04",
+  "casa": "QTC",
+  "fora": "SCM",
+  "campo": "Campo António Xavier de Lima, Quinta do Conde"
  },
  {
   "j": 22,

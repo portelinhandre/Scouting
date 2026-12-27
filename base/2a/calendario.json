@@ -181,6 +181,41 @@
   "campo": "Campo Municipal, Samouco"
  },
  {
+  "j": 17,
+  "data": "2027-02-28",
+  "casa": "ALC",
+  "fora": "AFO",
+  "campo": "Campo Francisco Catalão, Alcochete"
+ },
+ {
+  "j": 17,
+  "data": "2027-02-28",
+  "casa": "CAR",
+  "fora": "MEL",
+  "campo": "Parque Desportivo, Carvalhal"
+ },
+ {
+  "j": 17,
+  "data": "2027-02-28",
+  "casa": "OLI",
+  "fora": "AGM",
+  "campo": "Campo dos Bairros do Olival e S. João, Alcácer do Sal"
+ },
+ {
+  "j": 17,
+  "data": "2027-02-28",
+  "casa": "QUI",
+  "fora": "PIN",
+  "campo": "Campo Leonel Martins, Quinta do Anjo"
+ },
+ {
+  "j": 17,
+  "data": "2027-02-28",
+  "casa": "SAM",
+  "fora": "ALS",
+  "campo": "Campo Municipal, Samouco"
+ },
+ {
   "j": 18,
   "data": "2027-03-07",
   "casa": "AFO",
@@ -214,6 +249,41 @@
   "casa": "SAM",
   "fora": "QUI",
   "campo": "Campo Municipal, Samouco"
+ },
+ {
+  "j": 19,
+  "data": "2027-03-14",
+  "casa": "ALC",
+  "fora": "PIN",
+  "campo": "Campo Francisco Catalão, Alcochete"
+ },
+ {
+  "j": 19,
+  "data": "2027-03-14",
+  "casa": "ALS",
+  "fora": "OLI",
+  "campo": "Estádio Municipal, Alcácer do Sal"
+ },
+ {
+  "j": 19,
+  "data": "2027-03-14",
+  "casa": "ALV",
+  "fora": "MEL",
+  "campo": "Campo Municipal, Alvalade do Sado"
+ },
+ {
+  "j": 19,
+  "data": "2027-03-14",
+  "casa": "CAR",
+  "fora": "SAM",
+  "campo": "Parque Desportivo, Carvalhal"
+ },
+ {
+  "j": 19,
+  "data": "2027-03-14",
+  "casa": "QUI",
+  "fora": "AGM",
+  "campo": "Campo Leonel Martins, Quinta do Anjo"
  },
  {
   "j": 20,
@@ -250,6 +320,41 @@
   "casa": "PIN",
   "fora": "ALV",
   "campo": "Campo Santos Jorge, Pinhal Novo"
+ },
+ {
+  "j": 21,
+  "data": "2027-04-04",
+  "casa": "AFO",
+  "fora": "PIN",
+  "campo": "Campo Municipal, Afonsoeiro"
+ },
+ {
+  "j": 21,
+  "data": "2027-04-04",
+  "casa": "ALC",
+  "fora": "AGM",
+  "campo": "Campo Francisco Catalão, Alcochete"
+ },
+ {
+  "j": 21,
+  "data": "2027-04-04",
+  "casa": "ALV",
+  "fora": "SAM",
+  "campo": "Campo Municipal, Alvalade do Sado"
+ },
+ {
+  "j": 21,
+  "data": "2027-04-04",
+  "casa": "CAR",
+  "fora": "OLI",
+  "campo": "Parque Desportivo, Carvalhal"
+ },
+ {
+  "j": 21,
+  "data": "2027-04-04",
+  "casa": "QUI",
+  "fora": "ALS",
+  "campo": "Campo Leonel Martins, Quinta do Anjo"
  },
  {
   "j": 22,
