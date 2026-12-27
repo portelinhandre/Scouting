@@ -314,7 +314,7 @@ A plataforma é para árbitros prepararem jogos. Escreve sempre com neutralidade
 
 ## Campos dos clubes
 - `base/campos.json` guarda o campo habitual por clube; `python3 ferramentas/campos.py` gera `campos.json`, lido pela preparação do jogo.
-- Primeira lista de siglas: equipas que lá jogam. Segunda: mesmo clube noutros escalões (a página diz "Outra equipa do clube joga em" e pede para confirmar).
+- Primeira lista de siglas: equipas que lá jogam. Segunda: mesmo clube noutros escalões (a formação pode não jogar no campo dos seniores: a página diz "Campo por confirmar" e só refere o outro campo; não vai na partilha nem no PDF/PPT).
 - Relvado só com fonte (natural ou sintético); sem fonte fica vazio.
 
 ## Ficha do jogo
