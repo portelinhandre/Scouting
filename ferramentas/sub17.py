@@ -1,5 +1,6 @@
 # Constrói sub17.json (Nacional Sub-17, I Divisão) a partir de base/sub17.json: primeira fase (concluída) e segunda fase. Sem nomes de jogadores, por serem menores.
 import json,os,sys
+from desempate import ordenar
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..');B=json.load(open(os.path.join(R,'base/sub17.json'),encoding='utf-8'))
 hoje=sys.argv[1] if len(sys.argv)>1 else B['atualizado'];erros=[];out=[];K=lambda t:'S17-'+t
 pl=lambda n,a,b:f"{n} {a if n==1 else b}"
@@ -25,7 +26,7 @@ def tabela(f):
         if not g: continue
         for t,(m,s) in((a,g),(b,g[::-1])):
             x=T[t];x['j']+=1;x['v']+=m>s;x['e']+=m==s;x['d']+=m<s;x['gm']+=m;x['gs']+=s;x['pts']+=3*(m>s)+(m==s)
-    return sorted(T.values(),key=lambda x:(-x['pts'],x['gs']-x['gm'],-x['gm']))
+    return ordenar(T,[q[2:5] for q in f['jogos']])
 jogo=lambda q:dict(j=q[0],data=q[1],casa=K(q[2]),fora=K(q[3]),golos=q[4])
 TB={k:tabela(f) for k,f in FA.items()}
 for S in B['series']:

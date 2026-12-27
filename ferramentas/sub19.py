@@ -1,5 +1,6 @@
 # Constrói sub19.json (Nacional Sub-19, I Divisão) a partir de base/sub19.json, com a primeira fase em curso ou concluída. Plantéis: equip_jovens.py.
 import json,os,sys
+from desempate import ordenar
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..');B=json.load(open(os.path.join(R,'base/sub19.json'),encoding='utf-8'))
 hoje=sys.argv[1] if len(sys.argv)>1 else B['atualizado'];erros=[];out=[];K=lambda t:'S19-'+t
 pl=lambda n,a,b:f"{n} {a if n==1 else b}"
@@ -22,10 +23,7 @@ for S in B['series']:
             x=T[t];x['j']+=1;x['v']+=m>s;x['e']+=m==s;x['d']+=m<s;x['gm']+=m;x['gs']+=s;x['pts']+=3*(m>s)+(m==s)
             H[t].append(dict(j=g['j'],data=g['data'],casa=c,adv=K(a),golos=g['golos'],r='V' if m>s else 'E' if m==s else 'D',m=m,s=s))
     # desempate: pontos e golos entre as equipas empatadas e, depois, a diferença e os golos marcados na prova
-    def cd(x):
-        E={y['t'] for y in T.values() if y['pts']==x['pts']};Z=[g for g in F if g['casa'] in E and g['fora'] in E and x['t'] in(g['casa'],g['fora'])];o=[g['golos'] if g['casa']==x['t'] else g['golos'][::-1] for g in Z]
-        return (-sum(3*(m>s)+(m==s) for m,s in o),sum(s-m for m,s in o))
-    tab=sorted(T.values(),key=lambda x:(-x['pts'],*cd(x),x['gs']-x['gm'],-x['gm']));P=S['pontos']
+    tab=ordenar(T,[(g['casa'],g['fora'],g['golos']) for g in F]);P=S['pontos']
     jor=max(j for j in range(1,19) if any(g['j']==j for g in F));fim=len(F)==90
     # conferência com os pontos de uma tabela publicada, quando é da mesma jornada
     if P['jornada']==jor and P['pts']!={t:x['pts'] for t,x in T.items()}: erros.append(f"{S['serie']}: pontos diferentes dos publicados: "+str({t:(x['pts'],P['pts'].get(t)) for t,x in T.items() if x['pts']!=P['pts'].get(t)}))

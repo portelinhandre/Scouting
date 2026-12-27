@@ -2,6 +2,7 @@
 # 'jornada' é a última com tabela; 'parcial' marca uma equipa em que só contam os resultados conhecidos; 'desistiu' tira a equipa e os jogos dela.
 # 'deduzido': resultado único que cumpre as tabelas publicadas. 'desfecho': V/E/D da equipa da casa quando falta o marcador. Plantéis: equip_jovens.py.
 import json,os,sys
+from desempate import ordenar
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..');B=json.load(open(os.path.join(R,'base/sub19b.json'),encoding='utf-8'))
 hoje=sys.argv[1] if len(sys.argv)>1 else B['atualizado'];erros=[];out=[];K=lambda t:'S29-'+t
 pl=lambda n,a,b:f"{n} {a if n==1 else b}"
@@ -17,7 +18,7 @@ def tabela(L,jogos):
         if not g: continue
         for t,(m,s) in((a,g),(b,g[::-1])):
             x=T[t];x['j']+=1;x['v']+=m>s;x['e']+=m==s;x['d']+=m<s;x['gm']+=m;x['gs']+=s;x['pts']+=3*(m>s)+(m==s)
-    return sorted(T.values(),key=lambda x:(-x['pts'],x['gs']-x['gm'],-x['gm']))
+    return ordenar(T,[q[1:4] for q in jogos])
 def jogo(q): return dict(data=q[0],casa=K(q[1]),fora=K(q[2]),golos=q[3],j=q[4])
 for S in B['series']:
     for t,n,c in S['equipas']:

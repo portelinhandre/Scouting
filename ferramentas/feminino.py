@@ -1,5 +1,6 @@
 # Constrói feminino.json (futebol feminino sénior) a partir de base/feminino.json. Mesma lógica de nacional.py.
 import json,os,sys
+from desempate import ordenar
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..');B=json.load(open(os.path.join(R,'base/feminino.json'),encoding='utf-8'))
 JG=json.load(open(os.path.join(R,'base/jogadores_fem.json'),encoding='utf-8'))   # plantéis e marcadores: ver INSTRUCOES.md
 QP=json.load(open(os.path.join(R,'base/equipamentos_fem.json'),encoding='utf-8'))   # equipamentos por sigla
@@ -15,7 +16,7 @@ def f2tab(k):
         for t,(m,s) in((a,g),(b,g[::-1])):
             x=T[t];x['j']+=1;x['v']+=m>s;x['e']+=m==s;x['d']+=m<s;x['gm']+=m;x['gs']+=s;x['pts']+=3*(m>s)+(m==s)
     if len({(q[1],q[2]) for q in P['jogos']})!=len(P['jogos']): erros.append(f'2.ª fase: jogo repetido na Série {k}')
-    return sorted(T.values(),key=lambda x:(-x['pts'],x['gs']-x['gm'],-x['gm']))
+    return ordenar(T,[q[1:4] for q in P['jogos']])
 f2jogo=lambda q:dict(data=q[0],casa=K(q[1]),fora=K(q[2]),golos=q[3],j=q[4])
 def f3de(t,S):
     k=next((k for k in('norte','sul') if S.get('f3') and t in F2[k]['equipas']),None)

@@ -1,6 +1,7 @@
 # Constrói femjovem.json (escalões de formação femininos da FPF) a partir de base/femjovem.json. Sem nomes de jogadoras, por serem menores.
 # Um jogo já passado sem "golos" fica por confirmar; "des" guarda só o desfecho para a equipa da casa. Com "tabela", usa os lugares e números publicados em vez de os calcular.
 import json,os,sys
+from desempate import ordenar
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..');B=json.load(open(os.path.join(R,'base/femjovem.json'),encoding='utf-8'))
 hoje=sys.argv[1] if len(sys.argv)>1 else B['atualizado'];erros=[];out=[];pl=lambda n,a,b:f"{n} {a if n==1 else b}"
 FE=json.load(open(os.path.join(R,'feminino.json'),encoding='utf-8'));KIT={t[4:]:e.get('kit') or t for p in FE['provas'] for t,e in p['equipas'].items() if e.get('kit') or e.get('equipamentos')};QF=json.load(open(os.path.join(R,'base/equipamentos_fem.json'),encoding='utf-8'))
@@ -10,10 +11,7 @@ def tab(eqs,G):
     for a,b,r in G:
         for t,(m,s) in((a,r),(b,r[::-1])):
             x=T[t];x['j']+=1;x['v']+=m>s;x['e']+=m==s;x['d']+=m<s;x['gm']+=m;x['gs']+=s;x['pts']+=3*(m>s)+(m==s)
-    def cd(x):
-        E={y['t'] for y in T.values() if y['pts']==x['pts']};o=[r if a==x['t'] else r[::-1] for a,b,r in G if a in E and b in E and x['t'] in(a,b)]
-        return (-sum(3*(m>s)+(m==s) for m,s in o),sum(s-m for m,s in o))
-    return sorted(T.values(),key=lambda x:(-x['pts'],*cd(x),x['gs']-x['gm'],-x['gm']))
+    return ordenar(T,G)
 def leitura(L,x,rk):
     V,W=[],[];q=x['j'];ps=lambda Z:sum(3*(z['r']=='V')+(z['r']=='E') for z in Z)
     if rk:
@@ -41,7 +39,7 @@ def leitura(L,x,rk):
     return V[:5],W[:5]
 F=B['fase'];F2=B.get('fase2');TN=B.get('taca')
 # Com "final", a tabela publicada é a do fim da fase: confere as contas da série. "emb" aponta para um emblema já existente (0 = só a sigla) e "kit" para a equipa sénior com equipamentos.
-TX=dict(campeao='Os seis primeiros da 1.ª fase, a duas voltas, em 10 jornadas, de 9 de janeiro a 1 de maio. Só se conhece o calendário do FC Porto; o resto está por confirmar.',manutencao='Os seis últimos da 1.ª fase, a duas voltas. O calendário está quase todo por confirmar.')
+TX=dict(campeao='Os seis primeiros da 1.ª fase, a duas voltas, em 10 jornadas, de 9 de janeiro a 1 de maio. O primeiro é campeão e os seis já têm a manutenção garantida. Só se conhece o calendário do FC Porto; o resto está por confirmar.',manutencao='Os seis últimos da 1.ª fase, a duas voltas. O 1.º e o 2.º ficam na Liga. O 3.º e o 4.º jogam um play-off a duas mãos com os segundos das Séries Norte e Sul da II Divisão, por esta ordem. O 5.º e o 6.º descem à II Divisão. O calendário está quase todo por confirmar.')
 for S in B['provas']:
     K=lambda t:S['k']+'-'+t;nm={t:x for t,*x in S['equipas']};G=S['jogos'];P=S.get('tabela');fi=S.get('final');n=len(nm);cal=bool(P and P.get('calc'));em={t:S.get('emb',{}).get(t,'FEM-'+t) for t in nm};H={t:[] for t in nm};X={t:[] for t in nm}
     erros+=[f'falta o emblema {em[t]}' for t in nm if em[t] and not os.path.exists(os.path.join(R,'emblemas',em[t]+'.png'))]
@@ -119,8 +117,8 @@ if F2:
     if set(W)!=set(Q): print('ERRO: apurados sem série',set(Q)-set(W));sys.exit(1)
     f3.append(dict(id=F2['id'],fem=True,nivel='Formação',escalao='Sub-19',nome=F2['nome'],curto='Sub-19 II, 2.ª fase',titulo='II Divisão Feminina Sub-19: 2.ª\u00a0fase',lead='As duas primeiras de cada série e as duas melhores terceiras, em duas séries de oito.',tc='Série Norte',tm='Série Sul',resumo='Séries Norte e Sul, 16 equipas',
       eq={K(t):dict(nome=e['nome'],curto=e['curto'],sig=t,emblema=e['emblema'],serie=o['id'][-1].upper(),leg=f"{e['pos']}.º na Série {o['id'][-1].upper()}") for t,(o,e) in W.items()},
-      campeao=dict(texto='Oito equipas, a duas voltas, em 14 jornadas, de 5 de dezembro a 1 de maio. O SC Braga B e o Beira-Mar ganharam os três primeiros jogos. O Vitória SC B–Hernâni Gonçalves (1–1) é da 10.ª jornada e foi antecipado para 21 de dezembro.',inicio='2026-12-05',tabela=kf('campeao','jc'),equipas=[K(t) for t in F2['campeao']],jogos=[jg(q) for q in F2['jc']]),
-      manutencao=dict(texto='Oito equipas, a duas voltas, em 14 jornadas, de 5 de dezembro a 1 de maio. Os Vidreiros ganharam os três primeiros jogos. O Amora–Ferreiras, da 1.ª jornada, foi adiado para 23 de janeiro, e por isso as duas equipas têm um jogo a menos.',inicio='2026-12-05',equipas=[K(t) for t in F2['manutencao']],series=[dict(nome='',tabela=kf('manutencao','jm'))],jogos=[jg(q) for q in F2['jm']])))
+      campeao=dict(texto='Oito equipas, a duas voltas, em 14 jornadas, de 5 de dezembro a 1 de maio. O 2.º joga um play-off a duas mãos com o 3.º da manutenção da Liga Feminina Sub-19, e quem ganhar fica na Liga na próxima época. O SC Braga B e o Beira-Mar ganharam os três primeiros jogos. O Vitória SC B–Hernâni Gonçalves (1–1) é da 10.ª jornada e foi antecipado para 21 de dezembro.',inicio='2026-12-05',tabela=kf('campeao','jc'),equipas=[K(t) for t in F2['campeao']],jogos=[jg(q) for q in F2['jc']]),
+      manutencao=dict(texto='Oito equipas, a duas voltas, em 14 jornadas, de 5 de dezembro a 1 de maio. O 2.º joga um play-off a duas mãos com o 4.º da manutenção da Liga Feminina Sub-19, e quem ganhar fica na Liga na próxima época. Os Vidreiros ganharam os três primeiros jogos. O Amora–Ferreiras, da 1.ª jornada, foi adiado para 23 de janeiro, e por isso as duas equipas têm um jogo a menos.',inicio='2026-12-05',equipas=[K(t) for t in F2['manutencao']],series=[dict(nome='',tabela=kf('manutencao','jm'))],jogos=[jg(q) for q in F2['jm']])))
 if TN:
     K=lambda t:'F29-'+t;W={t:(o,o['equipas'][K(t)]) for x in TN['series'] for t in x['equipas'] for o in out if K(t) in o['equipas']}
     for x in TN['series']:

@@ -115,7 +115,7 @@ Ficheiros próprios: `base/sub15b.json` (dados) → `python3 ferramentas/sub15b.
 - Série C: três resultados têm `oficial`, o que conta na tabela da FPF e difere do resultado encontrado. Falta saber o motivo (parece decisão administrativa, mas não há fonte): se aparecer uma notícia, muda a `nota` da série.
 - **Play-off** (`fase3.playoff`): concluído, com os seis resultados.
 - **3.ª fase** (`fase3`), a acompanhar todas as semanas a partir de 10/1/2027. Calendário completo, do sorteio da FPF (prints do utilizador, 26/12/2026): `campeao` com dez equipas e 18 jornadas; `manutencao` com 38 equipas, Séries 1 a 4 de oito (14 jornadas) e Série 5 de seis (10 jornadas, com outras datas). Nacional e Santa Clara saíram no play-off e não entram na manutenção. Cada jogo é `[data ou null, casa, fora, golos ou null, jornada]`: preenche os golos (`[2,1]`) e corrige a data se mudar. Falta o número de subidas e de descidas: quando houver fonte, atualiza também os `texto`. O motor calcula as tabelas e põe os jogos na página de cada equipa.
-- Se o desempate da FPF for diferente (o motor usa pontos, diferença de golos e golos marcados), diz no resumo.
+- Desempate: ver "Regulamentos da FPF", no fim.
 - **Fontes que resultam por pesquisa** (modo "extended"): em russo, com `allowed_domains` `vseprosport.ru` e `1vse-pro-sport.com.ua`: "до 15 лет, Чемпионат Национальный 2 Дивизион 26/27 EQUIPAS результаты" (dá resultados e tabelas; às vezes troca datas); "competitionId=29990 seasonId=106" em `resultados.fpf.pt` (as fichas dão os treinadores principais); fpf.pt "Sub-15 II Divisão 3.ª fase sorteada"; mdb.pt (Mirandela), magazineserrano.pt (Celoricense), cdnacional.pt, diadejogo.pt (Moreirense). Confere sempre com as somas das equipas.
 - Equipas técnicas conhecidas: Mirandela, Vizela, AVS, Moreirense, Olhanense e União Sport. As outras estão por confirmar.
 - Emblemas completos. Emblemas em `emblemas/S2-XXX.png`.
@@ -287,3 +287,12 @@ Páginas `/sport-football/<nome>`, 5 segundos entre pedidos (regras em "Fonte do
 - Boas fontes: maisbeiras.sapo.pt («Mercado of Sport's»), gazetadascaldas.pt, terrasdoave.pt, cidadehoje.sapo.pt, rum.pt, csmaritimo.pt, afsfut.pt, vitoriasc.pt e bragatv.pt.
 - Procurar a ficha pelo título («Equipa A vs Equipa B» e data) quase não rende: em 26/12/2026, 12 jogos pesquisados e nenhum treinador desta época.
 - Para a formação feminina, usar os nomes do ogol: «<clube> (Feminino S19) Liga Feminina Juniores A 2026/27 técnico».
+
+## Regulamentos da FPF, 2026/27 (enviados pelo utilizador a 27/12/2026)
+
+- Recebidos: Sub-19/17/15 I e II Divisão; Liga 3; Campeonato de Portugal; feminino II, III e IV Divisão; feminino Sub-19 II Divisão; formato da Liga Feminina Sub-19; formato da Liga Revelação (genérico: não fixa vagas nem jornadas).
+- **Desempate** (`ferramentas/desempate.py`, usado por todos os motores destas provas): confronto direto (pontos, depois diferença de golos), diferença de golos na fase, vitórias, golos marcados, golos sofridos. Não voltes a ordenar pela diferença de golos. Aplica-se também com a prova a meio: confere com as tabelas publicadas da Liga 3 e do Campeonato de Portugal. Se copiares uma tabela publicada, verifica os empates.
+- **Exceções**: a Liga Next Gen (`sub23.py`) e a distrital (`constroi.py`) continuam pela diferença de golos, porque falta o regulamento delas.
+- **Entre séries diferentes** (piores quintos, melhores segundos): médias por jogo, por esta ordem: pontos, diferença de golos, vitórias, golos marcados, golos sofridos.
+- **Regras na página**: `regras(id)` em `index.html`. Só têm a secção as provas com regulamento lido.
+- **Ainda não há**: os comunicados com o formato (subidas, descidas e play-offs) de todas as provas menos a Liga Feminina Sub-19; os regulamentos da Liga BPI, da Liga Feminina Sub-19 e Sub-17, da Liga Revelação/Next Gen e das provas da AF Setúbal. O que está nas páginas sobre subidas e descidas vem de notícias. Quando chegar um formato, confere os `texto` e as `zona`.
