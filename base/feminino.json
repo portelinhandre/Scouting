@@ -1214,9 +1214,9 @@
     3
    ],
    "apuram": 3,
-   "topo": "zona de apuramento de campeão",
+   "topo": "zona da fase de subida",
    "artigo": "na",
-   "zona": "Do 1.º ao 3.º: fase de apuramento de campeão, com a manutenção garantida. Do 4.º ao 6.º: fase de manutenção e descida. As equipas B não podem subir à Liga BPI.",
+   "zona": "Do 1.º ao 3.º: fase de subida, com a manutenção garantida. Do 4.º ao 6.º: fase de manutenção e descida. Uma equipa B não sobe se o clube ficar na Liga BPI.",
    "equipas": [
     {
      "t": "FAM",
@@ -1569,9 +1569,9 @@
     3
    ],
    "apuram": 3,
-   "topo": "zona de apuramento de campeão",
+   "topo": "zona da fase de subida",
    "artigo": "na",
-   "zona": "Do 1.º ao 3.º: fase de apuramento de campeão, com a manutenção garantida. Do 4.º ao 6.º: fase de manutenção e descida. As equipas B não podem subir à Liga BPI.",
+   "zona": "Do 1.º ao 3.º: fase de subida, com a manutenção garantida. Do 4.º ao 6.º: fase de manutenção e descida. Uma equipa B não sobe se o clube ficar na Liga BPI.",
    "equipas": [
     {
      "t": "REAL",
@@ -6472,7 +6472,7 @@
      7
     ]
    ],
-   "texto": "Série Norte: oito equipas, todas contra todas a uma volta, em sete jornadas, de 20 de dezembro a 21 de fevereiro. O vencedor vai à final com o da Série Sul, que decide o campeão. Os jogos do Moreirense são do calendário divulgado pelo clube; quase todos os outros foram deduzidos da grelha do sorteio e podem mudar de dia."
+   "texto": "Série Norte: oito equipas, todas contra todas a duas voltas, em 14 jornadas. A primeira volta vai de 20 de dezembro a 21 de fevereiro; o calendário da segunda está por confirmar. O vencedor sobe à III Divisão e joga a final, a duas mãos, com o da Série Sul. Os jogos do Moreirense são do calendário divulgado pelo clube; quase todos os outros foram deduzidos da grelha do sorteio e podem mudar de dia."
   },
   "sul": {
    "equipas": [
@@ -6692,7 +6692,7 @@
      7
     ]
    ],
-   "texto": "Série Sul: oito equipas, todas contra todas a uma volta, em sete jornadas, de 20 de dezembro a 21 de fevereiro. O vencedor vai à final com o da Série Norte, que decide o campeão. A maior parte dos jogos a partir da 2.ª jornada foi deduzida da grelha do sorteio e dos adversários conhecidos do Belenenses: o campo e o dia podem mudar."
+   "texto": "Série Sul: oito equipas, todas contra todas a duas voltas, em 14 jornadas. A primeira volta vai de 20 de dezembro a 21 de fevereiro; o calendário da segunda está por confirmar. O vencedor sobe à III Divisão e joga a final, a duas mãos, com o da Série Norte. A maior parte dos jogos a partir da 2.ª jornada foi deduzida da grelha do sorteio e dos adversários conhecidos do Belenenses: o campo e o dia podem mudar."
   }
  }
 }
