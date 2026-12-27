@@ -10,6 +10,7 @@ def jog(t,gm):
 pl=lambda n,a,b:f"{n} {a if n==1 else b}"
 # equipamentos do mesmo clube, já na plataforma (a página copia-os da equipa sénior)
 from equip_jovens import eqj
+from desempate import ordenar
 KIT=dict(BRA='NAC-BRB',STC='NAC-SCB')
 todas={t for t,_,_ in B['equipas']};F2=B['fase2'];CA=F2['campeao'];MA=F2['taca']
 erros+=[f'equipa técnica de equipa desconhecida: {t}' for t in B['tecnica'] if t not in todas]
@@ -19,7 +20,7 @@ def tabela(eq,jogos):
     for _,a,b,g,_ in jogos:
         if g:
             for t,m,s in((a,*g),(b,*g[::-1])): x=T[t];x['j']+=1;x['v']+=m>s;x['e']+=m==s;x['d']+=m<s;x['gm']+=m;x['gs']+=s;x['pts']+=3*(m>s)+(m==s)
-    return sorted(T.values(),key=lambda x:(-x['pts'],x['gs']-x['gm'],-x['gm']))
+    return ordenar({K(t):x for t,x in T.items()},[(K(q[1]),K(q[2]),q[3]) for q in jogos])   # 2.ª fase: confronto direto
 jogo=lambda q:dict(data=q[0],casa=K(q[1]),fora=K(q[2]),golos=q[3],j=q[4])
 for f in(CA,MA):
     for d,a,b,g,j in f['jogos']:
@@ -35,12 +36,12 @@ for S in [dict(B,id='s23',serie='única')]:
         for t,a,c,(m,s) in((g['casa'],g['fora'],True,g['golos']),(g['fora'],g['casa'],False,g['golos'][::-1])):
             x=T[t];x['j']+=1;x['v']+=m>s;x['e']+=m==s;x['d']+=m<s;x['gm']+=m;x['gs']+=s;x['pts']+=3*(m>s)+(m==s)
             H[t].append(dict(j=g['j'],data=g['data'],casa=c,adv=K(a),golos=g['golos'],r='V' if m>s else 'E' if m==s else 'D',m=m,s=s))
-    # desempate: diferença de golos e golos marcados na prova
-    tab=sorted(T.values(),key=lambda x:(-x['pts'],x['gs']-x['gm'],-x['gm']));P=S['pontos'];lug={x['t']:i for i,x in enumerate(tab,1)}
+    # desempate da 1.ª fase (Comunicado Oficial 29, n.º 4): sem confronto direto; diferença de golos, vitórias, marcados e sofridos
+    tab=sorted(T.values(),key=lambda x:(-x['pts'],x['gs']-x['gm'],-x['v'],-x['gm'],x['gs']));P=S['pontos'];lug={x['t']:i for i,x in enumerate(tab,1)}
     jor=max(j for j in range(1,17) if any(g['j']==j for g in F));fim=len(F)==160
     # conferência com os pontos de uma tabela publicada, quando é da mesma jornada
     if P['jornada']==jor and P['pts']!={t:x['pts'] for t,x in T.items()}: erros.append(f"{S['serie']}: pontos diferentes dos publicados: "+str({t:(x['pts'],P['pts'].get(t)) for t,x in T.items() if x['pts']!=P['pts'].get(t)}))
-    if P['jornada']==jor and P['ordem']!=[x['t'] for x in tab]: erros.append('ordem diferente da publicada: '+' '.join(x['t'] for x in tab))
+    if P['jornada']==jor and [(T[t]['pts'],T[t]['gm']-T[t]['gs']) for t in P['ordem']]!=[(x['pts'],x['gm']-x['gs']) for x in tab]: erros.append('ordem diferente da publicada: '+' '.join(x['t'] for x in tab))
     AT={x['t']:1+sum(y['gm']>x['gm'] for y in tab) for x in tab};DF={x['t']:1+sum(y['gs']<x['gs'] for y in tab) for x in tab};EQ={}
     for pos,x in enumerate(tab,1):
         t=x['t'];q=x['j'];pd=sorted(H[t],key=lambda z:(z['data'],z['j']));L=sorted(H[t],key=lambda z:z['j']);V,W=[],[];ps=lambda Z:sum(3*(z['r']=='V')+(z['r']=='E') for z in Z)
@@ -75,5 +76,5 @@ for S in [dict(B,id='s23',serie='única')]:
 if erros: print('ERRO:','\n'.join(erros));sys.exit(1)
 fase3=dict(id='s23f',escalao='Sub-23',nome='2.ª fase',curto='2.ª fase',titulo='Liga Next Gen: 2.ª\u00a0fase',lead='Os oito primeiros discutem o título; os outros doze, o acesso à Taça Next Gen.',tc='Apuramento de campeão',tm='Acesso à Taça Next Gen',resumo='Apuramento de campeão, a partir de 5 de janeiro',eq={K(t):dict(nome=n,curto=c,sig=t,emblema=True,serie='única',leg=f'{lug[t]}.º na 1.ª fase') for t,n,c in B['equipas']},
   campeao=dict(texto='Oito equipas a duas voltas, em 14 jornadas, de 5 de janeiro a 27 de abril. O primeiro é campeão; os seis primeiros vão aos quartos de final da Taça Next Gen, e o 7.º e o 8.º à fase preliminar.',inicio='2027-01-05',tabela=tabela(CA['equipas'],CA['jogos']),jogos=[jogo(q) for q in CA['jogos']]),
-  manutencao=dict(texto='Doze equipas em duas séries de seis, a duas voltas, de 19 de janeiro a 27 de abril. O apuramento é para a fase preliminar da Taça Next Gen; as notícias não coincidem se passa só o primeiro de cada série ou os dois primeiros. Do calendário conhecem-se a 1.ª e a 6.ª jornada e todos os jogos do Gil Vicente e do Benfica.',inicio='2027-01-19',equipas=[K(t) for q in MA['series'] for t in q['equipas']],series=[dict(nome=q['nome'],tabela=tabela(q['equipas'],[g for g in MA['jogos'] if g[1] in q['equipas']])) for q in MA['series']],jogos=[jogo(q) for q in MA['jogos']]))
+  manutencao=dict(texto='Doze equipas em duas séries de seis, a duas voltas, de 19 de janeiro a 27 de abril. Passa à fase preliminar da Taça Next Gen o primeiro de cada série, ou os dois primeiros, conforme o número de equipas apuradas pela Taça Nacional Next Gen. Do calendário conhecem-se a 1.ª e a 6.ª jornada e todos os jogos do Gil Vicente e do Benfica.',inicio='2027-01-19',equipas=[K(t) for q in MA['series'] for t in q['equipas']],series=[dict(nome=q['nome'],tabela=tabela(q['equipas'],[g for g in MA['jogos'] if g[1] in q['equipas']])) for q in MA['series']],jogos=[jogo(q) for q in MA['jogos']]))
 json.dump(dict(atualizado=hoje,provas=out,fase3=fase3),open(os.path.join(R,'sub23.json'),'w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'));print('escrito')
