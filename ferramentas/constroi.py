@@ -2,6 +2,7 @@
 """Lê base/provas.json e, para cada prova, os quatro ficheiros da pasta dela (a 1.ª Divisão está em base/). Valida e escreve dados.json. Uso: python3 ferramentas/constroi.py AAAA-MM-DD (data da atualização).
 Sai com erro, sem tocar em dados.json, se alguma verificação falhar."""
 import json,sys,os,collections,datetime,unicodedata,re
+from desempate import ordenar
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..')
 L=lambda n:json.load(open(os.path.join(R,'base',n+'.json'),encoding='utf-8'))
 PROVAS=L('provas')
@@ -62,7 +63,7 @@ def prova(PV):
     for t in C: # derrotas administrativas contam 0 pontos e ficam fora de J, golos e forma
         T[t]['adm']=sum(1 for e in J if e.get('decisao')=='derrota_ambas' and t in(e['casa'],e['fora']))
         T[t]['pts']+=C[t].get('ajuste_pontos',0)
-    ordem=sorted(C,key=lambda t:(-T[t]['pts'],-(T[t]['gm']-T[t]['gs']),-T[t]['gm'],C[t]['curto']))
+    ordem=[x['t'] for x in ordenar({t:dict(T[t],t=t) for t in sorted(C,key=lambda t:C[t]['curto'])},[(e['casa'],e['fora'],e['golos']) for e in val])]   # regulamento da AFS: confronto direto
     ult=max(e['j'] for e in J)
     if OF['jornada']==ult:
         for t in C:
