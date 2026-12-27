@@ -6054,8 +6054,21 @@
     [
      "José Rafael Vieira",
      "Treinador"
+    ],
+    [
+     "João Rafael",
+     "Treinador-adjunto"
+    ],
+    [
+     "Gabriel Costa",
+     "Treinador-adjunto"
+    ],
+    [
+     "Alcino Sampaio",
+     "Treinador-adjunto"
     ]
-   ]
+   ],
+   "f": "afsfut.pt, 13/08/2026"
   },
   "AMA": {
    "l": [
@@ -6334,6 +6347,28 @@
     ]
    ],
    "f": "playmakerstats, 2026/27 (excerto de pesquisa)"
+  },
+  "MRV": {
+   "l": [
+    [
+     "Patrick Sousa",
+     "Treinador"
+    ]
+   ],
+   "f": "Mira Online, 20/09/2026"
+  },
+  "ARR": {
+   "l": [
+    [
+     "Bernardo Maia",
+     "Treinador"
+    ],
+    [
+     "Diogo Dias",
+     "Treinador-adjunto"
+    ]
+   ],
+   "f": "playmakerstats, 2026/27, por pesquisa"
   }
  }
 }

@@ -11,5 +11,5 @@ PLANTEIS=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),
 def plantel(k):
     p=PLANTEIS.get(k)
     if not p: return dict(plantel=[])
-    if len({n for n,_,_ in p['j']})!=len(p['j']) or any(s not in('GR','DEF','MED','AVA',None) for _,_,s in p['j']): raise SystemExit('ERRO: plantel '+k)
+    if len({(n,s) for n,_,s in p['j']})!=len(p['j']) or any(s not in('GR','DEF','MED','AVA',None) for _,_,s in p['j']): raise SystemExit('ERRO: plantel '+k)
     return dict(plantel=[dict(nome=n,num=u,setor=s) for n,u,s in p['j']],plantel_fonte=p['fonte'],parcial=p['parcial'])
