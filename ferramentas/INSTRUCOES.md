@@ -311,3 +311,12 @@ A plataforma é para árbitros prepararem jogos. Escreve sempre com neutralidade
 - Preparação do jogo: `#jogo` (escolher) e `#jogo/CASA/FORA` (siglas em maiúsculas). Faz-se no browser com os JSON que já existem, sem motor próprio: função `modelo(c,f)` em `index.html`. O PDF/PPT usa o mesmo modelo (`exportarJogo`, em `exportar.js`). Os jogos por disputar de todas as listas abrem esta página.
 - Choque de cores: `choque(a,b)` compara base, metade, riscas, anéis e xadrez em OKLab. 2 = confundem-se; 1 = cor em comum ou duas escuras parecidas. Quanto melhor a cor em `equipamentos`, melhor o aviso; o que mais falta são os guarda-redes.
 - Disciplina: só há expulsões e penáltis nas provas com fichas (distrital) e cartões por jogador na Liga 3 e na Liga BPI. Nos menores, só totais por equipa. Os cartões passam a ser o dado mais útil das fichas que o utilizador mandar.
+
+## Campos dos clubes
+- `base/campos.json` guarda o campo habitual por clube; `python3 ferramentas/campos.py` gera `campos.json`, lido pela preparação do jogo.
+- Primeira lista de siglas: equipas que lá jogam. Segunda: mesmo clube noutros escalões (a página diz "Outra equipa do clube joga em" e pede para confirmar).
+- Relvado só com fonte (natural ou sintético); sem fonte fica vazio.
+
+## Ficha do jogo
+- "Resumo" no topo (`essencial()`): só factos que já estão nas secções, frases neutras.
+- No telemóvel ficam abertos o Resumo e os Equipamentos; o resto abre com um toque.

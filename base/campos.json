@@ -1,0 +1,964 @@
+{
+ "nota": "campo, localidade, relvado, equipas, mesmo clube noutros escalões; ver ferramentas/campos.py",
+ "clubes": [
+  [
+   "Estádio Municipal de Fafe",
+   "Fafe",
+   null,
+   [
+    "NAC-FAF"
+   ],
+   []
+  ],
+  [
+   "Estádio do Leça FC",
+   "Leça da Palmeira",
+   null,
+   [
+    "NAC-LEC"
+   ],
+   []
+  ],
+  [
+   "Estádio Municipal do Marco de Canaveses",
+   "",
+   null,
+   [
+    "NAC-MCO"
+   ],
+   [
+    "FEM-MRC"
+   ]
+  ],
+  [
+   "Estádio Capital do Móvel",
+   "Paços de Ferreira",
+   null,
+   [
+    "NAC-PAC"
+   ],
+   [
+    "FEM-PAC",
+    "F29-PAC",
+    "S29-PAC",
+    "S17-PAC",
+    "S15-PAC"
+   ]
+  ],
+  [
+   "Estádio Municipal das Laranjeiras",
+   "Paredes",
+   null,
+   [
+    "NAC-PAR"
+   ],
+   []
+  ],
+  [
+   "Estádio Sporting Clube São João de Ver",
+   "Santa Maria da Feira",
+   null,
+   [
+    "NAC-SJV"
+   ],
+   []
+  ],
+  [
+   "Estádio do Clube Desportivo Trofense",
+   "Trofa",
+   null,
+   [
+    "NAC-TRO"
+   ],
+   []
+  ],
+  [
+   "Estádio do Varzim Sport Club",
+   "Póvoa de Varzim",
+   null,
+   [
+    "NAC-VAR"
+   ],
+   [
+    "S29-VAR",
+    "S2-VAR"
+   ]
+  ],
+  [
+   "Estádio Dr. José de Matos",
+   "Viana do Castelo",
+   null,
+   [
+    "NAC-VIA"
+   ],
+   []
+  ],
+  [
+   "Academia Vitória Sport Clube",
+   "Guimarães",
+   null,
+   [
+    "NAC-VSB"
+   ],
+   [
+    "S19-VSC",
+    "S17-VSC",
+    "S27-VSB",
+    "S15-VSC",
+    "S2-VSB"
+   ]
+  ],
+  [
+   "Estádio da Tapadinha",
+   "Lisboa",
+   null,
+   [
+    "NAC-ATL"
+   ],
+   [
+    "S29-ATL"
+   ]
+  ],
+  [
+   "Estádio do Restelo",
+   "Lisboa",
+   null,
+   [
+    "NAC-BEL"
+   ],
+   [
+    "FEM-BEL",
+    "S29-BEL",
+    "S27-BEL",
+    "S15-BEL",
+    "S2-BEL"
+   ]
+  ],
+  [
+   "Campo da Mata",
+   "Caldas da Rainha",
+   null,
+   [
+    "NAC-CAL"
+   ],
+   [
+    "S29-CAL",
+    "S27-CAL",
+    "S2-CAL"
+   ]
+  ],
+  [
+   "Estádio Algarve",
+   "Faro/Loulé",
+   null,
+   [
+    "NAC-LOU"
+   ],
+   [
+    "S29-LDC",
+    "S27-LDC"
+   ]
+  ],
+  [
+   "Campo Estrela",
+   "Évora",
+   null,
+   [
+    "NAC-LUS"
+   ],
+   [
+    "S29-LGC"
+   ]
+  ],
+  [
+   "Estádio Municipal de Mafra",
+   "",
+   null,
+   [
+    "NAC-MAF"
+   ],
+   [
+    "S19-MAF"
+   ]
+  ],
+  [
+   "Estádio Carlos Osório",
+   "Oliveira de Azeméis",
+   null,
+   [
+    "NAC-OLI"
+   ],
+   [
+    "F29-OLI",
+    "S27-OLI"
+   ]
+  ],
+  [
+   "Estádio Municipal José dos Santos Pinto",
+   "Covilhã",
+   null,
+   [
+    "NAC-COV"
+   ],
+   []
+  ],
+  [
+   "Campo Chã das Padeiras",
+   "Santarém",
+   null,
+   [
+    "NAC-USA"
+   ],
+   []
+  ],
+  [
+   "Estádio Municipal D. Nuno Álvares Pereira",
+   "Cernache do Bonjardim",
+   null,
+   [
+    "NAC-SER"
+   ],
+   [
+    "S27-SER"
+   ]
+  ],
+  [
+   "Estádio Amélia Morais",
+   "Braga",
+   null,
+   [
+    "NAC-BRB"
+   ],
+   [
+    "S23-BRA",
+    "S19-BRA",
+    "S17-BRA",
+    "S27-BRB",
+    "S15-BRA",
+    "S2-BRB"
+   ]
+  ],
+  [
+   "Estádio Abel Alves de Figueiredo",
+   "Santo Tirso",
+   null,
+   [
+    "NAC-TIR"
+   ],
+   [
+    "FEM-TIR"
+   ]
+  ],
+  [
+   "Campo do Cruzeiro",
+   "Ponte de Lima",
+   null,
+   [
+    "NAC-LIM"
+   ],
+   [
+    "S29-LIM",
+    "S27-LIM"
+   ]
+  ],
+  [
+   "Estádio Municipal de Bragança",
+   "",
+   null,
+   [
+    "NAC-BRG"
+   ],
+   []
+  ],
+  [
+   "Estádio Municipal Dr. José Vieira de Carvalho",
+   "Maia",
+   null,
+   [
+    "NAC-MAI"
+   ],
+   []
+  ],
+  [
+   "Estádio Municipal de Ponte da Barca",
+   "",
+   null,
+   [
+    "NAC-PBA"
+   ],
+   []
+  ],
+  [
+   "Estádio Dr. Diogo Alves Vaz Pereira",
+   "Montalegre",
+   null,
+   [
+    "NAC-MON"
+   ],
+   []
+  ],
+  [
+   "Estádio Municipal de Celorico de Basto",
+   "",
+   null,
+   [
+    "NAC-CEL"
+   ],
+   []
+  ],
+  [
+   "Estádio Manuel Moreira",
+   "Rebordosa",
+   null,
+   [
+    "NAC-REB"
+   ],
+   []
+  ],
+  [
+   "Estádio Municipal de Vila Meã",
+   "",
+   null,
+   [
+    "NAC-VIM"
+   ],
+   []
+  ],
+  [
+   "Parque de Jogos do Brito SC",
+   "Brito, Guimarães",
+   null,
+   [
+    "NAC-BRI"
+   ],
+   []
+  ],
+  [
+   "Estádio dos Moinhos Novos",
+   "Póvoa de Lanhoso",
+   null,
+   [
+    "NAC-MFO"
+   ],
+   []
+  ],
+  [
+   "Estádio Municipal de Vinhais",
+   "",
+   null,
+   [
+    "NAC-VIN"
+   ],
+   []
+  ],
+  [
+   "Estádio Marques da Silva",
+   "Ovar",
+   null,
+   [
+    "NAC-OVA"
+   ],
+   []
+  ],
+  [
+   "Parque Desportivo do Buçaquinho",
+   "Cortegaça, Ovar",
+   null,
+   [
+    "NAC-FLO"
+   ],
+   []
+  ],
+  [
+   "Campo Municipal da Nogueira",
+   "Camacha",
+   null,
+   [
+    "NAC-CAM"
+   ],
+   []
+  ],
+  [
+   "Complexo Desportivo de Castro Daire",
+   "",
+   null,
+   [
+    "NAC-CAS"
+   ],
+   []
+  ],
+  [
+   "Estádio Municipal de Machico",
+   "",
+   null,
+   [
+    "NAC-MAC"
+   ],
+   []
+  ],
+  [
+   "Estádio Conde Dias Garcia",
+   "São João da Madeira",
+   null,
+   [
+    "NAC-SAJ"
+   ],
+   [
+    "F29-SAJ",
+    "S29-SAN",
+    "S27-SAJ",
+    "S2-SAJ"
+   ]
+  ],
+  [
+   "Complexo Desportivo de Campanhã",
+   "Porto",
+   null,
+   [
+    "NAC-SAL"
+   ],
+   [
+    "S2-SAL"
+   ]
+  ],
+  [
+   "Estádio Comendador Henrique Amorim",
+   "Santa Maria de Lamas",
+   null,
+   [
+    "NAC-LAM"
+   ],
+   []
+  ],
+  [
+   "Estádio Municipal de Alpendorada",
+   "",
+   null,
+   [
+    "NAC-ALP"
+   ],
+   []
+  ],
+  [
+   "Estádio Municipal Cerveira Pinto",
+   "Cinfães",
+   null,
+   [
+    "NAC-CIN"
+   ],
+   []
+  ],
+  [
+   "Campo Municipal dos Prazeres",
+   "Calheta",
+   null,
+   [
+    "NAC-ECA"
+   ],
+   []
+  ],
+  [
+   "Estádio Municipal de Aveiro",
+   "",
+   null,
+   [
+    "NAC-BEI"
+   ],
+   [
+    "F29-BEM",
+    "S29-BMR",
+    "S17-BEM",
+    "S2-BEI"
+   ]
+  ],
+  [
+   "Estádio Municipal da Guarda",
+   "",
+   null,
+   [
+    "NAC-GUA"
+   ],
+   []
+  ],
+  [
+   "Estádio 1.º de Dezembro",
+   "Foz do Sousa",
+   null,
+   [
+    "NAC-SOU"
+   ],
+   []
+  ],
+  [
+   "Complexo Desportivo de Cantanhede",
+   "",
+   null,
+   [
+    "NAC-MLV"
+   ],
+   [
+    "S29-MRV"
+   ]
+  ],
+  [
+   "Campo da Gandarada",
+   "Mortágua",
+   null,
+   [
+    "NAC-MOR"
+   ],
+   []
+  ],
+  [
+   "Estádio Municipal de Oliveira do Hospital",
+   "",
+   null,
+   [
+    "NAC-OHO"
+   ],
+   []
+  ],
+  [
+   "Estádio Patalino",
+   "Elvas",
+   null,
+   [
+    "NAC-ELV"
+   ],
+   [
+    "S29-ELV",
+    "S2-ELV"
+   ]
+  ],
+  [
+   "Campo da Portela",
+   "Santa Catarina da Serra",
+   null,
+   [
+    "NAC-USE"
+   ],
+   []
+  ],
+  [
+   "Estádio Municipal José Bento Pessoa",
+   "Figueira da Foz",
+   null,
+   [
+    "NAC-NAV"
+   ],
+   [
+    "F29-NAV"
+   ]
+  ],
+  [
+   "Estádio Papa Francisco",
+   "Fátima",
+   null,
+   [
+    "NAC-FAT"
+   ],
+   []
+  ],
+  [
+   "Estádio das Seixas",
+   "Malveira",
+   null,
+   [
+    "NAC-MAL"
+   ],
+   [
+    "FEM-MAL"
+   ]
+  ],
+  [
+   "Estádio Municipal Vale do Romeiro",
+   "Castelo Branco",
+   null,
+   [
+    "NAC-BCB"
+   ],
+   []
+  ],
+  [
+   "Estádio de Santo António",
+   "Nogueira do Cravo, Oliveira do Hospital",
+   null,
+   [
+    "NAC-NOG"
+   ],
+   []
+  ],
+  [
+   "Estádio Dr. Marques dos Santos",
+   "Sertã",
+   null,
+   [
+    "NAC-STN"
+   ],
+   [
+    "S29-SER"
+   ]
+  ],
+  [
+   "Estádio Municipal da Nazaré",
+   "",
+   "natural",
+   [
+    "NAC-NAZ"
+   ],
+   []
+  ],
+  [
+   "Estádio Dr. José Sousa Gomes",
+   "Fazendas de Almeirim",
+   null,
+   [
+    "NAC-FAZ"
+   ],
+   []
+  ],
+  [
+   "Estádio do Sport União Sintrense",
+   "Sintra",
+   "natural",
+   [
+    "NAC-SIN"
+   ],
+   [
+    "F29-SIN"
+   ]
+  ],
+  [
+   "Estádio Municipal de Albufeira",
+   "",
+   null,
+   [
+    "NAC-IMO"
+   ],
+   []
+  ],
+  [
+   "Estádio António Almeida Correia",
+   "Alcochete",
+   null,
+   [
+    "NAC-ALC"
+   ],
+   []
+  ],
+  [
+   "Estádio do Real SC",
+   "Queluz",
+   null,
+   [
+    "NAC-REA"
+   ],
+   [
+    "FEM-REAL",
+    "F29-REAL",
+    "S17-REA",
+    "S2-REA"
+   ]
+  ],
+  [
+   "Campo Manuel Baião",
+   "Serpa",
+   "sintético",
+   [
+    "NAC-SRP"
+   ],
+   []
+  ],
+  [
+   "Estádio Juventude SC",
+   "Évora",
+   null,
+   [
+    "NAC-JUV"
+   ],
+   [
+    "S29-JUV",
+    "S27-JUV"
+   ]
+  ],
+  [
+   "Estádio do Bonfim",
+   "Setúbal",
+   null,
+   [
+    "NAC-VFC"
+   ],
+   [
+    "S15-VFC",
+    "S17-VFC",
+    "S29-VFC"
+   ]
+  ],
+  [
+   "Campo Conde de Sucena",
+   "Sintra",
+   null,
+   [
+    "NAC-DEZ"
+   ],
+   []
+  ],
+  [
+   "Estádio da Medideira",
+   "Amora",
+   null,
+   [
+    "NAC-AMO"
+   ],
+   [
+    "FEM-AMO",
+    "F17-AMO",
+    "F29-AMO",
+    "S29-AMO",
+    "S17-AMO"
+   ]
+  ],
+  [
+   "Estádio Capitão Josino da Costa",
+   "Lagoa",
+   null,
+   [
+    "NAC-LAG"
+   ],
+   []
+  ],
+  [
+   "Estádio Municipal de Aljustrel",
+   "",
+   null,
+   [
+    "NAC-ALJ"
+   ],
+   []
+  ],
+  [
+   "Benfica Campus",
+   "Seixal",
+   null,
+   [
+    "FEM-SLB"
+   ],
+   [
+    "FEM-SLBB",
+    "F19-SLB",
+    "F17-SLB",
+    "S23-SLB",
+    "S19-SLB",
+    "S17-SLB",
+    "S27-SLB",
+    "S15-SLB",
+    "S2-SLB"
+   ]
+  ],
+  [
+   "Estádio Amélia Morais",
+   "Braga",
+   null,
+   [
+    "FEM-BRA"
+   ],
+   [
+    "FEM-BRAB",
+    "F19-BRA",
+    "F17-BRA",
+    "F29-BRAB"
+   ]
+  ],
+  [
+   "Campo da Imaculada Conceição",
+   "Funchal",
+   null,
+   [
+    "FEM-MAR"
+   ],
+   [
+    "F19-MAR",
+    "S23-MAR",
+    "S27-MAR",
+    "S2-CSM"
+   ]
+  ],
+  [
+   "Estádio Luís Filipe Menezes",
+   "Vila Nova de Gaia",
+   null,
+   [
+    "FEM-FCP"
+   ],
+   [
+    "FEM-FCPB",
+    "F19-FCP",
+    "F17-FCP",
+    "S19-FCP",
+    "S17-FCP",
+    "S27-POB",
+    "S15-FCP",
+    "S2-POB"
+   ]
+  ],
+  [
+   "Complexo Municipal de Atletismo de Setúbal",
+   "",
+   null,
+   [
+    "FEM-RAC"
+   ],
+   [
+    "FEM-RPB",
+    "F19-RAC"
+   ]
+  ],
+  [
+   "Estádio do Rio Ave FC",
+   "Vila do Conde",
+   null,
+   [
+    "FEM-RIO"
+   ],
+   [
+    "FEM-RAB",
+    "F29-RIO",
+    "S23-RIO",
+    "S19-RIO",
+    "S17-RIO",
+    "S27-RIO",
+    "S15-RIO"
+   ]
+  ],
+  [
+   "Estádio Aurélio Pereira",
+   "Alcochete",
+   null,
+   [
+    "FEM-SCP"
+   ],
+   [
+    "FEM-SCPB",
+    "F19-SCP",
+    "F17-SCP",
+    "S23-SCP",
+    "S19-SCP",
+    "S17-SCP",
+    "S27-SPB",
+    "S15-SCP",
+    "S2-SPB"
+   ]
+  ],
+  [
+   "Estádio Manuel Marques",
+   "Torres Vedras",
+   null,
+   [
+    "FEM-TOR"
+   ],
+   [
+    "F19-TOR",
+    "F17-TOR",
+    "S23-TOR",
+    "S19-TOR",
+    "S17-TOR",
+    "S2-TOR"
+   ]
+  ],
+  [
+   "Estádio Municipal Jorge Sampaio",
+   "Pedroso, Vila Nova de Gaia",
+   null,
+   [
+    "FEM-VAL"
+   ],
+   [
+    "F17-VAL",
+    "F29-VAL"
+   ]
+  ],
+  [
+   "Academia Vitória SC",
+   "Guimarães",
+   null,
+   [
+    "FEM-VSC"
+   ],
+   [
+    "F19-VSC",
+    "F29-VSCB"
+   ]
+  ],
+  [
+   "Campo da Caridade",
+   "Ourém",
+   null,
+   [
+    "FEM-OUR"
+   ],
+   [
+    "F29-OUR"
+   ]
+  ],
+  [
+   "Estádio Municipal do Bravo",
+   "Seixal",
+   null,
+   [],
+   [
+    "FEM-SEI",
+    "F17-SEI",
+    "F29-SEI"
+   ]
+  ],
+  [
+   "Campo da Verderena",
+   "Barreiro",
+   null,
+   [],
+   [
+    "FEM-BAR",
+    "S2-BAR"
+   ]
+  ],
+  [
+   "Campo da Liberdade",
+   "Montijo",
+   null,
+   [],
+   [
+    "FEM-MTJ",
+    "S29-MON"
+   ]
+  ],
+  [
+   "Complexo Desportivo do SC Freamunde",
+   null,
+   null,
+   [],
+   [
+    "FEM-FRE",
+    "S29-FRE"
+   ]
+  ],
+  [
+   "Estádio João Soares Vieira",
+   "Braga",
+   null,
+   [],
+   [
+    "FEM-MER"
+   ]
+  ],
+  [
+   "Estádio Francisco Lázaro",
+   "Benfica, Lisboa",
+   null,
+   [],
+   [
+    "FEM-FUT",
+    "F19-FUT"
+   ]
+  ]
+ ]
+}
