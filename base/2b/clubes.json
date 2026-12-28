@@ -362,10 +362,16 @@
    },
    {
     "tipo": "Alternativo",
-    "desc": "[por confirmar]",
-    "camisola": null,
-    "calcao": null,
-    "meias": null
+    "desc": "Todo preto com branco nas mangas",
+    "camisola": {
+     "base": "#26262a",
+     "manga": "#26262a",
+     "gola": "#ffffff",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#1b1b1d",
+    "meias": "#1b1b1d"
    },
    {
     "tipo": "Guarda-redes",
@@ -395,7 +401,7 @@
    }
   ],
   "marca": "Adidas",
-  "equip_nota": "Fotografias do Jornal de Desporto de 25 de setembro e 6 de dezembro de 2026.",
+  "equip_nota": "Fotografias do Jornal de Desporto de 25 de setembro e 6 de dezembro de 2026. Alternativo: loja oficial da Desportiva, kit de junho de 2026.",
   "nota": "O jogo da 9.ª jornada em Paio Pires não se realizou, por falta de policiamento. A decisão está por conhecer.",
   "pos_fonte": "zerozero"
  },
@@ -592,14 +598,33 @@
    },
    {
     "tipo": "Guarda-redes",
-    "desc": "[por confirmar]",
-    "camisola": null,
-    "calcao": null,
-    "meias": null
+    "desc": "Todo azul com branco nas mangas",
+    "camisola": {
+     "base": "#1f55d0",
+     "manga": "#1f55d0",
+     "gola": "#ffffff",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#1f55d0",
+    "meias": "#1f55d0"
+   },
+   {
+    "tipo": "Guarda-redes 2",
+    "desc": "Todo vermelho com branco nas mangas",
+    "camisola": {
+     "base": "#d0142c",
+     "manga": "#d0142c",
+     "gola": "#ffffff",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#d0142c",
+    "meias": "#d0142c"
    }
   ],
   "marca": "adidas",
-  "equip_nota": "Loja da Desportiva: principal de agosto de 2025, alternativos de abril de 2026; por confirmar se se mantêm em 2026/27.",
+  "equip_nota": "Loja da Desportiva: principal de agosto de 2025, alternativos de abril de 2026; por confirmar se se mantêm em 2026/27. Guarda-redes: mesma loja, kits atualizados em dezembro de 2026.",
   "nota": "O jogo da 9.ª jornada com o CRI não se realizou, por falta de policiamento. A decisão está por conhecer.",
   "pos_fonte": "zerozero e o Jornal de Desporto"
  },

@@ -959,5 +959,98 @@
   ],
   "marca": null,
   "fonte": "Legenda do clube no Instagram, 2026/27; só diz as cores, não o desenho"
+ },
+ {
+  "clube": "Oeiras",
+  "siglas": [
+   "S27-OEI"
+  ],
+  "muda": {},
+  "novos": [],
+  "pecas": {
+   "Riscas vermelhas e brancas": {
+    "desc": "Riscas vermelhas e brancas, calção e meias brancos",
+    "calcao": "#ffffff",
+    "meias": "#ffffff"
+   },
+   "Preto com listas brancas nas mangas": {
+    "desc": "Preto com listas brancas nas mangas, calção e meias pretos",
+    "calcao": "#26262a",
+    "meias": "#26262a"
+   },
+   "Amarelo": {
+    "desc": "Todo amarelo",
+    "calcao": "#f5ec3a",
+    "meias": "#f5ec3a"
+   },
+   "Azul": {
+    "desc": "Todo azul",
+    "calcao": "#1a4fd0",
+    "meias": "#1a4fd0"
+   }
+  },
+  "marca": null,
+  "fonte": "kits completos da loja oficial do clube na Desportiva, vistos em dezembro de 2026"
+ },
+ {
+  "clube": "D. João I",
+  "siglas": [
+   "S2-DJO"
+  ],
+  "muda": {},
+  "novos": [],
+  "pecas": {
+   "Azul com listas brancas nas mangas": {
+    "desc": "Azul com listas brancas nas mangas, calção e meias azuis",
+    "calcao": "#1a5fd0",
+    "meias": "#1a5fd0"
+   },
+   "Branco com listas azuis nas mangas": {
+    "desc": "Branco com listas azuis nas mangas, calção e meias brancos",
+    "calcao": "#ffffff",
+    "meias": "#ffffff"
+   },
+   "Amarelo com listas pretas nas mangas": {
+    "desc": "Amarelo com listas pretas nas mangas, calção e meias amarelos",
+    "calcao": "#f3cf12",
+    "meias": "#f3cf12"
+   }
+  },
+  "marca": null,
+  "fonte": "kits completos da loja oficial do clube na Desportiva, vistos em dezembro de 2026"
+ },
+ {
+  "clube": "Colégio Atlântico",
+  "siglas": [
+   "S2-CAA"
+  ],
+  "muda": {},
+  "novos": [],
+  "pecas": {
+   "Vermelho com listas brancas nas mangas": {
+    "desc": "Vermelho com listas brancas nas mangas, calção e meias vermelhos",
+    "calcao": "#d0142c",
+    "meias": "#d0142c"
+   }
+  },
+  "marca": null,
+  "fonte": "kits completos da loja oficial do clube na Desportiva, vistos em dezembro de 2026"
+ },
+ {
+  "clube": "Real SC",
+  "siglas": [
+   "NAC-REA"
+  ],
+  "muda": {},
+  "novos": [],
+  "pecas": {
+   "Preto; há outro vermelho": {
+    "desc": "Todo preto; há outro todo vermelho",
+    "calcao": "#17181a",
+    "meias": "#17181a"
+   }
+  },
+  "marca": null,
+  "fonte": "kits completos da loja oficial do clube na Desportiva, vistos em dezembro de 2026"
  }
 ]

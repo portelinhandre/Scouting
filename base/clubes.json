@@ -215,7 +215,7 @@
    },
    {
     "tipo": "Guarda-redes",
-    "desc": "Verde",
+    "desc": "Todo verde",
     "camisola": {
      "base": "#0e9a5b",
      "manga": "#0e9a5b",
@@ -223,12 +223,12 @@
      "riscas": null,
      "ombro": "#ffffff"
     },
-    "calcao": null,
-    "meias": null
+    "calcao": "#0e9a5b",
+    "meias": "#0e9a5b"
    },
    {
     "tipo": "Guarda-redes 2",
-    "desc": "Amarelo",
+    "desc": "Todo amarelo",
     "camisola": {
      "base": "#f2cf1d",
      "manga": "#f2cf1d",
@@ -236,8 +236,8 @@
      "riscas": null,
      "ombro": "#161616"
     },
-    "calcao": null,
-    "meias": null
+    "calcao": "#f2cf1d",
+    "meias": "#f2cf1d"
    }
   ],
   "marca": "Adidas",
@@ -324,7 +324,7 @@
   "equipamentos": [
    {
     "tipo": "Principal",
-    "desc": "Riscas grená e douradas",
+    "desc": "Riscas grená e douradas, calção e meias grená",
     "camisola": {
      "base": "#7b1024",
      "manga": "#7b1024",
@@ -332,8 +332,8 @@
      "riscas": "#d9a93c",
      "ombro": null
     },
-    "calcao": null,
-    "meias": null
+    "calcao": "#5b1a2c",
+    "meias": "#5b1a2c"
    },
    {
     "tipo": "Alternativo",
@@ -350,7 +350,7 @@
    },
    {
     "tipo": "Guarda-redes",
-    "desc": "Verde, por confirmar nos seniores",
+    "desc": "Todo verde, por confirmar nos seniores",
     "camisola": {
      "base": "#0e9a5b",
      "manga": "#0e9a5b",
@@ -358,12 +358,12 @@
      "riscas": null,
      "ombro": null
     },
-    "calcao": null,
-    "meias": null
+    "calcao": "#0e9a5b",
+    "meias": "#0e9a5b"
    },
    {
     "tipo": "Guarda-redes 2",
-    "desc": "Amarelo, por confirmar nos seniores",
+    "desc": "Todo amarelo, por confirmar nos seniores",
     "camisola": {
      "base": "#f2cf1d",
      "manga": "#f2cf1d",
@@ -371,12 +371,12 @@
      "riscas": null,
      "ombro": "#161616"
     },
-    "calcao": null,
-    "meias": null
+    "calcao": "#f2cf1d",
+    "meias": "#f2cf1d"
    }
   ],
   "marca": "Adidas",
-  "equip_nota": "Loja oficial da Desportiva, camisolas 26/27. Os de guarda-redes estão na loja com etiqueta de formação.",
+  "equip_nota": "Loja oficial da Desportiva, camisolas 26/27. Os de guarda-redes estão na loja com etiqueta de formação. Calção e meias do principal: kit de competição da formação, na mesma loja.",
   "taca": {
    "titulo": "Taça AF Setúbal: 1.º na Série D, com 15–0 em golos",
    "jogos": [
@@ -469,25 +469,25 @@
    },
    {
     "tipo": "Guarda-redes",
-    "desc": "Amarelo com padrão",
+    "desc": "Todo amarelo com padrão",
     "camisola": {
      "base": "#f0d400",
      "manga": "#f0d400",
      "gola": "#f0d400"
     },
-    "calcao": null,
-    "meias": null
+    "calcao": "#f0d400",
+    "meias": "#f0d400"
    },
    {
     "tipo": "Guarda-redes",
-    "desc": "Vermelho com padrão",
+    "desc": "Todo vermelho com padrão",
     "camisola": {
      "base": "#d3202a",
      "manga": "#d3202a",
      "gola": "#d3202a"
     },
-    "calcao": null,
-    "meias": null
+    "calcao": "#d3202a",
+    "meias": "#d3202a"
    }
   ],
   "marca": "Claw",
@@ -738,7 +738,7 @@
   "equipamentos": [
    {
     "tipo": "Principal",
-    "desc": "Vermelho com branco nos ombros",
+    "desc": "Vermelho com branco nos ombros, calção branco, meias pretas",
     "camisola": {
      "base": "#d3122c",
      "manga": "#d3122c",
@@ -746,8 +746,8 @@
      "riscas": null,
      "ombro": "#ffffff"
     },
-    "calcao": null,
-    "meias": null
+    "calcao": "#ffffff",
+    "meias": "#1a1a1c"
    },
    {
     "tipo": "Alternativo",
@@ -764,7 +764,7 @@
    },
    {
     "tipo": "Guarda-redes",
-    "desc": "Cinzento",
+    "desc": "Cinzento, calção cinzento, meias cinzento-escuras",
     "camisola": {
      "base": "#97999d",
      "manga": "#97999d",
@@ -772,12 +772,12 @@
      "riscas": null,
      "ombro": null
     },
-    "calcao": null,
-    "meias": null
+    "calcao": "#b9bbbf",
+    "meias": "#5d6470"
    }
   ],
   "marca": "Adidas",
-  "equip_nota": "Loja oficial da Desportiva: camisola de jogo seniores e alternativa, modelos publicados em junho de 2025. Falta confirmar se são os de 2026/27.",
+  "equip_nota": "Loja oficial da Desportiva: camisola de jogo seniores e alternativa, modelos publicados em junho de 2025. Falta confirmar se são os de 2026/27. Calção e meias do principal: kit de jogo da formação, na mesma loja.",
   "pos_fonte": "zerozero"
  },
  "BAR": {
@@ -1210,7 +1210,7 @@
    },
    {
     "tipo": "Guarda-redes",
-    "desc": "Laranja",
+    "desc": "Todo laranja",
     "camisola": {
      "base": "#f2611f",
      "manga": "#f2611f",
@@ -1218,12 +1218,12 @@
      "riscas": null,
      "ombro": null
     },
-    "calcao": null,
-    "meias": null
+    "calcao": "#f2611f",
+    "meias": "#f2611f"
    },
    {
     "tipo": "Guarda-redes 2",
-    "desc": "Verde",
+    "desc": "Todo verde",
     "camisola": {
      "base": "#0e9a5b",
      "manga": "#0e9a5b",
@@ -1231,8 +1231,8 @@
      "riscas": null,
      "ombro": null
     },
-    "calcao": null,
-    "meias": null
+    "calcao": "#0e9a5b",
+    "meias": "#0e9a5b"
    }
   ],
   "marca": "Adidas",
@@ -1304,7 +1304,7 @@
   "equipamentos": [
    {
     "tipo": "Principal",
-    "desc": "Riscas grená e azuis, calção branco",
+    "desc": "Riscas grená e azuis, calção branco, meias azuis",
     "camisola": {
      "base": "#7b2239",
      "manga": "#7b2239",
@@ -1313,11 +1313,11 @@
      "ombro": null
     },
     "calcao": "#ffffff",
-    "meias": null
+    "meias": "#1f4bb5"
    },
    {
     "tipo": "Alternativo",
-    "desc": "Branco, calção vermelho",
+    "desc": "Branco, calção vermelho, meias brancas",
     "camisola": {
      "base": "#ffffff",
      "manga": "#ffffff",
@@ -1326,11 +1326,11 @@
      "ombro": null
     },
     "calcao": "#dc1733",
-    "meias": null
+    "meias": "#ffffff"
    },
    {
     "tipo": "Guarda-redes",
-    "desc": "Preto com vivos brancos",
+    "desc": "Todo preto com vivos brancos",
     "camisola": {
      "base": "#17171a",
      "manga": "#17171a",
@@ -1338,8 +1338,21 @@
      "riscas": null,
      "ombro": null
     },
-    "calcao": null,
-    "meias": null
+    "calcao": "#17171a",
+    "meias": "#17171a"
+   },
+   {
+    "tipo": "Guarda-redes 2",
+    "desc": "Todo amarelo com vivos pretos",
+    "camisola": {
+     "base": "#f0dc28",
+     "manga": "#f0dc28",
+     "gola": "#17171a",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#f0dc28",
+    "meias": "#f0dc28"
    }
   ],
   "marca": "Adidas",

@@ -1,6 +1,6 @@
 '''Equipamentos confirmados por clube: base/equipamentos_clube.json -> todas as equipas do clube, em todas as provas.
 Corre no fim de tudo (campos.py chama-o) e vale mais do que os outros ficheiros de equipamentos. As equipas com "kit" já copiam de outra.
-Depois entra base/equipamentos_pesquisa.json, que só completa: muda o tipo de um equipamento já existente (muda) e acrescenta os que faltam (novos).
+Depois entra base/equipamentos_pesquisa.json, que só completa: muda o tipo de um equipamento já existente (muda) e acrescenta os que faltam (novos). pecas junta calção e meias a um equipamento já existente (chave = descrição).
 Nunca apaga um equipamento que já tenha descrição.'''
 import json,os
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -8,6 +8,8 @@ def completa(e,x):
     L=e.get('equipamentos') or []
     for k in L:
         if k['desc'] in x['muda']:k['tipo']=x['muda'][k['desc']]
+    for k in L:
+        if k['desc'] in x.get('pecas',{}):k.update(x['pecas'][k['desc']])
     for z in x['novos']:
         v=[k for k in L if k['tipo']==z['tipo'] and '[por confirmar]' not in k['desc']]
         if not v:L.append(json.loads(json.dumps(z)))

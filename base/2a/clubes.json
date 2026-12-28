@@ -92,7 +92,7 @@
    },
    {
     "tipo": "Guarda-redes 2",
-    "desc": "Camisola azul; calção e meias por confirmar",
+    "desc": "Camisola azul, calção e meias azul-marinho",
     "camisola": {
      "base": "#1b46b8",
      "manga": "#1b46b8",
@@ -100,12 +100,12 @@
      "riscas": null,
      "ombro": null
     },
-    "calcao": null,
-    "meias": null
+    "calcao": "#1b2a55",
+    "meias": "#1b2a55"
    }
   ],
   "marca": "Aronick",
-  "equip_nota": "Principal e guarda-redes: fotografias na ficha da FPF de 13/12/2026; o principal foi confirmado como o desta época. Alternativo: fotografia do Jornal de Desporto de 25 de outubro de 2026.",
+  "equip_nota": "Principal e guarda-redes: fotografias na ficha da FPF de 13/12/2026; o principal foi confirmado como o desta época. Alternativo: fotografia do Jornal de Desporto de 25 de outubro de 2026. Calção e meias do guarda-redes 2: loja oficial da Desportiva, kit de 2026.",
   "pos_fonte": "zerozero"
  },
  "ALC": {

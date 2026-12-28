@@ -386,3 +386,4 @@ A plataforma é para árbitros prepararem jogos. Escreve sempre com neutralidade
 - Os artigos "Mercado de transferências" (agosto de 2026) e a página da 2.ª Divisão têm os plantéis por posição e as equipas técnicas. As posições entram em `setores`, só para nomes que já estão nas fichas.
 - Quando o treinador muda, a equipa técnica anunciada no verão deixa de servir, salvo se a notícia disser quem fica.
 - Meias: quando não há informação, assumem a cor do calção em todos os clubes (decisão do dono). `equip_clube.py` trata disso no fim; as meias confirmadas mantêm-se.
+- Loja da Desportiva: `https://desportiva.pt/wp-json/wc/store/v1/products?category=ID&per_page=100` (ids em `/products/categories`). Os produtos "Kit de jogo", "Calção" e "Kit guarda redes" mostram camisola, calção e meias. A claw.pt tem a mesma API.
