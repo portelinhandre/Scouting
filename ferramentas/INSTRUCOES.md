@@ -354,3 +354,12 @@ A plataforma é para árbitros prepararem jogos. Escreve sempre com neutralidade
 - Sub-19 II Divisão, 1.ª fase: homologada (FPF CO 416, 21/12/2026). Os 253 resultados coincidem com os nossos; já não há resultados deduzidos no Sub-19 I nem no II. `homologado` em `base/sub19b.json` muda o aviso da série.
 - Programas de jogos do Sub-19 I (CO 15, digitalizado: ler por imagem) e do Sub-15 I (CO 87): campos em `fpf`; as horas iniciais do Sub-15 estão em `programa` de `base/sub15.json` (`prog:1`, "por confirmar") e uma hora confirmada em `horas` passa-lhes à frente. Torreense–Santa Clara (17.ª) está a 10/1 no programa, mas o Flashscore confirma 9/1.
 - Sub-19 II feminina: 1.ª fase homologada (CO 342 e 370); quando a FPF lista o mesmo jogo duas vezes (número acabado em `.1`), vale o segundo. Já não há marcadores deduzidos. Leões de Porto Salvo–Alverca 1–4 confirmado. 2.ª fase: horas e recintos do CO 360, em `fase2` (hora em `q[5]`, `recintos` por sigla); os jogos com data nova ficam sem hora.
+
+## Plano de Jogo (`plano.js`)
+
+- Abre em `#plano/CASA/FORA`, a partir do botão "Fazer plano de jogo" na página de cada jogo, e cria PDF ou PowerPoint para a equipa de arbitragem.
+- As regras de cada prova estão em `REG`, com o número do artigo do regulamento de 2026/27. Quando sair um regulamento novo, atualizar aí. A Taça de Promoção feminina (`fiv-taca`) não tem regras porque falta o regulamento.
+- As frases finais estão em `FR`. São originais: não juntar frases de outras pessoas sem confirmar o autor.
+- Nomes, fotografias, horários e notas ficam só no aparelho de quem usa (`localStorage`). Nunca os gravar no repositório.
+- As meias da equipa de arbitragem (`MEI`, em `index.html`) valem para a página do jogo e para o plano.
+- Depois de mudar `plano.js`, correr `python3 ferramentas/versoes.py`.

@@ -38,6 +38,8 @@ function telaPpt(){
   async fim(titulo){p.title=titulo;return p.write({outputType:'blob'})}};
 }
 
+window.EXP={T:{pdf:()=>telaPdf(),ppt:()=>telaPpt(),libs:t=>Promise.all([...LIBS[t].map(script),...(document.fonts?['600 20px Oswald','400 16px "Public Sans"','700 16px "Public Sans"'].map(f=>document.fonts.load(f).catch(()=>0)):[])]),imagem,cabe,linhas}};
+
 /* Um só conjunto de diapositivos para todas as provas, com o mesmo visual da página da equipa. */
 function diapositivos(c,{G,D,t,camisas,emb}){
  const E=D.equipas,e=E[t],r=e.reg,a=e.agora||r,C1=e.cor,C2=e.cor2,F=e.f3?G.f3[D.f3]:null,ds=!D.simples,pl=(n,a,b)=>n+' '+(n===1?a:b),fem=D.fem;
