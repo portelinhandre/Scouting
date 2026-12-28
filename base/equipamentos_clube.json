@@ -428,14 +428,14 @@
    },
    {
     "tipo": "Alternativo",
-    "desc": "Camisola e calção pretos; meias por confirmar",
+    "desc": "Todo preto",
     "camisola": {
      "base": "#17181b",
      "manga": "#17181b",
      "gola": "#17181b"
     },
     "calcao": "#17181b",
-    "meias": null
+    "meias": "#17181b"
    },
    {
     "tipo": "Guarda-redes",
@@ -493,14 +493,14 @@
    },
    {
     "tipo": "Alternativo",
-    "desc": "Branco com gola e pormenores verdes",
+    "desc": "Branco com gola e pormenores verdes, calção e meias brancos",
     "camisola": {
      "base": "#ffffff",
      "manga": "#ffffff",
      "gola": "#1f9d63"
     },
-    "calcao": null,
-    "meias": null
+    "calcao": "#ffffff",
+    "meias": "#ffffff"
    },
    {
     "tipo": "Guarda-redes",
@@ -1656,14 +1656,14 @@
    },
    {
     "tipo": "Guarda-redes",
-    "desc": "Camisola e calção verde-escuros; meias por confirmar",
+    "desc": "Todo verde-escuro",
     "camisola": {
      "base": "#3d6b2c",
      "manga": "#3d6b2c",
      "gola": "#3d6b2c"
     },
     "calcao": "#3d6b2c",
-    "meias": null
+    "meias": "#3d6b2c"
    }
   ],
   "marca": "[por confirmar]",
