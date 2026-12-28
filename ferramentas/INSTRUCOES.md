@@ -370,3 +370,5 @@ A plataforma é para árbitros prepararem jogos. Escreve sempre com neutralidade
 - **Esquema das fases:** `esquema(id)` em `index.html`. Só repete factos de `regras(id)` e dos textos da fase seguinte. Se um regulamento ou formato mudar, muda os dois. Os textos das fases ficam em "Ler as fases por extenso" (`eFase` escolhe-os pelo título).
 - **Plano de jogo:** `FAZ` (arbitragem, horário, previsão) aparece primeiro; as outras páginas ficam em pequeno e abrem com `data-ver`. A ordem no PDF e no PowerPoint é sempre a de `PG`.
 - **Sem equipamento:** se nenhuma camisola for conhecida, `topo` mostra só o aviso "Equipamentos por confirmar".
+- **Página da prova no telemóvel:** `fecha()` recolhe também os marcadores (`s-mm`) e as regras (`s-rg`), nas provas e nas fases seguintes.
+- **Equipamentos na página da equipa:** só no topo (já não há secção `eq`); a descrição, a marca e a fonte (`equip_nota`) abrem em `dK`. Acima de 1000 px, o próximo jogo aparece por baixo das camisolas (`resumo(t,e,1)`).
