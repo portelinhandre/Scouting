@@ -2,6 +2,7 @@
 # 'jornada' é a última com tabela; 'parcial' marca uma equipa em que só contam os resultados conhecidos; 'desistiu' tira a equipa e os jogos dela.
 # 'deduzido': resultado único que cumpre as tabelas publicadas. 'desfecho': V/E/D da equipa da casa quando falta o marcador. Plantéis: equip_jovens.py.
 import json,os,sys
+from recinto import extra
 from desempate import ordenar
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..');B=json.load(open(os.path.join(R,'base/sub19b.json'),encoding='utf-8'))
 hoje=sys.argv[1] if len(sys.argv)>1 else B['atualizado'];erros=[];out=[];K=lambda t:'S29-'+t
@@ -21,10 +22,7 @@ def tabela(L,jogos):
     return ordenar(T,[q[1:4] for q in jogos])
 # 2.ª fase: hora em q[5] e recinto de quem joga em casa (programa de jogos da FPF); 'piso' = relvado e medidas
 def jogo(q):
-    d=dict(data=q[0],casa=K(q[1]),fora=K(q[2]),golos=q[3],j=q[4]);r=F3.get('recintos',{}).get(q[1])
-    if len(q)>5 and q[5]: d['hora']=q[5]
-    if r: d['campo']=r[0];d['piso']=f'relvado {r[1]}, '+r[2].replace(' m x ',' por ')
-    return d
+    return dict(data=q[0],casa=K(q[1]),fora=K(q[2]),golos=q[3],j=q[4],**extra(q[5] if len(q)>5 else None,F3.get('recintos',{}).get(q[1])))
 for S in B['series']:
     for t,n,c in S['equipas']:
         if t not in S['desistiu']: nomes[t]=(n,c);onde[t]=S['serie']

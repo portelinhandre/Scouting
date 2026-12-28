@@ -1,5 +1,6 @@
 # Constrói sub23.json (Liga Next Gen, a antiga Liga Revelação, sub-23) a partir de base/sub23.json: primeira fase (tabela única, 160 jogos) e 2.ª fase. Jogadores: só maiores de 18 anos, de base/jogadores_s23.json.
 import json,os,sys
+from recinto import extra
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..');B=json.load(open(os.path.join(R,'base/sub23.json'),encoding='utf-8'))
 hoje=sys.argv[1] if len(sys.argv)>1 else B['atualizado'];erros=[];out=[];K=lambda t:'S23-'+t;JS=json.load(open(os.path.join(R,'base/jogadores_s23.json'),encoding='utf-8'))
 def jog(t,gm):
@@ -17,13 +18,13 @@ erros+=[f'equipa técnica de equipa desconhecida: {t}' for t in B['tecnica'] if 
 erros+=[f'falta o emblema {K(t)}' for t in sorted(todas) if not os.path.exists(os.path.join(R,'emblemas',K(t)+'.png'))]
 def tabela(eq,jogos):
     T={t:dict(t=K(t),j=0,v=0,e=0,d=0,gm=0,gs=0,pts=0) for t in eq}
-    for _,a,b,g,_ in jogos:
+    for _,a,b,g,*_ in jogos:
         if g:
             for t,m,s in((a,*g),(b,*g[::-1])): x=T[t];x['j']+=1;x['v']+=m>s;x['e']+=m==s;x['d']+=m<s;x['gm']+=m;x['gs']+=s;x['pts']+=3*(m>s)+(m==s)
     return ordenar({K(t):x for t,x in T.items()},[(K(q[1]),K(q[2]),q[3]) for q in jogos])   # 2.ª fase: confronto direto
-jogo=lambda q:dict(data=q[0],casa=K(q[1]),fora=K(q[2]),golos=q[3],j=q[4])
+jogo=lambda q:dict(data=q[0],casa=K(q[1]),fora=K(q[2]),golos=q[3],j=q[4],**extra(q[5] if len(q)>5 else None,F2.get('recintos',{}).get(q[1])))
 for f in(CA,MA):
-    for d,a,b,g,j in f['jogos']:
+    for d,a,b,g,*_ in f['jogos']:
         if g and d>hoje: erros.append(f'2.ª fase, resultado com data futura: {a}-{b}')
         if len({tuple(q[1:3]) for q in f['jogos']})!=len(f['jogos']): erros.append('2.ª fase: jogo repetido')
 for S in [dict(B,id='s23',serie='única')]:
@@ -75,6 +76,6 @@ for S in [dict(B,id='s23',serie='única')]:
     print(len(F),'de 160 resultados, jornada',jor)
 if erros: print('ERRO:','\n'.join(erros));sys.exit(1)
 fase3=dict(id='s23f',escalao='Sub-23',nome='2.ª fase',curto='2.ª fase',titulo='Liga Next Gen: 2.ª\u00a0fase',lead='Os oito primeiros discutem o título; os outros doze, o acesso à Taça Next Gen.',tc='Apuramento de campeão',tm='Acesso à Taça Next Gen',resumo='Apuramento de campeão, a partir de 5 de janeiro',eq={K(t):dict(nome=n,curto=c,sig=t,emblema=True,serie='única',leg=f'{lug[t]}.º na 1.ª fase') for t,n,c in B['equipas']},
-  campeao=dict(texto='Oito equipas a duas voltas, em 14 jornadas, de 5 de janeiro a 27 de abril. O primeiro é campeão; os seis primeiros vão aos quartos de final da Taça Next Gen, e o 7.º e o 8.º à fase preliminar.',inicio='2027-01-05',tabela=tabela(CA['equipas'],CA['jogos']),jogos=[jogo(q) for q in CA['jogos']]),
-  manutencao=dict(texto='Doze equipas em duas séries de seis, a duas voltas, de 19 de janeiro a 27 de abril. Passa à fase preliminar da Taça Next Gen o primeiro de cada série, ou os dois primeiros, conforme o número de equipas apuradas pela Taça Nacional Next Gen. Do calendário conhecem-se a 1.ª e a 6.ª jornada e todos os jogos do Gil Vicente e do Benfica.',inicio='2027-01-19',equipas=[K(t) for q in MA['series'] for t in q['equipas']],series=[dict(nome=q['nome'],tabela=tabela(q['equipas'],[g for g in MA['jogos'] if g[1] in q['equipas']])) for q in MA['series']],jogos=[jogo(q) for q in MA['jogos']]))
+  campeao=dict(texto='Oito equipas a duas voltas, em 14 jornadas, de 5 de janeiro a 27 de abril. O primeiro é campeão; os seis primeiros vão aos quartos de final da Taça Next Gen, e o 7.º e o 8.º à fase preliminar. As datas, as horas e os campos são os do programa de jogos da FPF e ainda podem mudar.',inicio='2027-01-05',tabela=tabela(CA['equipas'],CA['jogos']),jogos=[jogo(q) for q in CA['jogos']]),
+  manutencao=dict(texto='Doze equipas em duas séries de seis, a duas voltas, de 19 de janeiro a 27 de abril. Passa à fase preliminar da Taça Next Gen o primeiro de cada série, ou os dois primeiros, conforme o número de equipas apuradas pela Taça Nacional Next Gen. As datas, as horas e os campos são os do programa de jogos da FPF e ainda podem mudar.',inicio='2027-01-19',equipas=[K(t) for q in MA['series'] for t in q['equipas']],series=[dict(nome=q['nome'],tabela=tabela(q['equipas'],[g for g in MA['jogos'] if g[1] in q['equipas']])) for q in MA['series']],jogos=[jogo(q) for q in MA['jogos']]))
 json.dump(dict(atualizado=hoje,provas=out,fase3=fase3),open(os.path.join(R,'sub23.json'),'w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'));print('escrito')

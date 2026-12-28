@@ -2160,7 +2160,7 @@
  ],
  "fase2": {
   "campeao": {
-   "texto": "Os cinco primeiros de cada série disputam o título: dez equipas, duas voltas, de 9 de janeiro a 20 de junho de 2027. Todas já têm a manutenção garantida.",
+   "texto": "Os cinco primeiros de cada série disputam o título: dez equipas, duas voltas, de 9 de janeiro a 20 de junho de 2027. Todas já têm a manutenção garantida. As datas, as horas e os campos são os do programa de jogos da FPF e ainda podem mudar.",
    "inicio": "2027-01-09",
    "equipas": [
     "BRA",
@@ -2180,635 +2180,725 @@
      "2027-01-09",
      "SCP",
      "FAM",
-     null
-    ],
-    [
-     1,
-     "2027-01-09",
-     "RIO",
-     "REA",
-     null
+     null,
+     "11:00"
     ],
     [
      1,
      "2027-01-09",
      "FCP",
      "CPI",
-     null
+     null,
+     "11:00"
     ],
     [
      1,
      "2027-01-09",
      "SLB",
      "EST",
-     null
+     null,
+     "11:00"
     ],
     [
      1,
      "2027-01-09",
      "VSC",
      "BRA",
-     null
+     null,
+     "11:00"
+    ],
+    [
+     1,
+     "2027-01-09",
+     "RIO",
+     "REA",
+     null,
+     "15:00"
     ],
     [
      2,
      "2027-01-17",
      "FAM",
      "VSC",
-     null
+     null,
+     "11:00"
     ],
     [
      2,
      "2027-01-17",
      "REA",
      "SCP",
-     null
+     null,
+     "11:00"
     ],
     [
      2,
      "2027-01-17",
      "CPI",
      "RIO",
-     null
+     null,
+     "11:00"
     ],
     [
      2,
      "2027-01-17",
      "EST",
      "FCP",
-     null
+     null,
+     "11:00"
     ],
     [
      2,
      "2027-01-17",
      "BRA",
      "SLB",
-     null
-    ],
-    [
-     3,
-     "2027-01-24",
-     "FAM",
-     "REA",
-     null
+     null,
+     "11:00"
     ],
     [
      3,
      "2027-01-24",
      "SCP",
      "CPI",
-     null
-    ],
-    [
-     3,
-     "2027-01-24",
-     "RIO",
-     "EST",
-     null
+     null,
+     "11:00"
     ],
     [
      3,
      "2027-01-24",
      "FCP",
      "BRA",
-     null
+     null,
+     "11:00"
     ],
     [
      3,
      "2027-01-24",
      "VSC",
      "SLB",
-     null
+     null,
+     "11:00"
+    ],
+    [
+     3,
+     "2027-01-24",
+     "FAM",
+     "REA",
+     null,
+     "15:00"
+    ],
+    [
+     3,
+     "2027-01-24",
+     "RIO",
+     "EST",
+     null,
+     "15:00"
     ],
     [
      4,
      "2027-01-31",
      "REA",
      "VSC",
-     null
+     null,
+     "11:00"
     ],
     [
      4,
      "2027-01-31",
      "CPI",
      "FAM",
-     null
+     null,
+     "11:00"
     ],
     [
      4,
      "2027-01-31",
      "EST",
      "SCP",
-     null
+     null,
+     "11:00"
     ],
     [
      4,
      "2027-01-31",
      "BRA",
      "RIO",
-     null
+     null,
+     "11:00"
     ],
     [
      4,
      "2027-01-31",
      "SLB",
      "FCP",
-     null
+     null,
+     "11:00"
     ],
     [
      5,
      "2027-02-06",
      "REA",
      "CPI",
-     null
-    ],
-    [
-     5,
-     "2027-02-06",
-     "FAM",
-     "EST",
-     null
+     null,
+     "11:00"
     ],
     [
      5,
      "2027-02-06",
      "SCP",
      "BRA",
-     null
+     null,
+     "11:00"
     ],
     [
      5,
      "2027-02-06",
      "RIO",
      "SLB",
-     null
+     null,
+     "11:00"
     ],
     [
      5,
      "2027-02-06",
      "VSC",
      "FCP",
-     null
+     null,
+     "11:00"
+    ],
+    [
+     5,
+     "2027-02-06",
+     "FAM",
+     "EST",
+     null,
+     "15:00"
+    ],
+    [
+     6,
+     "2027-02-21",
+     "CPI",
+     "VSC",
+     null,
+     "11:00"
+    ],
+    [
+     6,
+     "2027-02-21",
+     "EST",
+     "REA",
+     null,
+     "11:00"
+    ],
+    [
+     6,
+     "2027-02-21",
+     "BRA",
+     "FAM",
+     null,
+     "11:00"
     ],
     [
      6,
      "2027-02-21",
      "SLB",
      "SCP",
-     null
-    ],
-    [
-     6,
-     "2027-02-21",
-     "CPI",
-     "VSC",
-     null
-    ],
-    [
-     6,
-     "2027-02-21",
-     "EST",
-     "REA",
-     null
-    ],
-    [
-     6,
-     "2027-02-21",
-     "BRA",
-     "FAM",
-     null
+     null,
+     "11:00"
     ],
     [
      6,
      "2027-02-21",
      "FCP",
      "RIO",
-     null
+     null,
+     "11:00"
     ],
     [
      7,
      "2027-02-28",
      "CPI",
      "EST",
-     null
+     null,
+     "11:00"
     ],
     [
      7,
      "2027-02-28",
      "REA",
      "BRA",
-     null
+     null,
+     "11:00"
     ],
     [
      7,
      "2027-02-28",
      "FAM",
      "SLB",
-     null
+     null,
+     "11:00"
     ],
     [
      7,
      "2027-02-28",
      "SCP",
      "FCP",
-     null
+     null,
+     "11:00"
     ],
     [
      7,
      "2027-02-28",
      "VSC",
      "RIO",
-     null
-    ],
-    [
-     8,
-     "2027-03-07",
-     "VSC",
-     "EST",
-     null
+     null,
+     "11:00"
     ],
     [
      8,
      "2027-03-07",
      "BRA",
      "CPI",
-     null
+     null,
+     "11:00"
     ],
     [
      8,
      "2027-03-07",
      "SLB",
      "REA",
-     null
+     null,
+     "11:00"
     ],
     [
      8,
      "2027-03-07",
      "FCP",
      "FAM",
-     null
+     null,
+     "11:00"
     ],
     [
      8,
      "2027-03-07",
      "RIO",
      "SCP",
-     null
+     null,
+     "11:00"
+    ],
+    [
+     8,
+     "2027-03-07",
+     "VSC",
+     "EST",
+     null,
+     "15:00"
     ],
     [
      9,
      "2027-03-14",
      "EST",
      "BRA",
-     null
+     null,
+     "11:00"
     ],
     [
      9,
      "2027-03-14",
      "CPI",
      "SLB",
-     null
+     null,
+     "11:00"
     ],
     [
      9,
      "2027-03-14",
      "REA",
      "FCP",
-     null
+     null,
+     "11:00"
     ],
     [
      9,
      "2027-03-14",
      "FAM",
      "RIO",
-     null
+     null,
+     "11:00"
     ],
     [
      9,
      "2027-03-14",
      "SCP",
      "VSC",
-     null
+     null,
+     "11:00"
     ],
     [
      10,
      "2027-04-04",
      "FAM",
      "SCP",
-     null
+     null,
+     "11:00"
     ],
     [
      10,
      "2027-04-04",
      "REA",
      "RIO",
-     null
+     null,
+     "11:00"
     ],
     [
      10,
      "2027-04-04",
      "CPI",
      "FCP",
-     null
+     null,
+     "11:00"
     ],
     [
      10,
      "2027-04-04",
      "EST",
      "SLB",
-     null
+     null,
+     "11:00"
     ],
     [
      10,
      "2027-04-04",
      "BRA",
      "VSC",
-     null
+     null,
+     "11:00"
     ],
     [
      11,
      "2027-04-11",
      "VSC",
      "FAM",
-     null
+     null,
+     "11:00"
     ],
     [
      11,
      "2027-04-11",
      "SCP",
      "REA",
-     null
+     null,
+     "11:00"
     ],
     [
      11,
      "2027-04-11",
      "RIO",
      "CPI",
-     null
-    ],
-    [
-     11,
-     "2027-04-11",
-     "FCP",
-     "EST",
-     null
+     null,
+     "11:00"
     ],
     [
      11,
      "2027-04-11",
      "SLB",
      "BRA",
-     null
+     null,
+     "11:00"
+    ],
+    [
+     11,
+     "2027-04-11",
+     "FCP",
+     "EST",
+     null,
+     "15:00"
     ],
     [
      12,
      "2027-04-18",
      "REA",
      "FAM",
-     null
+     null,
+     "11:00"
     ],
     [
      12,
      "2027-04-18",
      "CPI",
      "SCP",
-     null
+     null,
+     "11:00"
     ],
     [
      12,
      "2027-04-18",
      "EST",
      "RIO",
-     null
+     null,
+     "11:00"
     ],
     [
      12,
      "2027-04-18",
      "BRA",
      "FCP",
-     null
+     null,
+     "11:00"
     ],
     [
      12,
      "2027-04-18",
      "SLB",
      "VSC",
-     null
-    ],
-    [
-     13,
-     "2027-05-01",
-     "VSC",
-     "REA",
-     null
+     null,
+     "11:00"
     ],
     [
      13,
      "2027-05-01",
      "FAM",
      "CPI",
-     null
+     null,
+     "11:00"
     ],
     [
      13,
      "2027-05-01",
      "SCP",
      "EST",
-     null
+     null,
+     "11:00"
     ],
     [
      13,
      "2027-05-01",
      "RIO",
      "BRA",
-     null
+     null,
+     "11:00"
     ],
     [
      13,
      "2027-05-01",
      "FCP",
      "SLB",
-     null
+     null,
+     "11:00"
+    ],
+    [
+     13,
+     "2027-05-01",
+     "VSC",
+     "REA",
+     null,
+     "15:00"
     ],
     [
      14,
      "2027-05-09",
      "CPI",
      "REA",
-     null
+     null,
+     "11:00"
     ],
     [
      14,
      "2027-05-09",
      "EST",
      "FAM",
-     null
+     null,
+     "11:00"
     ],
     [
      14,
      "2027-05-09",
      "BRA",
      "SCP",
-     null
+     null,
+     "11:00"
     ],
     [
      14,
      "2027-05-09",
      "SLB",
      "RIO",
-     null
+     null,
+     "11:00"
     ],
     [
      14,
      "2027-05-09",
      "FCP",
      "VSC",
-     null
-    ],
-    [
-     15,
-     "2027-05-15",
-     "SCP",
-     "SLB",
-     null
+     null,
+     "11:00"
     ],
     [
      15,
      "2027-05-15",
      "VSC",
      "CPI",
-     null
+     null,
+     "11:00"
     ],
     [
      15,
      "2027-05-15",
      "REA",
      "EST",
-     null
+     null,
+     "11:00"
     ],
     [
      15,
      "2027-05-15",
      "FAM",
      "BRA",
-     null
+     null,
+     "11:00"
+    ],
+    [
+     15,
+     "2027-05-15",
+     "SCP",
+     "SLB",
+     null,
+     "11:00"
     ],
     [
      15,
      "2027-05-15",
      "RIO",
      "FCP",
-     null
+     null,
+     "11:00"
     ],
     [
      16,
      "2027-06-10",
      "EST",
      "CPI",
-     null
-    ],
-    [
-     16,
-     "2027-06-10",
-     "BRA",
-     "REA",
-     null
+     null,
+     "11:00"
     ],
     [
      16,
      "2027-06-10",
      "SLB",
      "FAM",
-     null
+     null,
+     "11:00"
     ],
     [
      16,
      "2027-06-10",
      "FCP",
      "SCP",
-     null
+     null,
+     "11:00"
     ],
     [
      16,
      "2027-06-10",
      "RIO",
      "VSC",
-     null
+     null,
+     "11:00"
+    ],
+    [
+     16,
+     "2027-06-10",
+     "BRA",
+     "REA",
+     null,
+     "15:00"
     ],
     [
      17,
      "2027-06-13",
      "EST",
      "VSC",
-     null
+     null,
+     "11:00"
     ],
     [
      17,
      "2027-06-13",
      "CPI",
      "BRA",
-     null
+     null,
+     "11:00"
     ],
     [
      17,
      "2027-06-13",
      "REA",
      "SLB",
-     null
+     null,
+     "11:00"
     ],
     [
      17,
      "2027-06-13",
      "FAM",
      "FCP",
-     null
+     null,
+     "11:00"
     ],
     [
      17,
      "2027-06-13",
      "SCP",
      "RIO",
-     null
+     null,
+     "11:00"
     ],
     [
      18,
      "2027-06-20",
      "BRA",
      "EST",
-     null
+     null,
+     "11:00"
     ],
     [
      18,
      "2027-06-20",
      "SLB",
      "CPI",
-     null
+     null,
+     "11:00"
     ],
     [
      18,
      "2027-06-20",
      "FCP",
      "REA",
-     null
+     null,
+     "11:00"
     ],
     [
      18,
      "2027-06-20",
      "RIO",
      "FAM",
-     null
+     null,
+     "11:00"
     ],
     [
      18,
      "2027-06-20",
      "VSC",
      "SCP",
-     null
+     null,
+     "11:00"
     ]
    ]
   },
   "manutencao": {
-   "texto": "Os cinco últimos de cada série jogam a duas voltas, de 9 de janeiro a 20 de junho de 2027. Os três últimos descem à II Divisão. Os 18 jogos do Nacional vêm do sorteio divulgado pelo clube. A maior parte dos outros foi deduzida da grelha do sorteio, que é igual à do apuramento de campeão, e pode mudar de data.",
+   "texto": "Os cinco últimos de cada série jogam a duas voltas, de 9 de janeiro a 20 de junho de 2027. Os três últimos descem à II Divisão. As datas, as horas e os campos são os do programa de jogos da FPF e ainda podem mudar.",
    "inicio": "2027-01-09",
    "equipas": [
     "PAC",
@@ -2826,633 +2916,825 @@
     [
      1,
      "2027-01-09",
-     "TOR",
-     "BEM",
-     null
-    ],
-    [
-     1,
-     "2027-01-09",
-     "ALV",
-     "VFC",
-     null
-    ],
-    [
-     1,
-     "2027-01-09",
-     "AMO",
-     "LEI",
-     null
-    ],
-    [
-     1,
-     "2027-01-09",
      "CNA",
      "FEI",
-     null
+     null,
+     "11:00"
     ],
     [
      1,
      "2027-01-09",
      "ACA",
      "PAC",
-     null
+     null,
+     "11:00"
+    ],
+    [
+     1,
+     "2027-01-09",
+     "TOR",
+     "BEM",
+     null,
+     "15:00"
+    ],
+    [
+     1,
+     "2027-01-09",
+     "AMO",
+     "LEI",
+     null,
+     "15:00"
+    ],
+    [
+     1,
+     "2027-01-10",
+     "ALV",
+     "VFC",
+     null,
+     "11:00"
+    ],
+    [
+     2,
+     "2027-01-17",
+     "FEI",
+     "ACA",
+     null,
+     "11:00"
     ],
     [
      2,
      "2027-01-17",
      "BEM",
      "CNA",
-     null
+     null,
+     "11:00"
     ],
     [
      2,
      "2027-01-17",
      "VFC",
      "TOR",
-     null
-    ],
-    [
-     2,
-     "2027-01-17",
-     "FEI",
-     "ACA",
-     null
+     null,
+     "11:00"
     ],
     [
      2,
      "2027-01-17",
      "LEI",
      "ALV",
-     null
+     null,
+     "15:00"
     ],
     [
      2,
      "2027-01-17",
      "PAC",
      "AMO",
-     null
+     null,
+     "15:00"
     ],
     [
      3,
      "2027-01-24",
      "FEI",
      "BEM",
-     null
+     null,
+     "11:00"
     ],
     [
      3,
      "2027-01-24",
      "CNA",
      "VFC",
-     null
+     null,
+     "11:00"
     ],
     [
      3,
      "2027-01-24",
      "TOR",
      "LEI",
-     null
+     null,
+     "15:00"
     ],
     [
      3,
      "2027-01-24",
      "ALV",
      "PAC",
-     null
+     null,
+     "15:00"
     ],
     [
      3,
      "2027-01-24",
      "ACA",
      "AMO",
-     null
+     null,
+     "15:00"
     ],
     [
      4,
      "2027-01-31",
      "BEM",
      "ACA",
-     null
+     null,
+     "11:00"
     ],
     [
      4,
      "2027-01-31",
      "VFC",
      "FEI",
-     null
+     null,
+     "11:00"
     ],
     [
      4,
      "2027-01-31",
      "LEI",
      "CNA",
-     null
-    ],
-    [
-     4,
-     "2027-01-31",
-     "PAC",
-     "TOR",
-     null
+     null,
+     "11:00"
     ],
     [
      4,
      "2027-01-31",
      "AMO",
      "ALV",
-     null
+     null,
+     "11:00"
+    ],
+    [
+     4,
+     "2027-01-31",
+     "PAC",
+     "TOR",
+     null,
+     "15:00"
+    ],
+    [
+     5,
+     "2027-02-06",
+     "FEI",
+     "LEI",
+     null,
+     "11:00"
+    ],
+    [
+     5,
+     "2027-02-06",
+     "CNA",
+     "PAC",
+     null,
+     "11:00"
+    ],
+    [
+     5,
+     "2027-02-06",
+     "TOR",
+     "AMO",
+     null,
+     "11:00"
     ],
     [
      5,
      "2027-02-06",
      "BEM",
      "VFC",
-     null
-    ],
-    [
-     5,
-     "2027-02-06",
-     "FEI",
-     "LEI",
-     null
-    ],
-    [
-     5,
-     "2027-02-06",
-     "CNA",
-     "PAC",
-     null
-    ],
-    [
-     5,
-     "2027-02-06",
-     "TOR",
-     "AMO",
-     null
+     null,
+     "15:00"
     ],
     [
      5,
      "2027-02-06",
      "ACA",
      "ALV",
-     null
-    ],
-    [
-     6,
-     "2027-02-21",
-     "AMO",
-     "CNA",
-     null
-    ],
-    [
-     6,
-     "2027-02-21",
-     "VFC",
-     "ACA",
-     null
+     null,
+     "15:00"
     ],
     [
      6,
      "2027-02-21",
      "LEI",
      "BEM",
-     null
+     null,
+     "11:00"
     ],
     [
      6,
      "2027-02-21",
      "PAC",
      "FEI",
-     null
+     null,
+     "11:00"
+    ],
+    [
+     6,
+     "2027-02-21",
+     "AMO",
+     "CNA",
+     null,
+     "11:00"
     ],
     [
      6,
      "2027-02-21",
      "ALV",
      "TOR",
-     null
+     null,
+     "11:00"
     ],
     [
-     7,
-     "2027-02-28",
+     6,
+     "2027-02-21",
      "VFC",
-     "LEI",
-     null
+     "ACA",
+     null,
+     "15:00"
     ],
     [
      7,
      "2027-02-28",
      "BEM",
      "PAC",
-     null
-    ],
-    [
-     7,
-     "2027-02-28",
-     "FEI",
-     "AMO",
-     null
+     null,
+     "11:00"
     ],
     [
      7,
      "2027-02-28",
      "CNA",
      "ALV",
-     null
+     null,
+     "11:00"
     ],
     [
      7,
      "2027-02-28",
      "ACA",
      "TOR",
-     null
+     null,
+     "11:00"
+    ],
+    [
+     7,
+     "2027-02-28",
+     "VFC",
+     "LEI",
+     null,
+     "15:00"
+    ],
+    [
+     7,
+     "2027-02-28",
+     "FEI",
+     "AMO",
+     null,
+     "15:00"
     ],
     [
      8,
      "2027-03-07",
      "ACA",
      "LEI",
-     null
-    ],
-    [
-     8,
-     "2027-03-07",
-     "PAC",
-     "VFC",
-     null
-    ],
-    [
-     8,
-     "2027-03-07",
-     "AMO",
-     "BEM",
-     null
-    ],
-    [
-     8,
-     "2027-03-07",
-     "ALV",
-     "FEI",
-     null
+     null,
+     "11:00"
     ],
     [
      8,
      "2027-03-07",
      "TOR",
      "CNA",
-     null
+     null,
+     "11:00"
+    ],
+    [
+     8,
+     "2027-03-07",
+     "PAC",
+     "VFC",
+     null,
+     "15:00"
+    ],
+    [
+     8,
+     "2027-03-07",
+     "AMO",
+     "BEM",
+     null,
+     "15:00"
+    ],
+    [
+     8,
+     "2027-03-07",
+     "ALV",
+     "FEI",
+     null,
+     "15:00"
     ],
     [
      9,
      "2027-03-14",
      "LEI",
      "PAC",
-     null
+     null,
+     "11:00"
     ],
     [
      9,
      "2027-03-14",
      "VFC",
      "AMO",
-     null
-    ],
-    [
-     9,
-     "2027-03-14",
-     "BEM",
-     "ALV",
-     null
-    ],
-    [
-     9,
-     "2027-03-14",
-     "FEI",
-     "TOR",
-     null
+     null,
+     "11:00"
     ],
     [
      9,
      "2027-03-14",
      "CNA",
      "ACA",
-     null
+     null,
+     "11:00"
+    ],
+    [
+     9,
+     "2027-03-14",
+     "BEM",
+     "ALV",
+     null,
+     "15:00"
+    ],
+    [
+     9,
+     "2027-03-14",
+     "FEI",
+     "TOR",
+     null,
+     "15:00"
     ],
     [
      10,
      "2027-04-04",
      "FEI",
      "CNA",
-     null
-    ],
-    [
-     10,
-     "2027-04-04",
-     "BEM",
-     "TOR",
-     null
+     null,
+     "11:00"
     ],
     [
      10,
      "2027-04-04",
      "VFC",
      "ALV",
-     null
-    ],
-    [
-     10,
-     "2027-04-04",
-     "LEI",
-     "AMO",
-     null
+     null,
+     "11:00"
     ],
     [
      10,
      "2027-04-04",
      "PAC",
      "ACA",
-     null
+     null,
+     "11:00"
+    ],
+    [
+     10,
+     "2027-04-04",
+     "BEM",
+     "TOR",
+     null,
+     "15:00"
+    ],
+    [
+     10,
+     "2027-04-04",
+     "LEI",
+     "AMO",
+     null,
+     "15:00"
     ],
     [
      11,
      "2027-04-11",
      "ACA",
      "FEI",
-     null
+     null,
+     "11:00"
     ],
     [
      11,
      "2027-04-11",
      "CNA",
      "BEM",
-     null
+     null,
+     "11:00"
     ],
     [
      11,
      "2027-04-11",
      "TOR",
      "VFC",
-     null
+     null,
+     "11:00"
     ],
     [
      11,
      "2027-04-11",
      "ALV",
      "LEI",
-     null
+     null,
+     "15:00"
     ],
     [
      11,
      "2027-04-11",
      "AMO",
      "PAC",
-     null
+     null,
+     "15:00"
     ],
     [
      12,
      "2027-04-18",
      "BEM",
      "FEI",
-     null
+     null,
+     "11:00"
     ],
     [
      12,
      "2027-04-18",
      "VFC",
      "CNA",
-     null
+     null,
+     "11:00"
     ],
     [
      12,
      "2027-04-18",
      "LEI",
      "TOR",
-     null
+     null,
+     "15:00"
     ],
     [
      12,
      "2027-04-18",
      "PAC",
      "ALV",
-     null
+     null,
+     "15:00"
     ],
     [
      12,
      "2027-04-18",
      "AMO",
      "ACA",
-     null
+     null,
+     "15:00"
     ],
     [
      13,
      "2027-05-01",
      "ACA",
      "BEM",
-     null
-    ],
-    [
-     13,
-     "2027-05-01",
-     "FEI",
-     "VFC",
-     null
+     null,
+     "11:00"
     ],
     [
      13,
      "2027-05-01",
      "CNA",
      "LEI",
-     null
-    ],
-    [
-     13,
-     "2027-05-01",
-     "TOR",
-     "PAC",
-     null
+     null,
+     "11:00"
     ],
     [
      13,
      "2027-05-01",
      "ALV",
      "AMO",
-     null
+     null,
+     "11:00"
     ],
     [
-     14,
-     "2027-05-09",
+     13,
+     "2027-05-01",
+     "FEI",
      "VFC",
-     "BEM",
-     null
+     null,
+     "15:00"
+    ],
+    [
+     13,
+     "2027-05-01",
+     "TOR",
+     "PAC",
+     null,
+     "15:00"
     ],
     [
      14,
      "2027-05-09",
      "LEI",
      "FEI",
-     null
+     null,
+     "11:00"
     ],
     [
      14,
      "2027-05-09",
      "PAC",
      "CNA",
-     null
+     null,
+     "11:00"
     ],
     [
      14,
      "2027-05-09",
      "AMO",
      "TOR",
-     null
+     null,
+     "11:00"
+    ],
+    [
+     14,
+     "2027-05-09",
+     "VFC",
+     "BEM",
+     null,
+     "15:00"
     ],
     [
      14,
      "2027-05-09",
      "ALV",
      "ACA",
-     null
-    ],
-    [
-     15,
-     "2027-05-15",
-     "CNA",
-     "AMO",
-     null
-    ],
-    [
-     15,
-     "2027-05-15",
-     "ACA",
-     "VFC",
-     null
+     null,
+     "15:00"
     ],
     [
      15,
      "2027-05-15",
      "BEM",
      "LEI",
-     null
+     null,
+     "11:00"
     ],
     [
      15,
      "2027-05-15",
      "FEI",
      "PAC",
-     null
+     null,
+     "11:00"
+    ],
+    [
+     15,
+     "2027-05-15",
+     "CNA",
+     "AMO",
+     null,
+     "11:00"
     ],
     [
      15,
      "2027-05-15",
      "TOR",
      "ALV",
-     null
+     null,
+     "11:00"
     ],
     [
-     16,
-     "2027-06-10",
-     "LEI",
+     15,
+     "2027-05-15",
+     "ACA",
      "VFC",
-     null
+     null,
+     "15:00"
     ],
     [
      16,
      "2027-06-10",
      "PAC",
      "BEM",
-     null
+     null,
+     "11:00"
     ],
     [
      16,
      "2027-06-10",
      "AMO",
      "FEI",
-     null
+     null,
+     "11:00"
     ],
     [
      16,
      "2027-06-10",
      "ALV",
      "CNA",
-     null
+     null,
+     "11:00"
+    ],
+    [
+     16,
+     "2027-06-10",
+     "LEI",
+     "VFC",
+     null,
+     "15:00"
     ],
     [
      16,
      "2027-06-10",
      "TOR",
      "ACA",
-     null
+     null,
+     "15:00"
     ],
     [
      17,
      "2027-06-13",
      "LEI",
      "ACA",
-     null
-    ],
-    [
-     17,
-     "2027-06-13",
-     "VFC",
-     "PAC",
-     null
-    ],
-    [
-     17,
-     "2027-06-13",
-     "BEM",
-     "AMO",
-     null
-    ],
-    [
-     17,
-     "2027-06-13",
-     "FEI",
-     "ALV",
-     null
+     null,
+     "11:00"
     ],
     [
      17,
      "2027-06-13",
      "CNA",
      "TOR",
-     null
+     null,
+     "11:00"
+    ],
+    [
+     17,
+     "2027-06-13",
+     "VFC",
+     "PAC",
+     null,
+     "15:00"
+    ],
+    [
+     17,
+     "2027-06-13",
+     "BEM",
+     "AMO",
+     null,
+     "15:00"
+    ],
+    [
+     17,
+     "2027-06-13",
+     "FEI",
+     "ALV",
+     null,
+     "15:00"
     ],
     [
      18,
      "2027-06-20",
      "PAC",
      "LEI",
-     null
+     null,
+     "11:00"
     ],
     [
      18,
      "2027-06-20",
      "AMO",
      "VFC",
-     null
+     null,
+     "11:00"
     ],
     [
      18,
      "2027-06-20",
      "ALV",
      "BEM",
-     null
+     null,
+     "11:00"
     ],
     [
      18,
      "2027-06-20",
      "TOR",
      "FEI",
-     null
+     null,
+     "11:00"
     ],
     [
      18,
      "2027-06-20",
      "ACA",
      "CNA",
-     null
+     null,
+     "11:00"
     ]
+   ]
+  },
+  "recintos": {
+   "CNA": [
+    "Cristiano Ronaldo Campus Futebol, estádio, Funchal",
+    "sintético",
+    "105 x 67 m"
+   ],
+   "FEI": [
+    "Campo 6 do Complexo Rodrigo Nunes, Sanfins, Santa Maria da Feira",
+    "sintético",
+    "105 x 68 m"
+   ],
+   "TOR": [
+    "Campo 1 da Academia Torreense, Arenes, Torres Vedras",
+    "sintético",
+    "104 x 68 m"
+   ],
+   "BEM": [
+    "Campo Nascente n.º 1 dos campos de treinos do Estádio Municipal de Aveiro, Taboeira, Aveiro",
+    "sintético",
+    "105 x 68 m"
+   ],
+   "ALV": [
+    "Campo 1 do Centro de Formação do FC Alverca",
+    "sintético",
+    "105 x 68 m"
+   ],
+   "VFC": [
+    "Campo do Olival, Águas de Moura",
+    "sintético",
+    "104 x 64 m"
+   ],
+   "AMO": [
+    "Parque do Serrado, Amora",
+    "sintético",
+    "102 x 65 m"
+   ],
+   "LEI": [
+    "Complexo Desportivo Óscar Marques, Matosinhos",
+    "sintético",
+    "105 x 68 m"
+   ],
+   "ACA": [
+    "Campo n.º 1 da Academia Briosa XXI, Coimbra",
+    "sintético",
+    "104 x 68 m"
+   ],
+   "PAC": [
+    "Campo de Treinos n.º 1 do FC Paços de Ferreira",
+    "sintético",
+    "105 x 68 m"
+   ],
+   "SCP": [
+    "Estádio Aurélio Pereira, Alcochete",
+    "natural",
+    "105 x 68 m"
+   ],
+   "FAM": [
+    "Campo n.º 1 da Academia do FC Famalicão, Esmeriz",
+    "sintético",
+    "102 x 66 m"
+   ],
+   "RIO": [
+    "Campo de Treinos n.º 1 do Rio Ave FC, Vila do Conde",
+    "sintético",
+    "105 x 68 m"
+   ],
+   "REA": [
+    "Campo n.º 2 do Real Sport Clube, Massamá, Queluz",
+    "sintético",
+    "100 x 64 m"
+   ],
+   "FCP": [
+    "Estádio Dr. Jorge Sampaio, Pedroso, Vila Nova de Gaia",
+    "natural",
+    "105 x 68 m"
+   ],
+   "CPI": [
+    "Campo n.º 3 do Estádio Pina Manique, Lisboa",
+    "sintético",
+    "100 x 64 m"
+   ],
+   "SLB": [
+    "Campo n.º 7 do Benfica Campus, Seixal",
+    "natural",
+    "105 x 68 m"
+   ],
+   "EST": [
+    "Campo n.º 2 do CTFD, Monte Estoril",
+    "sintético",
+    "100 x 64 m"
+   ],
+   "VSC": [
+    "Campo n.º 6 do Complexo Desportivo Dr. António Pimenta Machado, Guimarães",
+    "sintético",
+    "100 x 64 m"
+   ],
+   "BRA": [
+    "Campo n.º 1 da Cidade Desportiva do SC Braga, Dume, Braga",
+    "natural",
+    "105 x 68 m"
    ]
   }
  },

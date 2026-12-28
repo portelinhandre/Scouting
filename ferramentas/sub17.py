@@ -1,6 +1,7 @@
 # Constrói sub17.json (Nacional Sub-17, I Divisão) a partir de base/sub17.json: primeira fase (concluída) e segunda fase. Sem nomes de jogadores, por serem menores.
 import json,os,sys
 from desempate import ordenar
+from recinto import extra
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..');B=json.load(open(os.path.join(R,'base/sub17.json'),encoding='utf-8'))
 hoje=sys.argv[1] if len(sys.argv)>1 else B['atualizado'];erros=[];out=[];K=lambda t:'S17-'+t
 pl=lambda n,a,b:f"{n} {a if n==1 else b}"
@@ -12,7 +13,7 @@ F=B['fase2'];FA=dict(campeao=F['campeao'],manut=F['manutencao']);nomes={t:(n,c) 
 fase={t:k for k,f in FA.items() for t in f['equipas']}
 if len(fase)!=20 or set(fase)!=set(nomes) or any(len(f['equipas'])!=10 for f in FA.values()): erros.append('segunda fase: cada equipa tem de estar numa só das duas metades de 10')
 for k,f in FA.items():
-    for j,d,a,b,g in f['jogos']:
+    for j,d,a,b,g,*_ in f['jogos']:
         if fase.get(a)!=k or fase.get(b)!=k or a==b: erros.append(f'jogo da segunda fase com equipas erradas: {[j,d,a,b]}')
         if g and (not d or d>hoje): erros.append(f'resultado sem data ou com data futura: {[j,d,a,b,g]}')
     if len({(q[2],q[3]) for q in f['jogos']})!=len(f['jogos']): erros.append('jogos repetidos na segunda fase: '+k)
@@ -22,12 +23,12 @@ for k,f in FA.items():
 if erros: print('ERRO:','\n'.join(erros));sys.exit(1)
 def tabela(f):
     T={t:dict(t=K(t),j=0,v=0,e=0,d=0,gm=0,gs=0,pts=0) for t in f['equipas']}
-    for _,_,a,b,g in f['jogos']:
+    for _,_,a,b,g,*_ in f['jogos']:
         if not g: continue
         for t,(m,s) in((a,g),(b,g[::-1])):
             x=T[t];x['j']+=1;x['v']+=m>s;x['e']+=m==s;x['d']+=m<s;x['gm']+=m;x['gs']+=s;x['pts']+=3*(m>s)+(m==s)
     return ordenar(T,[q[2:5] for q in f['jogos']])
-jogo=lambda q:dict(j=q[0],data=q[1],casa=K(q[2]),fora=K(q[3]),golos=q[4])
+jogo=lambda q:dict(j=q[0],data=q[1],casa=K(q[2]),fora=K(q[3]),golos=q[4],**extra(q[5] if len(q)>5 else None,F.get('recintos',{}).get(q[2])))
 TB={k:tabela(f) for k,f in FA.items()}
 for S in B['series']:
     L=[t for t,_,_ in S['equipas']];J={}

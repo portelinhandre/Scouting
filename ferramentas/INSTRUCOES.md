@@ -322,3 +322,5 @@ A plataforma é para árbitros prepararem jogos. Escreve sempre com neutralidade
 - "Resumo" no topo (`essencial()`): só factos que já estão nas secções, frases neutras.
 - No telemóvel ficam abertos o Resumo e os Equipamentos; o resto abre com um toque.
 - Sub-19 II, 2.ª fase: datas, horas e campos vêm do CO 443 da FPF. Nos `jogos` da base o 6.º valor é a hora; `recintos` tem o campo de cada equipa. Se um jogo mudar, altera a data e a hora na linha do jogo.
+- O mesmo vale para as 2.as fases do Sub-17 I (CO 446, `fase2`), Sub-17 II (CO 429, `fase3`), Liga Next Gen (CO 438, `fase2`) e Liga Feminina Sub-19 (CO 413, `fase`): a hora é o último valor de cada jogo e `recintos` tem o campo por equipa. `ferramentas/recinto.py` junta-os. Não apagar estes campos ao atualizar resultados.
+- Nos campos da FPF, a FPF pode mudar o recinto a meio da época: o programa de jogos mais recente vale mais.
