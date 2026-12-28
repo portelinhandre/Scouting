@@ -1,0 +1,8 @@
+/* Funciona sem rede: pede sempre a versão nova e só usa a guardada se a rede falhar ou demorar mais de 6 segundos. */
+const C='scouting-1',BASE=['./','visual.js?v=1','visual.css?v=1','exportar.js','manifest.json',...['dados','nacional','feminino','femjovem','sub23','sub19','sub19b','sub17','sub17b','sub15','sub15b','cores','campos','amarelos'].map(x=>x+'.json')];
+addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>Promise.all(BASE.map(u=>c.add(u).catch(()=>0)))).then(()=>skipWaiting())));
+addEventListener('activate',e=>e.waitUntil(caches.keys().then(L=>Promise.all(L.filter(k=>k.startsWith('scouting-')&&k!==C).map(k=>caches.delete(k)))).then(()=>clients.claim())));
+addEventListener('fetch',e=>{const r=e.request,u=new URL(r.url),nosso=u.origin===location.origin,letra=/^fonts\.(googleapis|gstatic)\.com$/.test(u.hostname);if(r.method!=='GET'||!nosso&&!letra)return;
+ e.respondWith((async()=>{const c=await caches.open(C),g=await c.match(r,{ignoreVary:true}),rede=fetch(r).then(x=>{if(x.ok||x.type==='opaque')e.waitUntil(c.put(r,x.clone()));return x});
+  if(!g)return rede;if(letra||/\/emblemas\//.test(u.pathname)){rede.catch(()=>0);return g}
+  return Promise.race([rede.catch(()=>g),new Promise(ok=>setTimeout(ok,6000,g))])})())});

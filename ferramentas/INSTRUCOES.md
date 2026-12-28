@@ -305,6 +305,14 @@ Páginas `/sport-football/<nome>`, 5 segundos entre pedidos (regras em "Fonte do
 - **Ainda não há**: o formato final da Taça Next Gen. O documento de 2026/27 (com o nome Taça Revelação) só diz que a FPF o publica mais tarde. As outras provas têm regulamento e formato.
 - **Fases por começar**: enquanto nenhuma equipa tiver jogos, `t3()` mostra a tabela a zeros, por ordem alfabética e sem lugar. Ao primeiro resultado passa sozinha a classificação.
 
+## Desenho e ferramentas do jogo (28/12/2026)
+- `visual.js` (`window.VIS`) e `visual.css` têm todo o desenho: `kit`/`svg` (equipamentos: `f` figura, `c` cabide, `p` cabide de altura fixa (PDF e PPT), `s` camisola, `n` costas com nome), `cena` (relvado com as equipas; o céu muda com a hora do jogo), `golos` (campo com bolas por período). As classes começam por `v-`. A atualização semanal não mexe nestes ficheiros.
+- Equipamentos: `base` obrigatória na camisola; opcionais `manga`, `gola`, `ombro`, `riscas`, `aneis`, `xadrez`, `faixa`, `metade`, `degrade`, `peito`, `centro` (lista). O que falta fica cinzento e a tracejado: nunca preencher por palpite.
+- Início: próximos jogos da área na cena e na tira. Prova: "Corrida" ou "Tabela" (a escolha fica guardada). O cursor das jornadas só aparece se todos os jogos tiverem jornada e a soma dos pontos bater com a tabela; senão a corrida fica parada na classificação atual.
+- Jogo: cena, escolha dos equipamentos, "Ver sem cor", "Para o dia do jogo" (lista gerada pelos dados, vistos só no aparelho), "Pôr no calendário" (.ics) e outros jogos da jornada.
+- Nomes nas camisolas só no distrital sénior, que tem fichas de jogo.
+- `sw.js` guarda a última versão para funcionar sem rede (rede primeiro). Ao acrescentar um JSON novo à página, juntá-lo à lista `BASE`. As horas são lidas como `15:00` ou `15h00` e mostradas sempre `15h00`.
+
 ## Público: árbitros
 
 A plataforma é para árbitros prepararem jogos. Escreve sempre com neutralidade: factos e números, nunca juízos sobre equipas ou jogadores ("fraco", "exposta", "a explorar"). Os títulos das equipas são "Como joga" e "A ter em conta"; nos JSON os campos continuam a chamar-se `fortes` e `vigiar`.

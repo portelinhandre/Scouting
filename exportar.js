@@ -149,12 +149,12 @@ function diapositivos(c,{G,D,t,camisas,emb}){
  c.texto([n.campo||'Campo por confirmar.',depois].filter(Boolean).join('\n'),LX,6.15,LW,.8,{s:15,a:'c'})}
 }
 
-/* camisa(k,i) devolve o SVG da página; aqui passa a imagem com cores fixas. */
+/* camisa(k) devolve o SVG do equipamento (visual.js); aqui passa a imagem. */
 window.exportarScouting=async({G,D,t,tipo,camisa,src=k=>`emblemas/${k}.png`})=>{
  await Promise.all([...LIBS[tipo].map(script),...(document.fonts?['600 20px Oswald','400 16px "Public Sans"','700 16px "Public Sans"'].map(f=>document.fonts.load(f).catch(()=>0)):[])]);
  const emb={},E=D.equipas;
  const f3=E[t].f3,KS=new Set([...D.ordem,...(f3?[...f3.adv,...f3.jogos.flatMap(g=>[g.casa,g.fora])]:[])]);await Promise.all([...KS].map(async k=>{emb[k]=await imagem(src(k),k===t?460:220,k===t?460:220)}));
- const camisas=await Promise.all((E[t].equipamentos||[]).slice(0,4).map((k,i)=>{const s=camisa(k,'x'+i).replace(/var\(--mut\)/g,MUT).replace(/viewBox="0 0 200 \d+"/,'xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 290" width="600" height="870"');return imagem('data:image/svg+xml;charset=utf-8,'+encodeURIComponent(s),600,870)}));
+ const camisas=await Promise.all((E[t].equipamentos||[]).slice(0,4).map((k,i)=>{const s=camisa(k);return imagem('data:image/svg+xml;charset=utf-8,'+encodeURIComponent(s),600,870)}));
  const c=tipo==='pdf'?telaPdf():telaPpt();diapositivos(c,{G,D,t,camisas,emb});
  const nome=(E[t].curto+(D.nac?' '+D.curto:D.simples?' '+D.escalao+(D.fem?' feminino':''):'')).replace(/[^\p{L}\p{N} .-]/gu,'').trim();
  return {filename:`Scouting ${nome} ${G.epoca.replace('/','-')}.${tipo}`,data:await c.fim(`Scouting ${E[t].curto} ${G.epoca}`)};
@@ -163,7 +163,7 @@ window.exportarScouting=async({G,D,t,tipo,camisa,src=k=>`emblemas/${k}.png`})=>{
 /* Preparação do jogo: três diapositivos, a partir do modelo da página. */
 window.exportarJogo=async({G,m,v,arb,tipo,camisa,src})=>{
  await Promise.all([...LIBS[tipo].map(script),...(document.fonts?['600 20px Oswald','400 16px "Public Sans"','700 16px "Public Sans"'].map(f=>document.fonts.load(f).catch(()=>0)):[])]);
- const [A,B]=m.lados,emb=await Promise.all(m.lados.map(l=>imagem(src(l.t),300,300))),svg=(k,i)=>imagem('data:image/svg+xml;charset=utf-8,'+encodeURIComponent(camisa(k||{},'y'+i).replace(/var\(--mut\)/g,MUT).replace(/viewBox="0 0 200 \d+"/,'xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 290" width="600" height="870"')),600,870),K=[v.K[0],v.K[1],arb,v.K[2],v.K[3]],cam=await Promise.all(K.map(svg));
+ const [A,B]=m.lados,emb=await Promise.all(m.lados.map(l=>imagem(src(l.t),300,300))),svg=(k,i)=>imagem('data:image/svg+xml;charset=utf-8,'+encodeURIComponent(camisa(k||{})),600,870),K=[v.K[0],v.K[1],arb,v.K[2],v.K[3]],cam=await Promise.all(K.map(svg));
  const c=tipo==='pdf'?telaPdf():telaPpt(),ML=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'],dl=d=>{const[a,q,x]=d.split('-').map(Number);return`${x} de ${ML[q-1]} de ${a}`},pl=(n,a,b)=>n+' '+(n===1?a:b);
  let np=1;const num=()=>c.texto(np,12.95,7.1,.25,.25,{s:10,c:MUT,a:'r',uma:1}),pag=(t,s)=>{np++;c.slide(BR);c.caixa(0,0,.22,7.5,A.cor);c.caixa(.22,0,.08,7.5,B.cor);c.texto(t,LX,.45,LW-2.2,.66,{t:1,s:32,v:'m',uma:1});if(s)c.texto(s,LX,1.1,LW-2.2,.32,{s:14,c:MUT,uma:1});c.img(emb[0],11.1,.42,.7,.7);c.img(emb[1],11.95,.42,.7,.7);num()},tit=(t,x,y,w,co=INK)=>{c.texto(t,x,y,w,.36,{t:1,s:18,v:'m',uma:1});c.caixa(x,y+.4,w,.035,co)};
  /* 1. Jogo, regras e o que está em jogo */
