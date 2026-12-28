@@ -385,3 +385,4 @@ A plataforma é para árbitros prepararem jogos. Escreve sempre com neutralidade
 - O feed `https://www.jornaldedesporto.pt/feeds/posts/default?alt=json&max-results=150&start-index=N&published-min=…` traz o texto e as fotografias de todos os artigos. As páginas estão em `/feeds/pages/default?alt=json`.
 - Os artigos "Mercado de transferências" (agosto de 2026) e a página da 2.ª Divisão têm os plantéis por posição e as equipas técnicas. As posições entram em `setores`, só para nomes que já estão nas fichas.
 - Quando o treinador muda, a equipa técnica anunciada no verão deixa de servir, salvo se a notícia disser quem fica.
+- Meias: quando não há informação, assumem a cor do calção em todos os clubes (decisão do dono). `equip_clube.py` trata disso no fim; as meias confirmadas mantêm-se.

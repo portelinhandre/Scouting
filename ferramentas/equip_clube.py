@@ -19,6 +19,15 @@ def completa(e,x):
     n=(e.get('equip_nota') or '').strip()
     n=n.replace(' Sem etiqueta oficial: a designação é uma leitura das fotografias.','') if x['muda'] else n
     if x['fonte'] not in n:e['equip_nota']=(n+' '+('Completado com: ' if n else '')+x['fonte']+'.').strip()
+def meias(e):
+    '''Regra do dono (28/12/2026): sem informação das meias, ficam da cor do calção, em todos os clubes. Nunca substitui meias já conhecidas.'''
+    n=0
+    for k in e.get('equipamentos') or []:
+        if k.get('camisola') and k.get('calcao') and not k.get('meias'):
+            k['meias']=k['calcao'];k['desc']+=', meias da cor do calção';n+=1
+    a='Meias sem confirmação ficam da cor do calção.'
+    if n and a not in (e.get('equip_nota') or ''):e['equip_nota']=((e.get('equip_nota') or '')+' '+a).strip()
+    return n
 def aplica():
     C=json.load(open(os.path.join(R,'base/equipamentos_clube.json'),encoding='utf-8'));Q={}
     for c in C:
@@ -26,7 +35,7 @@ def aplica():
             assert t not in Q,'sigla repetida: '+t
             Q[t]=c
     X={t:x for x in json.load(open(os.path.join(R,'base/equipamentos_pesquisa.json'),encoding='utf-8')) for t in x['siglas']}
-    n=set()
+    n=set();m=0
     for f in 'dados nacional feminino femjovem sub23 sub19 sub19b sub17 sub17b sub15 sub15b'.split():
         p=os.path.join(R,f+'.json');a=open(p,encoding='utf-8').read();d=json.loads(a)
         for q in d['provas']:
@@ -34,7 +43,8 @@ def aplica():
                 if t in Q and not e.get('kit'):
                     n.add(t);e.update({k:Q[t][k] for k in('equipamentos','marca','equip_nota')})
                 if t in X and not e.get('kit'):completa(e,X[t])
+                m+=meias(e)
         i=1 if '\n ' in a[:200] else None
         open(p,'w',encoding='utf-8').write(json.dumps(d,ensure_ascii=False,indent=i,separators=None if i else (',',':'))+('\n' if a.endswith('\n') else ''))
-    print(len(C),'clubes com equipamento confirmado,',len(n),'equipas; sem prova:',sorted(set(Q)-n))
+    print(m,'equipamentos com meias da cor do calção');print(len(C),'clubes com equipamento confirmado,',len(n),'equipas; sem prova:',sorted(set(Q)-n))
 if __name__=='__main__':aplica()
