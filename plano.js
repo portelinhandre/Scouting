@@ -178,7 +178,7 @@ async function tempo(b){const e=document.getElementById('pgt'),P=dados(),d=X.m.d
 async function descarrega(t){const E=[...document.querySelectorAll('#pgs [data-est]')],F=x=>E.forEach(e=>e.textContent=x),B=document.querySelectorAll('#pgs [data-pf]');B.forEach(b=>b.disabled=true);F('A criar o ficheiro…');
  try{await T.libs(t);const P=dados(),k=await kit(P),c=t==='pdf'?T.pdf():T.ppt();usadas(P).forEach(([,,f],i)=>f(c,{...k,n:i+1}));const[A,Z]=X.m.lados,no=`${A.curto} - ${Z.curto}`.replace(/[^\p{L}\p{N} .-]/gu,'').trim();await X.entrega({filename:`Plano de jogo ${no}${X.m.data?' '+X.m.data:''}.${t}`,data:await c.fim(`Plano de jogo, ${A.curto} – ${Z.curto}`)});F('Plano descarregado. Procura-o na pasta de transferências.')}catch(e){console.warn(e);F('Não consegui criar o ficheiro. Confirma a ligação à internet e tenta outra vez.')}B.forEach(b=>b.disabled=false)}
 document.addEventListener('input',e=>{const t=e.target;if(!t.closest?.('#pgs')||!t.dataset.k)return;const k=t.dataset.k;poe(k,t.value);if(/^met\./.test(k))guarda('metF','');
- if(k==='hora'){J0.hor&&guarda('hor',J0.hor.map(r=>r[1]==='Início do jogo'?[t.value,r[1]]:r));refaz('hor')}document.querySelectorAll(`#pgs [data-k="${k}"]`).forEach(o=>{if(o!==t)o.value=t.value});clearTimeout(tm);tm=setTimeout(()=>desenha(),220)});
+ if(k==='hora'){X.poeHora(X.m,t.value);J0.hor&&guarda('hor',J0.hor.map(r=>r[1]==='Início do jogo'?[t.value,r[1]]:r));refaz('hor')}document.querySelectorAll(`#pgs [data-k="${k}"]`).forEach(o=>{if(o!==t)o.value=t.value});clearTimeout(tm);tm=setTimeout(()=>desenha(),220)});
 document.addEventListener('change',async e=>{const t=e.target;if(!t.closest?.('#pgs'))return;const P=dados();
  if(t.dataset.inc){guarda('fora',t.checked?P.fora.filter(x=>x!==t.dataset.inc):[...P.fora,t.dataset.inc]);return desenha()}
  const lv=t.dataset.lev!=null?'lev':t.dataset.levm!=null?'levM':0;if(lv){const i=+(t.dataset.lev??t.dataset.levm);guarda(lv,t.checked?[...P[lv],i].sort():P[lv].filter(x=>x!==i));return desenha(['roupa'])}
@@ -189,7 +189,7 @@ document.addEventListener('click',e=>{const vr=e.target.closest?.('#pgs [data-ve
  if('frase'in d){guarda('frase',outraF(P.frase));guarda('autor','');refaz('fim');document.querySelector('#pgs [data-frase]').focus();return desenha(['fim'])}
  if(d.cor!=null){X.poeArb(X.m,+d.cor);X.v=X.veredito(X.m);base=null;refaz('roupa');document.querySelector(`#pgs [data-cor="${d.cor}"]`)?.focus();return desenha()}
  if(d.tira!=null){if(d.tira==='campo')guarda('foto','');else poe(`arb.${d.tira}.foto`,'');refaz(d.tira==='campo'?'campo':'arb');return desenha()}
- if('limpa'in d){if(!t.dataset.ok){t.dataset.ok=1;t.textContent='Confirmar: apagar o que mudei neste jogo';return}delete localStorage[CH];X.repoeArb(X.m);dispatchEvent(new HashChangeEvent('hashchange'))}});
+ if('limpa'in d){if(!t.dataset.ok){t.dataset.ok=1;t.textContent='Confirmar: apagar o que mudei neste jogo';return}X.poeHora(X.m,'');delete localStorage[CH];X.repoeArb(X.m);dispatchEvent(new HashChangeEvent('hashchange'))}});
 /* As meias da arbitragem mudaram: refaz os desenhos. */
 const meias=q=>{base=null;refaz('roupa');document.querySelector('#pgs '+q)?.focus({preventScroll:true});desenha()};
 window.PLANO={html,desenha,meias};

@@ -396,5 +396,5 @@ A plataforma é para árbitros prepararem jogos. Escreve sempre com neutralidade
 ## Futebol feminino: treinadores e jogadoras da IV Divisão
 
 - magrica.pt (API `wp-json/wp/v2/posts`, robots permite) entrevista jogadoras e treinadores da IV Divisão, sobretudo das séries D e E: a ficha no início do texto tem clube, idade, posição e número. Só entram jogadoras com 18 anos ou mais; as de julho e agosto podem ser da época anterior.
-- A hora do jogo não conta como falta: é o árbitro que a escreve.
+- A hora do jogo não conta como falta: é o árbitro que a escreve. na página de preparar o jogo (`localStorage`, chave `hora:CASA/FORA`, só neste aparelho). As horas do programa inicial (`prog`) não aparecem nas listas, só como indicação junto ao campo.
 - Campos: quando só se sabe o campo principal do clube, a sigla da formação entra na quinta posição de `clubes` em `base/campos.json` (aparece com aviso para confirmar).

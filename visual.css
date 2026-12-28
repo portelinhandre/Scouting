@@ -95,3 +95,6 @@
 .bal.cap.semk.lg{grid-template-columns:minmax(300px,.85fr) minmax(0,1.5fr)}.semk.lg .v-dr{justify-content:center;padding:40px 0}.semk.lg .v-bk{display:none}
 .res3.g1{grid-template-columns:minmax(0,1fr)}.res3.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.res3.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.res3.g1>:first-child,.res3.g2>:first-child,.res3.g3>:first-child{grid-column:auto}
 @media(max-width:760px){.v-dr{padding-bottom:100px}.v-dk{margin:0 16px}}
+
+/* Hora do jogo, escrita pelo árbitro */
+.hj{display:flex;flex-basis:100%;align-items:center;gap:14px;margin:12px 0 0;font-weight:600}.hj input{-webkit-appearance:none;appearance:none;width:128px;min-height:46px;padding:8px 12px;border:2px solid currentColor;border-radius:8px;background:#fff;color:#12262b;font:600 20px/1.2 "Public Sans",sans-serif;color-scheme:light}.hj input:focus-visible{outline:3px solid var(--sol);outline-offset:2px}.inf p.hjn{flex-basis:100%;margin:8px 0 20px!important;font-size:15px}
