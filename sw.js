@@ -1,5 +1,5 @@
 /* Funciona sem rede: pede sempre a versão nova e só usa a guardada se a rede falhar ou demorar mais de 6 segundos. */
-const C='scouting-2',BASE=['./','visual.js?v=bb4cafb9','visual.css?v=be2876e0','exportar.js?v=ed34a572','plano.js?v=098c6530','manifest.json',...['dados','nacional','feminino','femjovem','sub23','sub19','sub19b','sub17','sub17b','sub15','sub15b','cores','campos','amarelos'].map(x=>x+'.json')];
+const C='scouting-2',BASE=['./','visual.js?v=bb4cafb9','visual.css?v=3b4c2cb7','exportar.js?v=ed34a572','plano.js?v=38a53ebe','manifest.json',...['dados','nacional','feminino','femjovem','sub23','sub19','sub19b','sub17','sub17b','sub15','sub15b','cores','campos','amarelos'].map(x=>x+'.json')];
 addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>Promise.all(BASE.map(u=>c.add(new Request(u,{cache:'no-cache'})).catch(()=>0)))).then(()=>skipWaiting())));
 addEventListener('activate',e=>e.waitUntil(caches.keys().then(L=>Promise.all(L.filter(k=>k.startsWith('scouting-')&&k!==C).map(k=>caches.delete(k)))).then(()=>clients.claim())));
 addEventListener('fetch',e=>{const r=e.request,u=new URL(r.url),nosso=u.origin===location.origin,letra=/^fonts\.(googleapis|gstatic)\.com$/.test(u.hostname);if(r.method!=='GET'||!nosso&&!letra)return;

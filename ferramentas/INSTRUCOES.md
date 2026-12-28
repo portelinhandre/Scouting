@@ -363,3 +363,10 @@ A plataforma é para árbitros prepararem jogos. Escreve sempre com neutralidade
 - Nomes, fotografias, horários e notas ficam só no aparelho de quem usa (`localStorage`). Nunca os gravar no repositório.
 - A camisola e as meias da equipa de arbitragem (`AR` e `MEI`, em `index.html`) têm o mesmo comportamento: escolha automática da cor que menos se confunde com as equipas (`choque`, `choqueM`), aviso e escolha guardada por jogo no aparelho (`arb:` e `meias:`), partilhada entre a página do jogo e o plano.
 - Depois de mudar `plano.js`, correr `python3 ferramentas/versoes.py`.
+
+## Páginas mais curtas e esquema das fases (28/12/2026)
+
+- **Página da equipa:** até 640 px, `fecha()` recolhe todas as secções menos `s-le` (próximo jogo e disciplina); abrem com `data-abre` ou pelo menu. A disciplina vem de `discE`, usada também na página do jogo.
+- **Esquema das fases:** `esquema(id)` em `index.html`. Só repete factos de `regras(id)` e dos textos da fase seguinte. Se um regulamento ou formato mudar, muda os dois. Os textos das fases ficam em "Ler as fases por extenso" (`eFase` escolhe-os pelo título).
+- **Plano de jogo:** `FAZ` (arbitragem, horário, previsão) aparece primeiro; as outras páginas ficam em pequeno e abrem com `data-ver`. A ordem no PDF e no PowerPoint é sempre a de `PG`.
+- **Sem equipamento:** se nenhuma camisola for conhecida, `topo` mostra só o aviso "Equipamentos por confirmar".
