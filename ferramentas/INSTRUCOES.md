@@ -398,3 +398,6 @@ A plataforma é para árbitros prepararem jogos. Escreve sempre com neutralidade
 - magrica.pt (API `wp-json/wp/v2/posts`, robots permite) entrevista jogadoras e treinadores da IV Divisão, sobretudo das séries D e E: a ficha no início do texto tem clube, idade, posição e número. Só entram jogadoras com 18 anos ou mais; as de julho e agosto podem ser da época anterior.
 - A hora do jogo não conta como falta: é o árbitro que a escreve. na página de preparar o jogo (`localStorage`, chave `hora:CASA/FORA`, só neste aparelho). As horas do programa inicial (`prog`) não aparecem nas listas, só como indicação junto ao campo.
 - Campos: quando só se sabe o campo principal do clube, a sigla da formação entra na quinta posição de `clubes` em `base/campos.json` (aparece com aviso para confirmar).
+- casapiaac.pt: `staff-feminino.php` e `plantel-feminino.php` (sénior), `futebol-feminino-plantel.php` (Sub-19 feminino), `juniores-plantel.php`, `juvenisa-plantel.php`, `iniciadosa-plantel.php`. A época vê-se na data das fotografias. As idades não aparecem: só entram jogadoras com 18 anos confirmados noutra fonte.
+- Sites feitos com emjogo.pt (acmalveira.pt, adlimianos.pt): `/pt/futebol/ESCALAO` mostra a época e, por vezes, o staff.
+- Sub-15 do Vitória FC: crónicas semanais em osetubalense.com.
