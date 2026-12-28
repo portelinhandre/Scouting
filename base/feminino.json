@@ -181,6 +181,10 @@
    [
     "Cláudio Araújo",
     "Treinador-adjunto"
+   ],
+   [
+    "Tomás Ferreira",
+    "Treinador-adjunto"
    ]
   ],
   "JUV": [
@@ -419,8 +423,28 @@
   ],
   "CPI": [
    [
+    "João Gonçalves",
+    "Treinador"
+   ],
+   [
     "João Frazão",
-    "Treinador-adjunto"
+    "Treinador-adjunto e analista"
+   ],
+   [
+    "Raquel Infante",
+    "Equipa técnica"
+   ],
+   [
+    "José Pardilhó",
+    "Treinador de guarda-redes"
+   ],
+   [
+    "Soraia Albuquerque",
+    "Preparação física"
+   ],
+   [
+    "Catarina Mendes",
+    "Análise"
    ]
   ],
   "TAD": [
@@ -505,6 +529,42 @@
    [
     "Tiago Freitas",
     "Treinador de guarda-redes"
+   ]
+  ],
+  "CUC": [
+   [
+    "Carlos Mota",
+    "Treinador"
+   ]
+  ],
+  "LRO": [
+   [
+    "Nuno Silva",
+    "Treinador"
+   ]
+  ],
+  "ARG": [
+   [
+    "Rui Ferreira",
+    "Treinador"
+   ]
+  ],
+  "CRU": [
+   [
+    "Luís Azevedo",
+    "Treinador"
+   ]
+  ],
+  "LOB": [
+   [
+    "Arlindo Silva",
+    "Treinador"
+   ]
+  ],
+  "SMT": [
+   [
+    "Fábio Cunha",
+    "Treinador"
    ]
   ]
  },
@@ -7102,7 +7162,7 @@
  },
  "tn": {
   "id": "fiv-taca",
-  "texto": "O primeiro de cada série e os sete melhores segundos, 16 equipas ao todo, seguem para a 2.ª fase, em duas séries de oito por localização, com eliminatórias de um só jogo até à final.",
+  "texto": "O primeiro de cada série e os sete melhores segundos, 16 equipas ao todo, seguem para a 2.ª fase, a eliminar. Os oitavos e os quartos de final são num só jogo, com as equipas divididas por localização. As meias-finais e a final são a duas mãos.",
   "series": {
    "A": "CRE MEG ICA CER FRZ MER",
    "B": "TAD VZE ROR FRR RAB DAV",

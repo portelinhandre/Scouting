@@ -2727,7 +2727,7 @@ null,
 "j": [
 [
 "Letycia Bonifácio",
-null,
+4,
 "DEF",
 null,
 null,
@@ -3617,6 +3617,26 @@ null,
 "Joana Lourenço",
 null,
 "DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Francisca Gomes",
+9,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Patrícia Oliveira",
+17,
+"MED",
 null,
 null,
 0,
@@ -5873,6 +5893,16 @@ null,
 0,
 0,
 0
+],
+[
+"Catarina Costa",
+null,
+"AVA",
+null,
+null,
+0,
+0,
+0
 ]
 ],
 "omitidos": 0,
@@ -6113,9 +6143,59 @@ null,
 "LOB": {
 "j": [
 [
+"Lia Pinto",
+19,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
 "Rita Santos",
 null,
 "MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Ana Baptista",
+11,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Íris Guimarães",
+9,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Bárbara Pereira",
+30,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Susana Rocha",
+null,
+"AVA",
 null,
 null,
 0,
@@ -6225,6 +6305,16 @@ null,
 0,
 0,
 0
+],
+[
+"Carolina Piriquito",
+null,
+"AVA",
+null,
+null,
+0,
+0,
+0
 ]
 ],
 "omitidos": 0,
@@ -6236,6 +6326,382 @@ null,
 "j": [
 [
 "Déh",
+null,
+"AVA",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Neuza Caldeira",
+4,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Nika Babnik",
+8,
+"MED",
+null,
+null,
+0,
+0,
+0
+]
+],
+"omitidos": 0,
+"golos_omitidos": 0,
+"parcial": true,
+"fonte": "fichas de jogadoras de 2026/27, só com 18 anos confirmados"
+},
+"ARG": {
+"j": [
+[
+"Verónica Ferreira",
+12,
+"GR",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Bianca Martins",
+13,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Beatriz Lira",
+25,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Andreia Valente",
+7,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Bruna Costa",
+2,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Matilde Couto",
+null,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Beatriz Zenha",
+14,
+"AVA",
+null,
+null,
+0,
+0,
+0
+]
+],
+"omitidos": 0,
+"golos_omitidos": 0,
+"parcial": true,
+"fonte": "fichas de jogadoras de 2026/27, só com 18 anos confirmados"
+},
+"ERM": {
+"j": [
+[
+"Mariana Paiva",
+97,
+"GR",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Jéssica Cruz",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Júlia Pesqueira",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Francisca Pacheco",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+]
+],
+"omitidos": 0,
+"golos_omitidos": 0,
+"parcial": true,
+"fonte": "fichas de jogadoras de 2026/27, só com 18 anos confirmados"
+},
+"CRU": {
+"j": [
+[
+"Diana Cangalhas",
+20,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Elen Oliveira",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Sofia Paiva",
+15,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Jenifer da Veiga",
+5,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Mariana Ribeiro",
+77,
+"AVA",
+null,
+null,
+0,
+0,
+0
+]
+],
+"omitidos": 0,
+"golos_omitidos": 0,
+"parcial": true,
+"fonte": "fichas de jogadoras de 2026/27, só com 18 anos confirmados"
+},
+"SMT": {
+"j": [
+[
+"Sara Aires",
+1,
+"GR",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Lara Santos",
+5,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Catarina Sambinha",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Diana Pinto",
+8,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Letícia Pereira",
+9,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Beatriz Cardoso",
+null,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Ana Silva",
+25,
+"AVA",
+null,
+null,
+0,
+0,
+0
+]
+],
+"omitidos": 0,
+"golos_omitidos": 0,
+"parcial": true,
+"fonte": "fichas de jogadoras de 2026/27, só com 18 anos confirmados"
+},
+"LRO": {
+"j": [
+[
+"Sílvia Maia",
+19,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Catarina Rebelo",
+null,
+"DEF",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Isabella Oliveira",
+17,
+"MED",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Rita Grangeia",
+27,
+"AVA",
+null,
+null,
+0,
+0,
+0
+]
+],
+"omitidos": 0,
+"golos_omitidos": 0,
+"parcial": true,
+"fonte": "fichas de jogadoras de 2026/27, só com 18 anos confirmados"
+},
+"PBR": {
+"j": [
+[
+"Nicole Pinho",
+null,
+"GR",
+null,
+null,
+0,
+0,
+0
+],
+[
+"Beatriz Gomes",
+27,
+"AVA",
+null,
+null,
+0,
+0,
+0
+]
+],
+"omitidos": 0,
+"golos_omitidos": 0,
+"parcial": true,
+"fonte": "fichas de jogadoras de 2026/27, só com 18 anos confirmados"
+},
+"CER": {
+"j": [
+[
+"Mara Santos",
 null,
 "AVA",
 null,

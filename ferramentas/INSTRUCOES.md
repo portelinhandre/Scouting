@@ -263,7 +263,8 @@ Páginas `/sport-football/<nome>`, 5 segundos entre pedidos (regras em "Fonte do
 
 ## Procurar equipamentos
 - Lojas que abrem: fcarouca.eu, www.boru.pt (catálogo de clubes regionais; Ançã e Alcanenense ainda sem produtos), amiense.pt, cfarmacenenses.pt/loja. A loja de www.clubedealbergaria.pt só tem camisolas de 2022/23 e 2025/26, e a do Espinho só 2025/26: **não usar**.
-- footballkitarchive.com recusa o Claude no robots.txt: não abrir.
+- footballkitarchive.com recusa o Claude no robots.txt: não abrir páginas nem imagens por nenhum meio. Os excertos da pesquisa podem ser lidos e dizem desenho, cores e marca: pesquisar "<Clube> 2026-27 Away Kit Design Colors" ou "… GK 1 Kit …" limitado a esse domínio (Firecrawl, 2 créditos por pesquisa). Só vale o endereço com `2026-27`. Não traz calções nem meias: ficam a `null`. Gravar em `base/equipamentos_pesquisa.json`.
+- Instagram e Facebook: a pesquisa só dá legendas, que quase nunca dizem as cores.
 - Quando só há a legenda do clube, escreve as cores na descrição e deixa `camisola: null`.
 - O que mais rende: a imprensa local, com fotografias datadas desta época. Onde o `robots.txt` o permite, procura em `https://<site>/wp-json/wp/v2/posts?search=…&after=…` e em `/media?search=…`; o `og:image` do artigo dá a fotografia. Funcionaram: asbeiras.pt (Coimbra), ointerior.pt (Guarda), derbydeourem.pt, gazetadascaldas.pt, almeirinense.com, osetubalense.com, acores.rtp.pt, acorianooriental.pt, defesadeespinho.pt, terrasdegaia.pt, diariodominho.pt, noticiasdoberco.pt e amorafcsad.pt.
 - afatv.pt: a miniatura de cada jogo da 1.ª distrital de Aveiro mostra as camisolas da época. As notícias (`/noticias-futebol`) trazem fotografias dos escalões de formação. claw.pt: loja oficial com os conjuntos de jogo.
@@ -355,3 +356,52 @@ A plataforma é para árbitros prepararem jogos. Escreve sempre com neutralidade
 - Sub-19 II Divisão, 1.ª fase: homologada (FPF CO 416, 21/12/2026). Os 253 resultados coincidem com os nossos; já não há resultados deduzidos no Sub-19 I nem no II. `homologado` em `base/sub19b.json` muda o aviso da série.
 - Programas de jogos do Sub-19 I (CO 15, digitalizado: ler por imagem) e do Sub-15 I (CO 87): campos em `fpf`; as horas iniciais do Sub-15 estão em `programa` de `base/sub15.json` (`prog:1`, "por confirmar") e uma hora confirmada em `horas` passa-lhes à frente. Torreense–Santa Clara (17.ª) está a 10/1 no programa, mas o Flashscore confirma 9/1.
 - Sub-19 II feminina: 1.ª fase homologada (CO 342 e 370); quando a FPF lista o mesmo jogo duas vezes (número acabado em `.1`), vale o segundo. Já não há marcadores deduzidos. Leões de Porto Salvo–Alverca 1–4 confirmado. 2.ª fase: horas e recintos do CO 360, em `fase2` (hora em `q[5]`, `recintos` por sigla); os jogos com data nova ficam sem hora.
+
+## Plano de Jogo (`plano.js`)
+
+- Abre em `#plano/CASA/FORA`, a partir do botão "Fazer plano de jogo" na página de cada jogo, e cria PDF ou PowerPoint para a equipa de arbitragem.
+- As regras de cada prova estão em `REG`, com o número do artigo do regulamento de 2026/27. Quando sair um regulamento novo, atualizar aí. A Taça de Promoção feminina (`fiv-taca`) segue o regulamento próprio de 2026/27; a bola e os elementos obrigatórios do banco são os da prova de acesso (IV Divisão).
+- As frases finais estão em `FR`. São originais: não juntar frases de outras pessoas sem confirmar o autor.
+- Nomes, fotografias, horários e notas ficam só no aparelho de quem usa (`localStorage`). Nunca os gravar no repositório.
+- A camisola e as meias da equipa de arbitragem (`AR` e `MEI`, em `index.html`) têm o mesmo comportamento: escolha automática da cor que menos se confunde com as equipas (`choque`, `choqueM`), aviso e escolha guardada por jogo no aparelho (`arb:` e `meias:`), partilhada entre a página do jogo e o plano.
+- Depois de mudar `plano.js`, correr `python3 ferramentas/versoes.py`.
+
+## Páginas mais curtas e esquema das fases (28/12/2026)
+
+- **Página da equipa:** até 640 px, `fecha()` recolhe todas as secções menos `s-le` (próximo jogo e disciplina); abrem com `data-abre` ou pelo menu. A disciplina vem de `discE`, usada também na página do jogo.
+- **Esquema das fases:** `esquema(id)` em `index.html`. Só repete factos de `regras(id)` e dos textos da fase seguinte. Se um regulamento ou formato mudar, muda os dois. Os textos das fases ficam em "Ler as fases por extenso" (`eFase` escolhe-os pelo título).
+- **Plano de jogo:** `FAZ` (arbitragem, horário, previsão) aparece primeiro; as outras páginas ficam em pequeno e abrem com `data-ver`. A ordem no PDF e no PowerPoint é sempre a de `PG`.
+- **Sem equipamento:** se nenhuma camisola for conhecida, `topo` mostra só o aviso "Equipamentos por confirmar".
+- **Página da prova no telemóvel:** `fecha()` recolhe também os marcadores (`s-mm`) e as regras (`s-rg`), nas provas e nas fases seguintes.
+- **Equipamentos na página da equipa:** só no topo (já não há secção `eq`); a descrição, a marca e a fonte (`equip_nota`) abrem em `dK`. Acima de 1000 px, o próximo jogo aparece por baixo das camisolas (`resumo(t,e,1)`).
+
+## Equipamentos confirmados por clube (28/12/2026)
+- `base/equipamentos_clube.json`: equipamentos enviados pelo dono da plataforma, um registo por clube com todas as `siglas`. Vale mais do que os outros ficheiros de equipamentos: não o substituas por fotografias da imprensa; só completa o que lá estiver a `null`.
+- `ferramentas/equip_clube.py` aplica-o a todas as provas. `campos.py` chama-o no fim, por isso `campos.py` tem de ser sempre o último a correr.
+- `base/equipamentos_pesquisa.json`: o que vem da pesquisa. Só completa: `muda` altera o tipo de um equipamento já existente (pela descrição) e `novos` acrescenta os tipos que faltam. Nunca substitui um equipamento já descrito.
+- Vários guarda-redes: `Guarda-redes`, `Guarda-redes 2`, `Guarda-redes 3`. Novo desenho na camisola: `barra` (uma faixa horizontal no peito).
+
+## Jornal de Desporto: plantéis, equipas técnicas e cores (distritais)
+
+- O feed `https://www.jornaldedesporto.pt/feeds/posts/default?alt=json&max-results=150&start-index=N&published-min=…` traz o texto e as fotografias de todos os artigos. As páginas estão em `/feeds/pages/default?alt=json`.
+- Os artigos "Mercado de transferências" (agosto de 2026) e a página da 2.ª Divisão têm os plantéis por posição e as equipas técnicas. As posições entram em `setores`, só para nomes que já estão nas fichas.
+- Quando o treinador muda, a equipa técnica anunciada no verão deixa de servir, salvo se a notícia disser quem fica.
+- Meias: quando não há informação, assumem a cor do calção em todos os clubes (decisão do dono). `equip_clube.py` trata disso no fim; as meias confirmadas mantêm-se.
+- Loja da Desportiva: `https://desportiva.pt/wp-json/wc/store/v1/products?category=ID&per_page=100` (ids em `/products/categories`). Os produtos "Kit de jogo", "Calção" e "Kit guarda redes" mostram camisola, calção e meias. A claw.pt tem a mesma API.
+
+### Equipamentos: onde se veem calções e meias
+- Lojas oficiais dos clubes (Gil Vicente, Famalicão, Vitória FC) vendem o conjunto 2026/27.
+- Muitos sites de clubes têm fotografias de jogo nas notícias (`/wp-json/wp/v2/posts?per_page=40&_embed=wp:featuredmedia`), que mostram também o adversário. Confirmar o adversário pelo calendário e a data antes de gravar. Ler sempre primeiro o robots.txt completo: se proibir `/wp-json/`, não usar.
+- Em `base/equipamentos_pesquisa.json` só vale uma entrada por sigla (a última): juntar à existente, nunca criar outra.
+
+## Futebol feminino: treinadores e jogadoras da IV Divisão
+
+- magrica.pt (API `wp-json/wp/v2/posts`, robots permite) entrevista jogadoras e treinadores da IV Divisão, sobretudo das séries D e E: a ficha no início do texto tem clube, idade, posição e número. Só entram jogadoras com 18 anos ou mais; as de julho e agosto podem ser da época anterior.
+- A hora do jogo não conta como falta: é o árbitro que a escreve. na página de preparar o jogo (`localStorage`, chave `hora:CASA/FORA`, só neste aparelho). As horas do programa inicial (`prog`) não aparecem nas listas, só como indicação junto ao campo.
+- Campos: quando só se sabe o campo principal do clube, a sigla da formação entra na quinta posição de `clubes` em `base/campos.json` (aparece com aviso para confirmar).
+- casapiaac.pt: `staff-feminino.php` e `plantel-feminino.php` (sénior), `futebol-feminino-plantel.php` (Sub-19 feminino), `juniores-plantel.php`, `juvenisa-plantel.php`, `iniciadosa-plantel.php`. A época vê-se na data das fotografias. As idades não aparecem: só entram jogadoras com 18 anos confirmados noutra fonte.
+- Sites feitos com emjogo.pt (acmalveira.pt, adlimianos.pt): `/pt/futebol/ESCALAO` mostra a época e, por vezes, o staff.
+- Sub-15 do Vitória FC: crónicas semanais em osetubalense.com.
+- Imprensa já vista em dezembro de 2026, com muito pouco sobre formação: distritonline.pt, noticiasmaia.com, maiahoje.pt, diariodosul.pt, torresvedrasweb.pt, bragatv.pt, figueiratv.pt, jornalacores9.pt, ovarnews.pt, sintranoticias.pt, postal.pt, diariodalagoa.pt, radiogeice.com, barlavento.pt, radioaltominho.pt, algarvemarafado.com, setubalmais.pt, maisalgarve.pt, radioportalegre.pt, audiencia.pt, funchalnoticias.net, magazineserrano.pt, noticiasdeviseu.com, jornalnovoregional.pt. A melhor é maisguimaraes.pt, para o Vitória SC.
+- **Abas (28/12/2026):** nas provas, nas áreas e nas fases seguintes vê-se uma secção de cada vez, com a classificação primeiro (decisão do dono). `navP` cria as abas, `separa` mostra a escolhida e `aba` guarda-a até se voltar ao início. Uma secção nova numa prova precisa de `id="s-…"` e de entrada em `navP`.
+- Em 28/12/2026 os mesmos jornais foram também pesquisados pelo nome de 86 clubes e termos (3263 artigos desde agosto): só deram o Complexo Desportivo do Valongo. Não repetir antes de haver artigos novos.
