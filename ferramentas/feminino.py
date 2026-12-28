@@ -9,7 +9,7 @@ pl=lambda n,a,b:f"{n} {a if n==1 else b}"
 F2=B.get('fase3') or {}   # 2.ª fase da IV Divisão: Séries Norte e Sul
 def f2tab(k):
     P=F2[k];T={t:dict(t=K(t),j=0,v=0,e=0,d=0,gm=0,gs=0,pts=0) for t in P['equipas']}
-    for d,a,b,g,j in P['jogos']:
+    for d,a,b,g,j,*_ in P['jogos']:
         if a not in T or b not in T or a==b: erros.append(f'2.ª fase: jogo fora da Série {k}: {a}-{b}');continue
         if not g: continue
         if d>hoje: erros.append(f'2.ª fase: resultado com data futura {a}-{b}')
@@ -17,7 +17,7 @@ def f2tab(k):
             x=T[t];x['j']+=1;x['v']+=m>s;x['e']+=m==s;x['d']+=m<s;x['gm']+=m;x['gs']+=s;x['pts']+=3*(m>s)+(m==s)
     if len({(q[1],q[2]) for q in P['jogos']})!=len(P['jogos']): erros.append(f'2.ª fase: jogo repetido na Série {k}')
     return ordenar(T,[q[1:4] for q in P['jogos']])
-f2jogo=lambda q:dict(data=q[0],casa=K(q[1]),fora=K(q[2]),golos=q[3],j=q[4])
+f2jogo=lambda q:dict(data=q[0],casa=K(q[1]),fora=K(q[2]),golos=q[3],j=q[4],**({'hora':q[5]} if len(q)>5 else {}))
 def f3de(t,S):
     k=next((k for k in('norte','sul') if S.get('f3') and t in F2[k]['equipas']),None)
     if not k: return {}
