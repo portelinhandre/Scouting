@@ -310,39 +310,57 @@
   "cor2": "#ffe23a",
   "campo": "Parque Desportivo Artur Ferreira Gouveia, Alhos Vedros",
   "treinador": "Nelson Bento",
-  "tecnica": [],
+  "tecnica": [
+   {
+    "nome": "Bruno Barros",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "Martim Silva",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "Sandro Magalhães",
+    "funcao": "Treinador de guarda-redes"
+   }
+  ],
   "setores": {
    "GR": [
     "Mário Correia",
-    "Filipe Nunes"
+    "Filipe Nunes",
+    "Afonso Garrido",
+    "Pedro Gomes"
    ],
    "DEF": [
-    "Miguel Matos",
+    "Milton Amaral",
+    "Diogo Mata",
+    "Amilton Monteiro",
     "Guilherme Peixeiro",
-    "Milton Amaral"
+    "David Monteiro",
+    "Miguel Matos",
+    "Rodrigo Vaz",
+    "Carlos Silva"
    ],
    "MED": [
-    "Alex Martin",
-    "David Monteiro",
     "Vituar Sanca",
-    "Duarte Santos",
-    "Jerónimo Lopes",
-    "Rodrigo Silva",
-    "Ricardo Bento",
+    "José Epalanga",
     "Santiago Silva",
     "David Cardoso",
-    "André Almeida"
+    "Ricardo Bento",
+    "Rodrigo Silva",
+    "Jerónimo Lopes",
+    "Duarte Santos"
    ],
    "AVA": [
-    "Simão Rodrigues",
-    "António Oliveira",
-    "Gonçalo Caeiro",
-    "Diogo Mata",
+    "André Almeida",
     "João Cabrita",
-    "Tchilésio Ferreira",
     "Handerson Pio",
-    "Rodrigo Vaz",
-    "Muhamed Waziri"
+    "António Oliveira",
+    "Muhamed Waziri",
+    "Tchilésio Ferreira",
+    "Alex Martin",
+    "Gonçalo Caeiro",
+    "Simão Rodrigues"
    ]
   },
   "alcunhas": {},
@@ -403,7 +421,7 @@
   "marca": "Adidas",
   "equip_nota": "Fotografias do Jornal de Desporto de 25 de setembro e 6 de dezembro de 2026. Alternativo: loja oficial da Desportiva, kit de junho de 2026.",
   "nota": "O jogo da 9.ª jornada em Paio Pires não se realizou, por falta de policiamento. A decisão está por conhecer.",
-  "pos_fonte": "zerozero"
+  "pos_fonte": "site do clube"
  },
  "FAB": {
   "nome": "GD Fabril do Barreiro",
