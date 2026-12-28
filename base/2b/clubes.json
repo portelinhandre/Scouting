@@ -523,7 +523,24 @@
   "cor2": "#e0262b",
   "campo": "Estádio Vale da Abelha, Paio Pires",
   "treinador": "André Branco",
-  "tecnica": [],
+  "tecnica": [
+   {
+    "nome": "Gonçalo Alves",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "Diogo Santos",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "Nuno Valadas",
+    "funcao": "Treinador de guarda-redes"
+   },
+   {
+    "nome": "José Santos",
+    "funcao": "Diretor"
+   }
+  ],
   "setores": {
    "GR": [
     "João Ribeiro",
