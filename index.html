@@ -210,7 +210,7 @@ function menuArea(a,h){
  agenda();nAg=[8,8];const N=escs(a),fp=a==='fpf',fe=a==='feminino',es=N.length?N.find(x=>x[1]===h)[0]:'',V=provasDe(a).filter(p=>!es||esP(p)===es),F=Object.values(G.f3).filter(f=>fe?f.nivel===es:fp&&!f.fem&&f.escalao===es);agE=[a,es];
  const fase=f=>{const T=f.series?f.series.map(x=>x.tabela[0].t):(f.campeao.tabela?.length?f.campeao.tabela.map(x=>x.t):f.campeao.equipas||[]).slice(0,8);return `<a class="fc" href="#${f.id}"><span class="o">${esc(f.curto)}</span><small>${esc(f.resumo)}</small><span class="ems">${T.map(t=>`<img src="${esc(src(t))}" alt="" loading="lazy">`).join('')}</span></a>`};
  const n=V[iAr[h]]?iAr[h]:0;D=V[n];E=D.equipas;
- const q=(p,i)=>{const t=p.ordem.find(t=>jogoK(p.equipas[t])[0]);return`<button type="button" data-ar="${i}" aria-pressed="${i===n}">${t?`<img src="${esc(VIS.kit(jogoK(p.equipas[t])[0],'s'))}" alt="">`:''}<b>${esc(p.curto.replace(es+', ','').replace(es+' ',''))}</b></button>`};
+ const q=(p,i)=>{const t=p.ordem.find(t=>jogoK(p.equipas[t])[0]);return`<button type="button" data-ar="${i}" aria-pressed="${i===n}">${t?`<img src="${esc(VIS.kit(jogoK(p.equipas[t])[0],'s'))}" alt="">`:''}<b>${esc(es?p.curto.replace(es+', ','').replace(es+' ',''):p.curto)}</b></button>`};
  return `<section class="v-prs v-cab"><div class="v-at"><h1>${AN[a]}</h1><span>${fp?'Provas nacionais':fe?'Provas da FPF':'AF Setúbal, seniores'}</span></div>
  ${N.length>1?`<nav class="v-esc" aria-label="Escolher ${fp?'escalão':'divisão'}">${N.map(([n,k])=>`<a href="#${k}"${k===h?' aria-current="page"':''}>${n}</a>`).join('')}</nav>`:''}
  ${V.length>1?`<div class="v-qs" role="group" aria-label="Escolher a prova">${V.map(q).join('')}</div>`:''}</section>
