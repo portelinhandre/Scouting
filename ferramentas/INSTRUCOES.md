@@ -361,5 +361,5 @@ A plataforma é para árbitros prepararem jogos. Escreve sempre com neutralidade
 - As regras de cada prova estão em `REG`, com o número do artigo do regulamento de 2026/27. Quando sair um regulamento novo, atualizar aí. A Taça de Promoção feminina (`fiv-taca`) não tem regras porque falta o regulamento.
 - As frases finais estão em `FR`. São originais: não juntar frases de outras pessoas sem confirmar o autor.
 - Nomes, fotografias, horários e notas ficam só no aparelho de quem usa (`localStorage`). Nunca os gravar no repositório.
-- As meias da equipa de arbitragem (`MEI`, em `index.html`) valem para a página do jogo e para o plano.
+- A camisola e as meias da equipa de arbitragem (`AR` e `MEI`, em `index.html`) têm o mesmo comportamento: escolha automática da cor que menos se confunde com as equipas (`choque`, `choqueM`), aviso e escolha guardada por jogo no aparelho (`arb:` e `meias:`), partilhada entre a página do jogo e o plano.
 - Depois de mudar `plano.js`, correr `python3 ferramentas/versoes.py`.

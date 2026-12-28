@@ -70,5 +70,3 @@
 .pg-k{display:grid;grid-template-columns:repeat(auto-fill,minmax(86px,1fr));gap:8px}.pg-k button{background:var(--alt);color:var(--ink);border:2px solid transparent;border-radius:8px;padding:8px 4px;font:600 14px "Public Sans",sans-serif;cursor:pointer;display:grid;justify-items:center;gap:4px;align-content:start}.pg-k button[aria-pressed=true]{border-color:var(--sol);box-shadow:inset 0 0 0 2px var(--ink)}.pg-k img{width:52px;height:auto}.pg-k small{color:var(--mut)}
 @media(max-width:899px){.pg{grid-template-columns:minmax(0,1fr);padding:26px 0;gap:10px}.pg-e{position:static;order:2}.pg-d{display:contents}.pg-i{order:1}.pg-w{order:3;margin-left:0}.pg details{order:4;margin-top:0}.pg-topo .bt{flex:1 1 100%}}
 
-/* Meias da equipa de arbitragem, no plano */
-.pg .arb{display:flex;flex-wrap:wrap;gap:12px;margin:4px 0 0;padding:4px}.pg .arb button{border:3px solid var(--bg);box-shadow:0 0 0 1.5px var(--mut)}.pg .arb button[aria-pressed=true]{outline:0;box-shadow:0 0 0 4px var(--sol),0 0 0 6px var(--ink)}
