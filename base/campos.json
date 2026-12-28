@@ -2671,9 +2671,660 @@
    "Alcochete",
    "natural",
    "105 x 68 m"
+  ],
+  [
+   "FEM-TIR",
+   "Parque Desportivo de Refojos",
+   "Refojos, Santo Tirso",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "FEM-FCPB",
+   "Centro de Treinos Jorge Costa, campo sintético",
+   "Crestuma, Vila Nova de Gaia",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "FEM-ROM",
+   "Recinto Desportivo Casa de Romariz",
+   "Meinedo, Lousada",
+   "sintético",
+   "105 x 65 m"
+  ],
+  [
+   "FEM-LXS",
+   "Complexo Desportivo Óscar Marques",
+   "Matosinhos",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "FEM-ALN",
+   "Complexo Desportivo do GD Aldeia Nova",
+   "Perafita, Matosinhos",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "FEM-FEI",
+   "Campo n.º 6 do Complexo Rodrigo Nunes",
+   "Santa Maria da Feira",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "FEM-LEI",
+   "Academia da UD Leiria, Campo da Mata",
+   "Leiria",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "FEM-ACA",
+   "Campo n.º 1 da Academia Briosa XXI",
+   "Coimbra",
+   "sintético",
+   "104 x 68 m"
+  ],
+  [
+   "FEM-AMO",
+   "Parque do Serrado",
+   "Amora",
+   "sintético",
+   "102 x 65 m"
+  ],
+  [
+   "FEM-FER",
+   "Estádio da Nora",
+   "Ferreiras, Albufeira",
+   "natural",
+   "105 x 68 m"
+  ],
+  [
+   "FEM-GUI",
+   "Campo n.º 2 do Complexo Desportivo Arsénio Catuna",
+   "Guia, Albufeira",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "FEM-EST",
+   "Campo n.º 2 do Centro de Treinos e Formação Desportiva",
+   "Estoril",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "FEM-ESP",
+   "Estádio Padre Sá Pereira",
+   "Esposende",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "FEM-PDA",
+   "Parque de Jogos de Porto d'Ave",
+   "Taíde, Póvoa de Lanhoso",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "FEM-CER",
+   "Estádio Municipal Rafael Pedreira",
+   "Lovelhe, Vila Nova de Cerveira",
+   "sintético",
+   "101 x 67 m"
+  ],
+  [
+   "FEM-CRE",
+   "Campo da Bela",
+   "Crespos, Braga",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "FEM-FRZ",
+   "Parque de Jogos do Faial",
+   "Prado, Vila Verde",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "FEM-ICA",
+   "Complexo do Centro Cultural e Desportivo Ancorense",
+   "Vila Praia de Âncora",
+   "sintético",
+   "98 x 56 m"
+  ],
+  [
+   "FEM-MER",
+   "Campo de Jogos do GD Frossos",
+   "Frossos, Braga",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "FEM-MEG",
+   "Campo 2 do Complexo Desportivo Comendador Rui Solheiro",
+   "Melgaço",
+   "sintético",
+   "100 x 68 m"
+  ],
+  [
+   "FEM-ROR",
+   "Complexo Desportivo e Social de Roriz",
+   "Roriz",
+   "sintético",
+   "104 x 65 m"
+  ],
+  [
+   "FEM-VZE",
+   "Zona Desportiva de Felgueiras",
+   "Felgueiras",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "FEM-AGN",
+   "Campo do Águias Negras de Tabuadelo",
+   "Tabuadelo, Guimarães",
+   "sintético",
+   "100 x 56 m"
+  ],
+  [
+   "FEM-TAD",
+   "Campo da Seara",
+   "Tadim, Braga",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "FEM-DAV",
+   "Campo da Longra",
+   "Cunha, Braga",
+   "sintético",
+   "100 x 60 m"
+  ],
+  [
+   "FEM-MOR",
+   "Campo n.º 2 do Moreirense FC",
+   "Moreira de Cónegos",
+   "sintético",
+   "102 x 64 m"
+  ],
+  [
+   "FEM-RAB",
+   "Campo de treinos n.º 1 do Rio Ave FC",
+   "Vila do Conde",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "FEM-NOG",
+   "Estádio Municipal de Nogueira",
+   "Nogueira, Maia",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "FEM-ROMB",
+   "Recinto Desportivo Casa de Romariz",
+   "Meinedo, Lousada",
+   "sintético",
+   "105 x 65 m"
+  ],
+  [
+   "FEM-LAV",
+   "Complexo Desportivo de Lavra",
+   "Lavra, Matosinhos",
+   "sintético",
+   "100 x 68 m"
+  ],
+  [
+   "FEM-PAC",
+   "Campo de treinos n.º 1 do FC Paços de Ferreira",
+   "Paços de Ferreira",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "FEM-SRO",
+   "Campo de Jogos de São Mamede do Coronado",
+   "São Mamede do Coronado, Trofa",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "FEM-ERM",
+   "Estádio dos Sonhos",
+   "Ermesinde",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "FEM-CMA",
+   "Estádio Dr. Costa Lima",
+   "Castêlo da Maia",
+   "sintético",
+   "104 x 64 m"
+  ],
+  [
+   "FEM-FRE",
+   "Campo de treinos n.º 2 do SC Freamunde",
+   "Freamunde",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "FEM-CRU",
+   "Campo Municipal do Outeiro",
+   "Porto",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "FEM-PRD",
+   "Complexo Desportivo do FC Parada",
+   "Parada de Todeia, Paredes",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "FEM-BAI",
+   "Estádio do Prenhô",
+   "Baião",
+   "sintético",
+   "104 x 64 m"
+  ],
+  [
+   "FEM-BOA",
+   "Parque Desportivo de Ramalde, Inatel",
+   "Ramalde, Porto",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "FEM-PER",
+   "Estádio Quinta da Pena",
+   "Perosinho, Vila Nova de Gaia",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "FEM-SMT",
+   "Campo Manuel Emílio Santos",
+   "São Martinho",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "FEM-PEN",
+   "Campo de treinos n.º 1 do FC Penafiel",
+   "Penafiel",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "FEM-MRC",
+   "Estádio Municipal do Marco de Canaveses, campo sintético",
+   "Marco de Canaveses",
+   "sintético",
+   "97 x 54 m"
+  ],
+  [
+   "FEM-CUC",
+   "Complexo Desportivo Municipal de Vila de Cucujães",
+   "Cucujães",
+   "sintético",
+   "100 x 68 m"
+  ],
+  [
+   "FEM-LOB",
+   "Campo São Tiago de Lobão",
+   "Lobão, Santa Maria da Feira",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "FEM-ARG",
+   "Campo do Centro Social de Argoncilhe",
+   "Argoncilhe, Santa Maria da Feira",
+   "sintético",
+   "102 x 65 m"
+  ],
+  [
+   "FEM-PBR",
+   "Estádio D. Zulmira Sá e Silva",
+   "Paços de Brandão",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "FEM-LRO",
+   "Campo ARC Loureiro",
+   "Loureiro",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "FEM-ARO",
+   "Campo das Relvas",
+   "Mansores, Arouca",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "FEM-LOU",
+   "Academia Forte Paixão",
+   "Lourosa",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "FEM-RMA",
+   "Estádio da Baralha",
+   "Rio Mau",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "FEM-ADE",
+   "Complexo Desportivo da AD Estação",
+   "Covilhã",
+   "sintético",
+   "100 x 68 m"
+  ],
+  [
+   "FEM-NEG",
+   "Campo 1 do Complexo Desportivo NEGE",
+   "Gafanha da Encarnação",
+   "sintético",
+   "105 x 66 m"
+  ],
+  [
+   "FEM-CAD",
+   "Parque de Jogos Desportivo Fujanco",
+   "Cadima",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "FEM-VGF",
+   "Campo de Jogos Vasco da Gama",
+   "Boleiros, Maxieira",
+   "sintético",
+   "105 x 64 m"
+  ],
+  [
+   "FEM-TUR",
+   "Campo Relva da Lagoa",
+   "Turquel",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "FEM-GOU",
+   "Academia Fundação Laura Santos",
+   "Moimenta da Serra",
+   "sintético",
+   "93 x 57 m"
+  ],
+  [
+   "FEM-ACV",
+   "Campo 1.º de Maio, Fontelo",
+   "Viseu",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "FEM-ILH",
+   "Campo das Lagoas",
+   "Ilha",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "FEM-MAL",
+   "Campo José Alegre, n.º 2 da Malveira",
+   "Malveira",
+   "sintético",
+   "90 x 54 m"
+  ],
+  [
+   "FEM-ADF",
+   "Campo Luís Duarte",
+   "Caldas da Rainha",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "FEM-VPI",
+   "Estádio Municipal da Venda do Pinheiro",
+   "Venda do Pinheiro",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "FEM-PAL",
+   "Parque de Jogos Acílio Rocha",
+   "Porto Alto",
+   "sintético",
+   "100 x 65 m"
+  ],
+  [
+   "FEM-OUQ",
+   "Complexo Desportivo Ribeiro Ferreira",
+   "Vila Chã de Ourique",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "FEM-SPE",
+   "Campo Formigal José Maria Santos",
+   "São Pedro da Cadeira",
+   "sintético",
+   "99 x 66 m"
+  ],
+  [
+   "FEM-MOC",
+   "Campo de Futebol da CCRD Moçarriense",
+   "Moçarria",
+   "sintético",
+   "100 x 65 m"
+  ],
+  [
+   "FEM-SAC",
+   "Campo n.º 1 do Complexo Desportivo Elias Pereira",
+   "Sacavém",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "FEM-CPI",
+   "Campo n.º 3 do Complexo Desportivo de Rio Maior",
+   "Rio Maior",
+   "sintético",
+   "102 x 64 m"
+  ],
+  [
+   "FEM-CAC",
+   "Campo 1 da Academia do Jogador",
+   "Odivelas",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "FEM-STC",
+   "Campo de Futebol Bom Jesus",
+   "Rabo de Peixe",
+   "sintético",
+   "104,9 x 67,9 m"
+  ],
+  [
+   "FEM-LPS",
+   "Campo de Futebol de Vila Fria",
+   "Porto Salvo",
+   "sintético",
+   "95 x 55 m"
+  ],
+  [
+   "FEM-VPP",
+   "Campo José Silva Calisto",
+   "Pico da Pedra",
+   "sintético",
+   "101 x 65 m"
+  ],
+  [
+   "FEM-ALV",
+   "Campo 1 do Centro de Treinos do FC Alverca",
+   "Alverca",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "FEM-AMA",
+   "Estádio Municipal de Oeiras Mário Wilson",
+   "Oeiras",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "FEM-BEL",
+   "Campo Major Baptista da Silva",
+   "Lisboa",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "FEM-BAR",
+   "Campo da Verderena",
+   "Barreiro",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "FEM-MTJ",
+   "Campo da Liberdade",
+   "Montijo",
+   "sintético",
+   "104 x 68 m"
+  ],
+  [
+   "FEM-SEI",
+   "Estádio Municipal do Bravo",
+   "Seixal",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "FEM-RPB",
+   "Complexo Municipal de Atletismo",
+   "Setúbal",
+   "natural",
+   "100 x 64 m"
+  ],
+  [
+   "FEM-GUS",
+   "Estádio 1.º de Maio",
+   "Montemor-o-Novo",
+   "sintético",
+   "100 x 67 m"
+  ],
+  [
+   "FEM-LGC",
+   "Campo n.º 2 da Academia do Lusitano GC",
+   "Évora",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "FEM-RTI",
+   "Complexo Desportivo de Rio Tinto",
+   "Rio Tinto",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "FEM-BRAB",
+   "Campo n.º 2 da Cidade Desportiva do SC Braga",
+   "Dume, Braga",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "FEM-ALB",
+   "Estádio Municipal António Augusto Martins Pereira",
+   "Albergaria-a-Velha",
+   "sintético",
+   "103 x 67 m"
+  ],
+  [
+   "FEM-FAM",
+   "Campo n.º 1 da Academia do FC Famalicão",
+   "Esmeriz",
+   "sintético",
+   "102 x 66 m"
+  ],
+  [
+   "FEM-GIL",
+   "Complexo Desportivo de São Martinho",
+   "São Martinho de Vila Frescainha, Barcelos",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "FEM-JUV",
+   "Campo José Maria Neto",
+   "Ponte de Vagos",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "FEM-SLBB",
+   "Campo n.º 5 do Benfica Campus",
+   "Seixal",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "FEM-SCPB",
+   "Campo n.º 5 do Estádio Universitário",
+   "Lisboa",
+   "sintético",
+   "100 x 65 m"
+  ],
+  [
+   "FEM-OUR",
+   "Campo da Caridade",
+   "Ourém",
+   "sintético",
+   "102 x 64 m"
+  ],
+  [
+   "FEM-FUT",
+   "Estádio Francisco Lázaro",
+   "Lisboa",
+   "sintético",
+   "100 x 65 m"
+  ],
+  [
+   "FEM-SET",
+   "Complexo Municipal de Atletismo",
+   "Setúbal",
+   "natural",
+   "100 x 64 m"
+  ],
+  [
+   "FEM-REAL",
+   "Campo n.º 2 do Real SC",
+   "Massamá, Queluz",
+   "sintético",
+   "100 x 64 m"
   ]
  ],
- "fonte_fpf": "Programas de jogos da FPF: CO 35 (16/07/2026, Liga 3, 1.ª fase), CO 53 (25/07/2026, Campeonato de Portugal, 1.ª fase), CO 60 (28/07/2026, Liga BPI, 1.ª fase), CO 134 (20/08/2026, Sub-17 II), CO 138 (21/08/2026, Liga Feminina Sub-17, 1.ª fase), CO 413 (Liga Feminina Sub-19, 2.ª fase), CO 429 (21/12/2026, Sub-17 II, 2.ª fase), CO 438 (23/12/2026, Liga Next Gen, 2.ª fase), CO 443 (23/12/2026, Sub-19 II, 2.ª fase) e CO 446 (24/12/2026, Sub-17 I, 2.ª fase)",
+ "fonte_fpf": "Programas de jogos da FPF: CO 35 (16/07/2026, Liga 3, 1.ª fase), CO 53 (25/07/2026, Campeonato de Portugal, 1.ª fase), CO 60 (28/07/2026, Liga BPI, 1.ª fase), CO 134 (20/08/2026, Sub-17 II), CO 138 (21/08/2026, Liga Feminina Sub-17, 1.ª fase), CO 142 (II Divisão feminina, 1.ª fase), CO 191 (08/09/2026, III Divisão feminina, 1.ª fase), CO 192 (IV Divisão feminina, 1.ª fase), CO 413 (Liga Feminina Sub-19, 2.ª fase), CO 429 (21/12/2026, Sub-17 II, 2.ª fase), CO 438 (23/12/2026, Liga Next Gen, 2.ª fase), CO 443 (23/12/2026, Sub-19 II, 2.ª fase) e CO 446 (24/12/2026, Sub-17 I, 2.ª fase)",
  "jovens": {
   "S2-AVS": "S27-AVS",
   "S19-FAM": "S27-FAM",
@@ -2740,7 +3391,29 @@
   "S2-VIZ": "S27-VIZ",
   "S2-CPI": "S17-CPI",
   "F29-FAMB": "F19-FAM",
-  "F29-ALBB": "F19-ALB"
+  "F29-ALBB": "F19-ALB",
+  "F29-GIL": "FEM-GIL",
+  "F29-AGN": "FEM-AGN",
+  "F29-LXS": "FEM-LXS",
+  "F29-NOG": "FEM-NOG",
+  "F29-ALN": "FEM-ALN",
+  "F29-ERM": "FEM-ERM",
+  "F29-SRO": "FEM-SRO",
+  "F29-BOA": "FEM-BOA",
+  "F29-ARG": "FEM-ARG",
+  "F29-ACV": "FEM-ACV",
+  "F29-ACA": "FEM-ACA",
+  "F29-JUV": "FEM-JUV",
+  "F29-CAD": "FEM-CAD",
+  "F29-NEG": "FEM-NEG",
+  "F29-VGF": "FEM-VGF",
+  "F29-ILH": "FEM-ILH",
+  "F29-ADF": "FEM-ADF",
+  "F29-CPI": "FEM-CPI",
+  "F29-ALV": "FEM-ALV",
+  "F29-FER": "FEM-FER",
+  "F29-EST": "FEM-EST",
+  "F29-GUI": "FEM-GUI"
  },
  "distrital": [
   [
@@ -2907,18 +3580,6 @@
  "fonte_distrital": "AF Setúbal, calendário da Taça Joaquim José Sousa Marques 2026/27 (05/08/2026). Medida em falta: União SC (não vem) e CRI (vem 60 x 40, que não serve para futebol de 11).",
  "vistos": [
   [
-   "FEM-CPI",
-   "Campo n.º 3 do Complexo Desportivo de Rio Maior",
-   "Rio Maior",
-   null
-  ],
-  [
-   "FEM-SAC",
-   "Complexo Desportivo Elias Pereira, campo n.º 1",
-   "Sacavém",
-   null
-  ],
-  [
    "F29-SMC",
    "Complexo Desportivo da Murteira, campo n.º 2",
    "Samora Correia",
@@ -2929,12 +3590,6 @@
    "Campo de Jogos General Barnabé António Ferreira",
    "Negrais",
    null
-  ],
-  [
-   "FEM-PEN",
-   "Campo sintético do FC Penafiel",
-   "Penafiel",
-   "sintético"
   ],
   [
    "F29-SIN",

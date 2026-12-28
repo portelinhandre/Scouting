@@ -7139,7 +7139,11 @@
   "resultados": []
  },
  "programa": {
-  "fonte": "Programa de jogos da FPF: CO 60 (28/07/2026, Liga BPI).",
-  "fbpi": "15h00"
+  "fonte": "Programas de jogos da FPF: CO 60 (28/07/2026, Liga BPI), CO 142 (II Divisão) e CO 191 (08/09/2026, III Divisão).",
+  "fbpi": "15h00",
+  "fiii-n": "15h00",
+  "fiii-s": "15h00",
+  "fii-n": "15h00",
+  "fii-s": "15h00"
  }
 }
