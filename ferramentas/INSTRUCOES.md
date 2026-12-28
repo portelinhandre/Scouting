@@ -358,7 +358,7 @@ A plataforma é para árbitros prepararem jogos. Escreve sempre com neutralidade
 ## Plano de Jogo (`plano.js`)
 
 - Abre em `#plano/CASA/FORA`, a partir do botão "Fazer plano de jogo" na página de cada jogo, e cria PDF ou PowerPoint para a equipa de arbitragem.
-- As regras de cada prova estão em `REG`, com o número do artigo do regulamento de 2026/27. Quando sair um regulamento novo, atualizar aí. A Taça de Promoção feminina (`fiv-taca`) não tem regras porque falta o regulamento.
+- As regras de cada prova estão em `REG`, com o número do artigo do regulamento de 2026/27. Quando sair um regulamento novo, atualizar aí. A Taça de Promoção feminina (`fiv-taca`) segue o regulamento próprio de 2026/27; a bola e os elementos obrigatórios do banco são os da prova de acesso (IV Divisão).
 - As frases finais estão em `FR`. São originais: não juntar frases de outras pessoas sem confirmar o autor.
 - Nomes, fotografias, horários e notas ficam só no aparelho de quem usa (`localStorage`). Nunca os gravar no repositório.
 - A camisola e as meias da equipa de arbitragem (`AR` e `MEI`, em `index.html`) têm o mesmo comportamento: escolha automática da cor que menos se confunde com as equipas (`choque`, `choqueM`), aviso e escolha guardada por jogo no aparelho (`arb:` e `meias:`), partilhada entre a página do jogo e o plano.
