@@ -35,7 +35,7 @@ function telaPpt(){
   img(u,x,y,w,h){u&&s.addImage({data:u,x,y,w,h})},
   texto(t,x,y,w,h,o={}){t=String(t??'');if(!t)return;const z=cabe(t,w,h,o.s||14,o.b||o.t?700:400,'Arial,"Liberation Sans",sans-serif',o.uma);
    s.addText(t,{x,y,w,h,margin:0,fontFace:o.t?'Arial Narrow':'Arial',fontSize:z,bold:!!(o.b||o.t),color:H(o.c||INK),align:{c:'center',r:'right'}[o.a]||'left',valign:{m:'middle',b:'bottom'}[o.v]||'top'})},
-  async fim(titulo){p.title=titulo;return p.write({outputType:'blob'})}};
+  async fim(titulo){p.title=titulo;return new Blob([await p.write({outputType:'blob'})],{type:'application/vnd.openxmlformats-officedocument.presentationml.presentation'})/* sem este tipo o iPhone guarda como .zip */}};
 }
 
 window.EXP={T:{pdf:()=>telaPdf(),ppt:()=>telaPpt(),libs:t=>Promise.all([...LIBS[t].map(script),...(document.fonts?['600 20px Oswald','400 16px "Public Sans"','700 16px "Public Sans"'].map(f=>document.fonts.load(f).catch(()=>0)):[])]),imagem,cabe,linhas}};
