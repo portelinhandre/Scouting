@@ -2,6 +2,7 @@
 Cada clube: [campo, localidade, relvado ou null, [siglas que lá jogam], [siglas do mesmo clube noutros escalões]].
 "fpf": campos indicados nos programas de jogos da FPF [sigla, campo, localidade, relvado, medidas]; valem mais do que os outros
 e servem de sugestão para os outros escalões masculinos de formação do mesmo clube ("jovens").
+"distrital": relvado e medidas do campo de cada equipa sénior da AF Setúbal [sigla, relvado, medidas ou null]; o nome do campo vem do dados.json.
 As segundas aparecem na página como "campo principal do clube", com aviso para confirmar.'''
 import json,os
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));A=lambda f:json.load(open(os.path.join(R,f)))
@@ -22,5 +23,9 @@ for t,k in B['jovens'].items():
     assert t in T and t not in S,t
     o[t]=[S[k][0],S[k][1],1]
 o.update(S)
+E={t:e for p in A('dados.json')['provas'] for t,e in p['equipas'].items()}
+for t,r,m in B['distrital']:
+    assert t in E and t not in o,t
+    o[t]=[E[t]['campo'],r,3,m]
 json.dump(o,open(os.path.join(R,'campos.json'),'w'),ensure_ascii=False,separators=(',',':'))
 print(len(o),'equipas com campo')
