@@ -144,17 +144,37 @@ if F2:
 TN=B.get('tn')   # Taça Nacional de Promoção: as equipas da IV Divisão que não passaram à 2.ª fase
 if TN:
     ap={K(t) for k in('norte','sul') for t in F2[k]['equipas']};W={k:(e,p) for p in out if p.get('f3') for k,e in p['equipas'].items() if k not in ap}
-    ja=[t for q in TN['jogos'] for t in q[1:3] if q[4]==1]
-    if len(ja)!=len(set(ja)): erros.append('Taça de Promoção: equipa repetida na 1.ª jornada')
-    if {K(t) for t in ja}-set(W): erros.append(f"Taça de Promoção: equipas fora da lista "+str({K(t) for t in ja}-set(W)))
-    jt=lambda q:dict(data=q[0],casa=K(q[1]),fora=K(q[2]),golos=q[3],j=q[4],**({'hora':q[5]} if len(q)>5 else {}))
-    x['fase3'].append(dict(id=TN['id'],fem=True,nivel=F2['nivel'],escalao='Seniores femininos',nome='Taça Nacional de Promoção',curto='IV Divisão, Taça de Promoção',titulo='Taça Nacional Feminina de\u00a0Promoção',lead='As equipas da IV Divisão que não passaram à 2.ª fase.',resumo='A partir de 9 de janeiro',texto=TN['texto'],
-      eq={k:dict(nome=e['nome'],curto=e['curto'],sig=e['sig'],emblema=e['emblema'],serie=p['id'][-1].upper(),leg=f"{e['pos']}.º na Série {p['id'][-1].upper()} da IV Divisão") for k,(e,p) in W.items()},
-      series=[dict(nome='1.ª jornada',texto=f"A 9 de janeiro. Conhecemos {len(TN['jogos'])} jogos, só um com hora confirmada. O adversário do Moçarriense e as jornadas seguintes estão por confirmar. O Alverca, o Atlético Malveira e o Vitória Pico da Pedra não aparecem nos jogos conhecidos.",tabela=[dict(t=k,j=0,v=0,e=0,d=0,gm=0,gs=0,pts=0) for k in W],jogos=[jt(q) for q in TN['jogos']])]))
+    if sorted(K(t) for l in TN['series'].values() for t in l.split())!=sorted(W): erros.append('Taça de Promoção: as equipas das séries não são as que ficaram fora da 2.ª fase')
+    RS={(r[0],r[1]):r for r in TN['resultados']}   # [casa, fora, [golos, golos], data ou null]
+    sr=[];jgs={}
+    for n,l in TN['series'].items():
+        L=l.split();JJ=[]
+        for i,m in enumerate(TN['matriz']):   # a 2.ª volta é a mesma jornada mais 5, com a casa trocada
+            for q in m.split():
+                a,c=[L[int(z)-1] for z in q.split('-')]
+                for x_,y_,j in((a,c,i+1),(c,a,i+6)):
+                    r=RS.pop((x_,y_),None);h=TN['horas'].get(x_+'-'+y_);d=(r and r[3]) or TN['datas'][j-1]
+                    if r and d>hoje: erros.append(f'Taça de Promoção: resultado com data futura {x_}-{y_}')
+                    JJ.append(dict(data=d,casa=K(x_),fora=K(y_),golos=r[2] if r else None,j=j,**({'hora':h} if h else {})))
+        JJ.sort(key=lambda q:(q['data'],q['j']))
+        if len({(q['casa'],q['fora']) for q in JJ})!=30: erros.append(f'Taça de Promoção, Série {n}: calendário incompleto')
+        T={t:dict(t=K(t),j=0,v=0,e=0,d=0,gm=0,gs=0,pts=0) for t in L}
+        for q in JJ:
+            if q['golos']:
+                for t,(m,g) in((q['casa'][4:],q['golos']),(q['fora'][4:],q['golos'][::-1])):
+                    y=T[t];y['j']+=1;y['v']+=m>g;y['e']+=m==g;y['d']+=m<g;y['gm']+=m;y['gs']+=g;y['pts']+=3*(m>g)+(m==g)
+        tb=ordenar(T,[(q['casa'][4:],q['fora'][4:],q['golos']) for q in JJ])
+        for t in L: jgs[K(t)]=(len(sr),n,[K(a) for a in L if a!=t],[q for q in JJ if K(t) in(q['casa'],q['fora'])],next(dict(y,pos=i) for i,y in enumerate(tb,1) if y['t']==K(t)))
+        sr.append(dict(nome='Série '+n,texto='Seis equipas, todas contra todas a duas voltas, em 10 jornadas, de 9 de janeiro a 21 de março.',tabela=tb,jogos=JJ))
+    if RS: erros.append(f'Taça de Promoção: resultados fora do calendário {list(RS)}')
+    x['fase3'].append(dict(id=TN['id'],fem=True,nivel=F2['nivel'],escalao='Seniores femininos',nome='Taça Nacional de Promoção',curto='IV Divisão, Taça de Promoção',titulo='Taça Nacional Feminina de\u00a0Promoção',lead='As equipas da IV Divisão que não passaram à 2.ª fase, em nove séries.',resumo='Nove séries, 54 equipas, a partir de 9 de janeiro',texto=TN['texto'],
+      eq={k:dict(nome=e['nome'],curto=e['curto'],sig=e['sig'],emblema=e['emblema'],serie=p['id'][-1].upper(),leg=f"{e['pos']}.º na Série {p['id'][-1].upper()} da IV Divisão") for k,(e,p) in W.items()},series=sr))
     for p in out:
         if p.get('f3'):
             p['tn']=TN['id']
             for k,e in p['equipas'].items():
-                if k in W: e['f3']=dict(id=TN['id'],si=0,serie=None,adv=[],jogos=[jt(q) for q in TN['jogos'] if k in(K(q[1]),K(q[2]))])
+                if k in jgs:
+                    si,n,adv,js,z=jgs[k];e['f3']=dict(id=TN['id'],si=si,serie=None,adv=adv,jogos=js)
+                    if z['j']: e['f3']['reg']=z
 if erros: print('ERRO:','\n'.join(erros));sys.exit(1)
 json.dump(dict(atualizado=hoje,provas=out,**x),open(os.path.join(R,'feminino.json'),'w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'));print('escrito')

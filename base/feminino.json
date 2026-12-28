@@ -6697,184 +6697,40 @@
  },
  "tn": {
   "id": "fiv-taca",
-  "texto": "Todos contra todos em cada série. O primeiro de cada série e os sete melhores segundos, 16 equipas ao todo, seguem para uma 2.ª fase a eliminar. Falta confirmar a divisão das equipas pelas séries.",
-  "jogos": [
-   [
-    "2027-01-09",
-    "PAL",
-    "SAC",
-    null,
-    1
-   ],
-   [
-    "2027-01-09",
-    "CAC",
-    "STC",
-    null,
-    1
-   ],
-   [
-    "2027-01-09",
-    "ERM",
-    "BOA",
-    null,
-    1
-   ],
-   [
-    "2027-01-09",
-    "CRU",
-    "PRD",
-    null,
-    1
-   ],
-   [
-    "2027-01-09",
-    "BAI",
-    "PER",
-    null,
-    1
-   ],
-   [
-    "2027-01-09",
-    "GOU",
-    "VGF",
-    null,
-    1
-   ],
-   [
-    "2027-01-09",
-    "ADE",
-    "ACV",
-    null,
-    1,
-    "15h00"
-   ],
-   [
-    "2027-01-09",
-    "NEG",
-    "LRO",
-    null,
-    1
-   ],
-   [
-    "2027-01-09",
-    "RMA",
-    "PBR",
-    null,
-    1
-   ],
-   [
-    "2027-01-09",
-    "SMT",
-    "CUC",
-    null,
-    1
-   ],
-   [
-    "2027-01-09",
-    "ARG",
-    "ARO",
-    null,
-    1
-   ],
-   [
-    "2027-01-09",
-    "TAD",
-    "ROR",
-    null,
-    1
-   ],
-   [
-    "2027-01-09",
-    "SPE",
-    "VPI",
-    null,
-    1
-   ],
-   [
-    "2027-01-09",
-    "TUR",
-    "OUQ",
-    null,
-    1
-   ],
-   [
-    "2027-01-09",
-    "FRE",
-    "SRO",
-    null,
-    1
-   ],
-   [
-    "2027-01-09",
-    "LAV",
-    "NOG",
-    null,
-    1
-   ],
-   [
-    "2027-01-09",
-    "CMA",
-    "ROMB",
-    null,
-    1
-   ],
-   [
-    "2027-01-09",
-    "CRE",
-    "ICA",
-    null,
-    1
-   ],
-   [
-    "2027-01-09",
-    "MER",
-    "MEG",
-    null,
-    1
-   ],
-   [
-    "2027-01-09",
-    "CER",
-    "FRZ",
-    null,
-    1
-   ],
-   [
-    "2027-01-09",
-    "DAV",
-    "VZE",
-    null,
-    1
-   ],
-   [
-    "2027-01-09",
-    "FRR",
-    "RAB",
-    null,
-    1
-   ],
-   [
-    "2027-01-09",
-    "MTJ",
-    "LGC",
-    null,
-    1
-   ],
-   [
-    "2027-01-09",
-    "BAR",
-    "SEI",
-    null,
-    1
-   ],
-   [
-    "2027-01-09",
-    "GUS",
-    "AMA",
-    null,
-    1
-   ]
-  ]
+  "texto": "O primeiro de cada série e os sete melhores segundos, 16 equipas ao todo, seguem para a 2.ª fase, em duas séries de oito por localização, com eliminatórias de um só jogo até à final.",
+  "series": {
+   "A": "CRE MEG ICA CER FRZ MER",
+   "B": "TAD VZE ROR FRR RAB DAV",
+   "C": "CMA NOG ROMB FRE SRO LAV",
+   "D": "ERM PER BOA CRU PRD BAI",
+   "E": "RMA ARO PBR SMT CUC ARG",
+   "F": "GOU LRO VGF ADE ACV NEG",
+   "G": "MAL VPI MOC TUR OUQ SPE",
+   "H": "VPP SAC ALV CAC STC PAL",
+   "I": "BAR LGC SEI GUS AMA MTJ"
+  },
+  "matriz": [
+   "1-3 4-5 6-2",
+   "3-6 5-1 2-4",
+   "3-5 1-2 6-4",
+   "6-5 2-3 4-1",
+   "5-2 3-4 1-6"
+  ],
+  "datas": [
+   "2027-01-09",
+   "2027-01-17",
+   "2027-01-30",
+   "2027-02-07",
+   "2027-02-14",
+   "2027-02-21",
+   "2027-02-28",
+   "2027-03-06",
+   "2027-03-14",
+   "2027-03-21"
+  ],
+  "horas": {
+   "ADE-ACV": "15h00"
+  },
+  "resultados": []
  }
 }
