@@ -2202,9 +2202,478 @@
    "Guimarães",
    "natural",
    "100 x 65 m"
+  ],
+  [
+   "F17-SLB",
+   "Campo n.º 5 do Benfica Campus",
+   "Seixal",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "F17-VAL",
+   "Complexo Desportivo de Valadares",
+   "Vila Nova de Gaia",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "F17-TOR",
+   "Campo 2 da Academia Torreense, Arenes",
+   "Torres Vedras",
+   "sintético",
+   "102 x 66 m"
+  ],
+  [
+   "F17-FEI",
+   "Campo n.º 6 do Complexo Rodrigo Nunes",
+   "Santa Maria da Feira",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "F17-AMO",
+   "Parque do Serrado",
+   "Amora",
+   "sintético",
+   "102 x 65 m"
+  ],
+  [
+   "F17-SEI",
+   "Estádio Municipal do Bravo",
+   "Seixal",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "F17-LPS",
+   "Campo de Futebol da Laje",
+   "Porto Salvo",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "F17-RTI",
+   "Complexo Desportivo de Rio Tinto",
+   "Rio Tinto",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "F17-FCP",
+   "Centro de Treinos Jorge Costa, campo sintético",
+   "Crestuma, Vila Nova de Gaia",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "F17-SCP",
+   "Campo n.º 5 do Estádio Universitário",
+   "Lisboa",
+   "sintético",
+   "100 x 65 m"
+  ],
+  [
+   "F17-EST",
+   "Campo n.º 2 do Centro de Treinos e Formação Desportiva",
+   "Estoril",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "F17-BRA",
+   "Campo n.º 2 da Cidade Desportiva do SC Braga",
+   "Dume, Braga",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "NAC-BRB",
+   "Estádio Amélia Morais",
+   "Dume, Braga",
+   "natural",
+   "105 x 68 m"
+  ],
+  [
+   "NAC-MAI",
+   "Estádio Municipal Dr. José Vieira de Carvalho",
+   "Maia",
+   "natural",
+   "104 x 64 m"
+  ],
+  [
+   "NAC-BRI",
+   "Parque de Jogos do Brito SC",
+   "Brito, Guimarães",
+   "sintético",
+   "102 x 64 m"
+  ],
+  [
+   "NAC-BRG",
+   "Estádio Municipal de Bragança",
+   "Bragança",
+   "natural",
+   "104 x 67 m"
+  ],
+  [
+   "NAC-CEL",
+   "Estádio Municipal de Celorico de Basto",
+   "Celorico de Basto",
+   "sintético",
+   "105 x 67 m"
+  ],
+  [
+   "NAC-MON",
+   "Estádio Dr. Diogo Alves Vaz Pereira",
+   "Montalegre",
+   "natural",
+   "100 x 64 m"
+  ],
+  [
+   "NAC-VIN",
+   "Estádio Municipal de Vinhais",
+   "Vinhais",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "NAC-MFO",
+   "Estádio dos Moinhos Novos",
+   "Póvoa de Lanhoso",
+   "natural",
+   "103 x 64 m"
+  ],
+  [
+   "NAC-REB",
+   "Complexo Desportivo de Azevido",
+   "Rebordosa",
+   "natural",
+   "105 x 68 m"
+  ],
+  [
+   "NAC-TIR",
+   "Estádio Abel Alves de Figueiredo",
+   "Santo Tirso",
+   "natural",
+   "105 x 66 m"
+  ],
+  [
+   "NAC-LIM",
+   "Campo do Cruzeiro",
+   "Ponte de Lima",
+   "sintético",
+   "105 x 65 m"
+  ],
+  [
+   "NAC-CHB",
+   "Complexo Desportivo Francisco Carvalho",
+   "Santa Cruz, Chaves",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "NAC-PBA",
+   "Campo Municipal de Ponte da Barca",
+   "Ponte da Barca",
+   "sintético",
+   "103 x 66 m"
+  ],
+  [
+   "NAC-VIM",
+   "Estádio Municipal de Vila Meã",
+   "Vila Meã",
+   "natural",
+   "105 x 65 m"
+  ],
+  [
+   "NAC-CAS",
+   "Complexo Desportivo de Castro Daire",
+   "Castro Daire",
+   "sintético",
+   "105 x 65 m"
+  ],
+  [
+   "NAC-OVA",
+   "Estádio Marques da Silva",
+   "Ovar",
+   "natural",
+   "100 x 64 m"
+  ],
+  [
+   "NAC-CIN",
+   "Estádio Municipal Prof. Cerveira Pinto",
+   "Cinfães",
+   "natural",
+   "100 x 64 m"
+  ],
+  [
+   "NAC-SOU",
+   "Estádio 1.º de Dezembro",
+   "Foz do Sousa, Gondomar",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "NAC-MAC",
+   "Estádio de Machico",
+   "Machico",
+   "natural",
+   "102 x 65 m"
+  ],
+  [
+   "NAC-ECA",
+   "Campo Municipal dos Prazeres",
+   "Calheta",
+   "sintético",
+   "104 x 66 m"
+  ],
+  [
+   "NAC-SAJ",
+   "Estádio Conde Dias Garcia",
+   "São João da Madeira",
+   "natural",
+   "103 x 67 m"
+  ],
+  [
+   "NAC-BEI",
+   "Estádio Municipal de Aveiro",
+   "Aveiro",
+   "natural",
+   "105 x 68 m"
+  ],
+  [
+   "NAC-CAM",
+   "Estádio da Camacha",
+   "Camacha",
+   "natural",
+   "105 x 64 m"
+  ],
+  [
+   "NAC-SAL",
+   "Estádio do Bolhão",
+   "Fiães, Santa Maria da Feira",
+   "natural",
+   "100 x 64 m"
+  ],
+  [
+   "NAC-GUA",
+   "Estádio Municipal da Guarda",
+   "Guarda",
+   "natural",
+   "100 x 64 m"
+  ],
+  [
+   "NAC-ALP",
+   "Estádio Municipal de Alpendorada",
+   "Alpendorada",
+   "natural",
+   "105 x 66 m"
+  ],
+  [
+   "NAC-LAM",
+   "Estádio Comendador Henrique Amorim",
+   "Santa Maria de Lamas",
+   "natural",
+   "105 x 68 m"
+  ],
+  [
+   "NAC-FLO",
+   "Parque Desportivo do Buçaquinho",
+   "Cortegaça, Ovar",
+   "sintético",
+   "104 x 64 m"
+  ],
+  [
+   "NAC-MAL",
+   "Estádio das Seixas",
+   "Malveira",
+   "natural",
+   "105 x 66 m"
+  ],
+  [
+   "NAC-MLV",
+   "Complexo Desportivo de Cantanhede, campo principal",
+   "Cantanhede",
+   "natural",
+   "105 x 68 m"
+  ],
+  [
+   "NAC-ELV",
+   "Estádio Municipal Domingos Carrilho Patalino",
+   "Elvas",
+   "natural",
+   "105 x 68 m"
+  ],
+  [
+   "NAC-FAT",
+   "Estádio Papa Francisco",
+   "Fátima",
+   "natural",
+   "105 x 68 m"
+  ],
+  [
+   "NAC-MOR",
+   "Campo da Gandarada",
+   "Mortágua",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "NAC-NAZ",
+   "Estádio Municipal da Nazaré",
+   "Nazaré",
+   "natural",
+   "105 x 65,7 m"
+  ],
+  [
+   "NAC-NOG",
+   "Estádio de Santo António",
+   "Nogueira do Cravo, Oliveira do Hospital",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "NAC-STN",
+   "Campo Dr. Marques dos Santos",
+   "Sertã",
+   "natural",
+   "100 x 68 m"
+  ],
+  [
+   "NAC-ALB",
+   "Campo 1 do Centro de Treinos do FC Alverca",
+   "Alverca",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "NAC-FAZ",
+   "Campo n.º 2 do Complexo Desportivo Prof. José Gameiro Sousa Gomes",
+   "Fazendas de Almeirim",
+   "sintético",
+   "100 x 66 m"
+  ],
+  [
+   "NAC-NAV",
+   "Estádio Municipal José Bento Pessoa",
+   "Figueira da Foz",
+   "sintético",
+   "104,8 x 64,7 m"
+  ],
+  [
+   "NAC-USE",
+   "Campo da Portela",
+   "Santa Catarina da Serra",
+   "sintético",
+   "105 x 64 m"
+  ],
+  [
+   "NAC-OHO",
+   "Estádio Municipal de Tábua",
+   "Tábua",
+   "natural",
+   "105 x 68 m"
+  ],
+  [
+   "NAC-BCB",
+   "Estádio Municipal Vale do Romeiro",
+   "Castelo Branco",
+   "natural",
+   "101 x 65 m"
+  ],
+  [
+   "NAC-AMO",
+   "Estádio da Medideira",
+   "Amora",
+   "natural",
+   "105 x 68 m"
+  ],
+  [
+   "NAC-LAJ",
+   "Campo Municipal Manuel Linhares de Lima",
+   "Lajes",
+   "sintético",
+   "101 x 65 m"
+  ],
+  [
+   "NAC-SRP",
+   "Campo Manuel Baião, Parque Desportivo de Serpa",
+   "Serpa",
+   "sintético",
+   "100 x 65 m"
+  ],
+  [
+   "NAC-VFC",
+   "Estádio do Bonfim",
+   "Setúbal",
+   "natural",
+   "105 x 68 m"
+  ],
+  [
+   "NAC-SCB",
+   "Complexo Desportivo do Lajedo",
+   "Ponta Delgada",
+   "natural",
+   "100 x 68 m"
+  ],
+  [
+   "NAC-REA",
+   "Campo n.º 1 do Real SC",
+   "Monte Abraão",
+   "natural",
+   "103 x 66 m"
+  ],
+  [
+   "NAC-IMO",
+   "Estádio Municipal de Albufeira",
+   "Albufeira",
+   "natural",
+   "105 x 64 m"
+  ],
+  [
+   "NAC-ALJ",
+   "Estádio Municipal de Aljustrel",
+   "Aljustrel",
+   "sintético",
+   "105 x 67 m"
+  ],
+  [
+   "NAC-LAG",
+   "Estádio Capitão Josino da Costa",
+   "Lagoa",
+   "natural",
+   "101 x 67 m"
+  ],
+  [
+   "NAC-POR",
+   "Campo D. Nuno Álvares Pereira",
+   "Portel",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "NAC-SIN",
+   "Parque de Jogos do SU Sintrense",
+   "Sintra",
+   "natural",
+   "100 x 64 m"
+  ],
+  [
+   "NAC-JUV",
+   "Estádio do Juventude SC",
+   "Évora",
+   "natural",
+   "105 x 68 m"
+  ],
+  [
+   "NAC-ALC",
+   "Estádio António Almeida Correia",
+   "Alcochete",
+   "natural",
+   "105 x 68 m"
   ]
  ],
- "fonte_fpf": "Programas de jogos da FPF: CO 35 (16/07/2026, Liga 3, 1.ª fase), CO 60 (28/07/2026, Liga BPI, 1.ª fase), CO 134 (20/08/2026, Sub-17 II), CO 413 (Liga Feminina Sub-19, 2.ª fase), CO 429 (21/12/2026, Sub-17 II, 2.ª fase), CO 438 (23/12/2026, Liga Next Gen, 2.ª fase), CO 443 (23/12/2026, Sub-19 II, 2.ª fase) e CO 446 (24/12/2026, Sub-17 I, 2.ª fase)",
+ "fonte_fpf": "Programas de jogos da FPF: CO 35 (16/07/2026, Liga 3, 1.ª fase), CO 53 (25/07/2026, Campeonato de Portugal, 1.ª fase), CO 60 (28/07/2026, Liga BPI, 1.ª fase), CO 134 (20/08/2026, Sub-17 II), CO 138 (21/08/2026, Liga Feminina Sub-17, 1.ª fase), CO 413 (Liga Feminina Sub-19, 2.ª fase), CO 429 (21/12/2026, Sub-17 II, 2.ª fase), CO 438 (23/12/2026, Liga Next Gen, 2.ª fase), CO 443 (23/12/2026, Sub-19 II, 2.ª fase) e CO 446 (24/12/2026, Sub-17 I, 2.ª fase)",
  "jovens": {
   "S2-AVS": "S27-AVS",
   "S19-FAM": "S27-FAM",
@@ -2270,7 +2739,6 @@
   "S2-BOA": "S27-BOA",
   "S2-VIZ": "S27-VIZ",
   "S2-CPI": "S17-CPI",
-  "F17-RTI": "F19-RTI",
   "F29-FAMB": "F19-FAM",
   "F29-ALBB": "F19-ALB"
  },

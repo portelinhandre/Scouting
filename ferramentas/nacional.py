@@ -30,6 +30,14 @@ for S in B['series']:
             if q['j']!=MZ[(a,b)]:
                 if q['j']!=MZ[(b,a)]: er(f"{a}-{b}: jornada {q['j']}, na matriz {MZ[(a,b)]}")
                 elif q['golos'] and q['j']<=V: print(f"inversão: {S['id']} {a}-{b}, {q['j']}.ª jornada")
+    # hora do programa de jogos da FPF, só para jogos ainda na data de referência e sem hora confirmada
+    H=B['programa']['liga3' if S['liga'] else 'cp']
+    for (a,b),q in J.items():
+        if not q['golos'] and not q['hora'] and q['data']==DT[q['j']-1]:
+            h=H['hora']
+            for j_,x in H.get('desde',{}).items():
+                if q['j']>=int(j_): h=x
+            q['hora']=H['acores_hora'] if a in H.get('acores',[]) else H.get('excecoes',{}).get(f'{a}-{b}',h);q['prog']=1
     for j in range(1,2*V+1):
         w=[t for k,q in J.items() if q['j']==j for t in k]
         if sorted(w)!=sorted(L): er(f'jornada {j} não tem cada equipa uma vez')
@@ -42,7 +50,7 @@ for S in B['series']:
             if t in(a,b):
                 c=a==t;g=q['golos'];r=None
                 if g: m,s=g if c else g[::-1];r='V' if m>s else 'E' if m==s else 'D'
-                l.append(dict(j=q['j'],data=q['data'],casa=c,adv=b if c else a,golos=g,r=r,hora=q['hora'],**(dict(m=m,s=s) if g else {})))
+                l.append(dict(j=q['j'],data=q['data'],casa=c,adv=b if c else a,golos=g,r=r,hora=q['hora'],**({'prog':1} if q.get('prog') else {}),**(dict(m=m,s=s) if g else {})))
         G[t]=l
     def reg(Q):
         v,e,d=[sum(q['r']==x for q in Q) for x in'VED'];return dict(j=len(Q),v=v,e=e,d=d,gm=sum(q['m'] for q in Q),gs=sum(q['s'] for q in Q),pts=3*v+e)
@@ -105,7 +113,7 @@ for S in B['series']:
         if not em: er(f'falta o emblema de {t}')
         EQ[K(t)]=dict(sig=t,emblema=em,**{k:info[t][k] for k in('nome','curto','cor','cor2')},pos=i,reg=x,agora=None,casa=C,fora=O,zeros=z,branco=br,ratq=AT[t],rdef=DF[t],top4=top,u5=U,distancia=' '.join(d),forma=[q['r'] for q in u],fortes=P[:6],vigiar=W[:6],nota=' '.join(nota),
           res=[lim(q) for q in f],conhecidos=len(f),plantel=[dict(zip(CA,z)) for z in sorted(pq.get('j',[]),key=lambda z:-(z[4] or 0))],plantel_fonte=pq.get('fonte',''),parcial=bool(pq.get('parcial')),marcadores=mk,sem_autor=x['gm']-sg,proximos=[dict(lim(q),hora=q['hora']) for q in px],tecnica=[dict(nome=a,funcao=b) for a,b in B['tecnica'].get(t,[])],**(QP.get(t) or dict(equipamentos=[],marca='',equip_nota='')))
-    jog=[dict(j=q['j'],data=q['data'],casa=K(a),fora=K(b),golos=q['golos'],hora=q['hora']) for (a,b),q in J.items()]
+    jog=[dict(j=q['j'],data=q['data'],casa=K(a),fora=K(b),golos=q['golos'],hora=q['hora'],**({'prog':1} if q.get('prog') else {})) for (a,b),q in J.items()]
     rec=sorted((q for q in jog if q['j']==N and q['golos']),key=lambda q:q['data']);nx=[q for q in jog if q['j']==N+1];px=sorted((q for q in nx if not q['golos'] and q['data']),key=lambda q:(q['data'],q['hora'] or ''))
     C_=lambda k:EQ[k]['curto'];av=[]
     for q in jog:

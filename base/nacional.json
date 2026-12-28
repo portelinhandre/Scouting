@@ -6537,5 +6537,27 @@
    "cp3": "MAL BCB MLV NAV FAT ALB NAZ NOG STN MOR FAZ ELV USE OHO",
    "cp4": "AMO ALC LAJ POR VFC ALJ REA IMO DEZ SCB LAG SRP SIN JUV"
   }
+ },
+ "programa": {
+  "fonte": "Programas de jogos da FPF: CO 35 (Liga 3) e CO 53 (Campeonato de Portugal, 25/07/2026). Hora de cada jogo que se mantém na data de referência e ainda não tem hora confirmada em marcados. Portugal continental: nos Açores a hora do programa é a local, mais uma no continente.",
+  "liga3": {
+   "hora": "15:00"
+  },
+  "cp": {
+   "hora": "15:00",
+   "desde": {
+    "24": "16:00"
+   },
+   "excecoes": {
+    "CAM-SOU": "15:00",
+    "MAC-CAS": "15:00",
+    "ECA-CAM": "15:00"
+   },
+   "acores": [
+    "SCB",
+    "LAJ"
+   ],
+   "acores_hora": "16:00"
+  }
  }
 }

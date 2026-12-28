@@ -52,7 +52,7 @@ for S in B['provas']:
         vis.add((g['casa'],g['fora']));feito=bool(g['golos'] or g.get('des'))
         if feito and g['data'] and g['data']>hoje: erros.append(f'resultado com data futura: {g}')
         for t,a,c in((g['casa'],g['fora'],True),(g['fora'],g['casa'],False)):
-            if g['data'] and g['data']>=hoje and not feito: X[t].append(dict(j=g['j'],data=g['data'],hora=g.get('hora'),casa=c,adv=K(a)));continue
+            if g['data'] and g['data']>=hoje and not feito: X[t].append(dict(j=g['j'],data=g['data'],hora=g.get('hora'),casa=c,adv=K(a),**({'prog':1} if g.get('prog') else {})));continue
             r=None
             if g['golos']: m,s=g['golos'] if c else g['golos'][::-1];r='V' if m>s else 'E' if m==s else 'D'
             elif g.get('des'): r=g['des'] if c else {'V':'D','D':'V','E':'E'}[g['des']]
@@ -103,7 +103,7 @@ for S in B['provas']:
                 if z['j']: f3['f3']['reg']=z
         kt_=S.get('kit',{}).get(t) or KIT.get(t)
         EQ[K(t)]=dict(sig=t,emblema=True if em[t]=='FEM-'+t else em[t] or False,nome=nm[t][0],curto=nm[t][1],cor=nm[t][2],cor2=nm[t][3],pos=LUG[t],reg={c:x[c] for c in('j','v','e','d','gm','gs','pts')},agora=None,forma=u if len(u)==5 and all(u) and x['j'] is not None else [],fortes=V,vigiar=W,res=L,conhecidos=cc,proximos=sorted(X[t],key=lambda y:y['data']),distancia=None,tecnica=[dict(nome=a,funcao=f) for a,f in S['tecnica'].get(t,[])],**f3,**({'nota':S['notas'][t]} if t in S['notas'] else {}),**({'kit':kt_} if kt_ else QF.get(t,{})),**(dict(ratq=AT(t),rdef=DF(t)) if fi or cal else {}))
-    jg=lambda g:dict(j=g['j'],data=g['data'],casa=K(g['casa']),fora=K(g['fora']),golos=g['golos'],hora=g.get('hora'));FE_=[g for g in G if g['golos'] and g['data']];fut=sorted((g for g in G if g['data'] and g['data']>=hoje and not g['golos']),key=lambda g:g['data'])
+    jg=lambda g:dict(j=g['j'],data=g['data'],casa=K(g['casa']),fora=K(g['fora']),golos=g['golos'],hora=g.get('hora'),**({'prog':1} if g.get('prog') else {}));FE_=[g for g in G if g['golos'] and g['data']];fut=sorted((g for g in G if g['data'] and g['data']>=hoje and not g['golos']),key=lambda g:g['data'])
     ul=sorted((g for g in FE_ if g['j']>=jor-1),key=lambda g:(-g['j'],g['data'])) if not P else sorted(FE_,key=lambda g:(g['data'],g['j'] or 0),reverse=True)[:12]
     out.append(dict(id=S['id'],**(dict(f3=F2['id'],fase=True,final=True,**(dict(tn=TN['id']) if TN else {})) if fi else {} if P else dict(f3=F['id'],fase=True)),simples=True,fem=True,jovem=True,**({'linhas':S['linhas']} if S.get('linhas') else {}),nivel='Formação',fim=not P,parcial=True,inc=bool(P) and not cal,prova=S['prova'],curto=S['curto'],assoc='FPF, futebol feminino',escalao=S['escalao'],jornada=jor,apuram=S['apuram'],zona=S['zona'],aviso=S['aviso'],ordem=[K(t) for t in ordem],equipas=EQ,jogos={},ultimos=[jg(g) for g in ul],proxima=[jg(g) for g in fut if g['data']==fut[0]['data']] if P and fut else [],marcadores=[]))
     print(S['id'],len(FE_),'resultados;',' '.join(ordem))
