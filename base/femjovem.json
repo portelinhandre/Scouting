@@ -368,7 +368,7 @@
     },
     {
      "j": 5,
-     "data": "2026-11-01",
+     "data": "2026-10-31",
      "casa": "VSC",
      "fora": "SCP",
      "golos": [
@@ -398,7 +398,7 @@
     },
     {
      "j": 6,
-     "data": "2026-11-07",
+     "data": "2026-11-08",
      "casa": "FCP",
      "fora": "RTI",
      "golos": [
@@ -686,7 +686,7 @@
     },
     {
      "j": 10,
-     "data": "2026-12-13",
+     "data": "2026-11-22",
      "casa": "BRA",
      "fora": "ALB",
      "golos": [
@@ -756,7 +756,7 @@
     }
    ],
    "zona": "A linha separa os seis primeiros, que jogam o apuramento de campeão, dos seis da manutenção e descida.",
-   "aviso": "Só falta o Albergaria–Vitória SC, adiado para 3 de janeiro. Os seis apurados já estão decididos.",
+   "aviso": "Só falta o Albergaria–Vitória SC, adiado para 3 de janeiro. Os seis apurados já estão decididos. Os outros 65 resultados estão homologados pela FPF (comunicado oficial n.º 411).",
    "notas": {
     "ALB": "O jogo com o Vitória SC foi adiado para 3 de janeiro.",
     "VSC": "O jogo com o Albergaria foi adiado para 3 de janeiro."
