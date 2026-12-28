@@ -87,7 +87,7 @@ for S in B['series']:
     con=[dict(j=q['j'],data=q['data'],casa=K(a),fora=K(b),golos=q['golos']) for (a,b),q in J.items() if q['golos']];sm=90-len(con);ded=sum(bool(r.get('deduzido')) for r in S['resultados'])
     out.append(dict(id=S['id'],f3='s17f',simples=True,fim=True,prova=f"Nacional Sub-17, I\u00a0Divisão, Série\u00a0{S['serie']}",curto=f"Sub-17 {S['serie']}",assoc='FPF',escalao='Sub-17',jornada=18,apuram=5,
       zona='A linha separa os cinco primeiros, que seguem para o apuramento de campeão, dos cinco que jogam a manutenção.',
-      aviso='Primeira fase concluída. '+(f"Conhecem-se {len(con)} dos 90 resultados; "+('do outro' if sm==1 else f'dos outros {sm}')+' sabe-se quem ganhou ou se houve empate, mas falta o marcador.' if sm else 'Todos os 90 resultados são conhecidos.')+(f' {ded} foram deduzidos das tabelas publicadas, sem notícia direta.' if ded else ''),
+      aviso='Primeira fase concluída. '+(f"Conhecem-se {len(con)} dos 90 resultados; "+('do outro' if sm==1 else f'dos outros {sm}')+' sabe-se quem ganhou ou se houve empate, mas falta o marcador.' if sm else 'Todos os 90 resultados são conhecidos.')+(f' {ded} foram deduzidos das tabelas publicadas, sem notícia direta.' if ded else '')+(f" Resultados homologados pela FPF (comunicado oficial n.º {S['homologado']})"+(', menos Vitória FC–Torreense, da 17.ª jornada, que o comunicado traz sem resultado.' if S['id']=='s17s' else '.') if S.get('homologado') else ''),
       ordem=[K(x['t']) for x in tab],equipas=EQ,jogos={},ultimos=sorted((q for q in con if q['j']>=17),key=lambda q:-q['j']),proxima=[],marcadores=[]))
     print(S['serie'],len(con),'de 90 resultados')
 erros+=[f'equipa técnica de equipa desconhecida: {t}' for t in B['tecnica'] if t not in nomes]

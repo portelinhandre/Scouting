@@ -59,8 +59,6 @@ for S in B['series']:
         res.sort(key=lambda q:q['j']);con=[q for q in res if q['golos']]
         som=[sum(q['o'][0] for q in con),sum(q['o'][1] for q in con)];tb=[x['gm'],x['gs']];ved=[sum(q['r']==k for q in res) for k in'VED'];tv=[x['v'],x['e'],x['d']];certo=all(q['r'] for q in res)
         if (ved!=tv) if sum(ved)==x['j'] else any(p>q for p,q in zip(ved,tv)): erros.append(f'{t}: V-E-D {ved}, tabela {tv}')
-        if t=='SLB': som[1]+=1 # a tabela publicada tem mais um golo sofrido do que a soma dos resultados (ver a nota da Série D)
-        if t=='JUV': som[0]+=1 # o mesmo golo: o JUV-SLB publicado (1-5) deve ter acabado 2-5
         if tb[0] is not None and ((som!=tb) if len(con)==x['j'] else any(p>q for p,q in zip(som,tb))): erros.append(f'{t}: golos {som}, tabela {tb}')
         F,W=[],[]
         if AT[t]<=3: F.append(f"Ataque: {x['gm']} golos em {x['j']} jogos.")
@@ -93,7 +91,7 @@ for S in B['series']:
     n=len(con);de=sum(q['des'] is not None for q in J.values());ded=sum(bool(r.get('deduzido')) for r in S['resultados'])
     av=f'Primeira fase concluída. Conhecem-se {n} dos 66 resultados; '+('dos outros' if de==66-n else 'de mais')+f' {de} sabe-se quem ganhou ou se houve empate, mas falta o marcador. {ded} foram deduzidos das tabelas publicadas, sem notícia direta.'
     av=av.replace('; de mais 0 sabe-se quem ganhou ou se houve empate, mas falta o marcador','')
-    if n==66: av=f'Primeira fase concluída. Conhecem-se os {n} resultados.'+(f' {ded} foram deduzidos das tabelas publicadas, sem notícia direta.' if ded else '')
+    if n==66: av=f'Primeira fase concluída. Conhecem-se os {n} resultados.'+(f" Resultados homologados pela FPF (comunicado oficial n.º {S['homologado']})"+'.' if S.get('homologado') else '')+(f' {ded} foram deduzidos das tabelas publicadas, sem notícia direta.' if ded else '')
     out.append(dict(id=S['id'],f3='s27f',simples=True,fim=True,prova=f"Nacional Sub-17, II\u00a0Divisão, Série\u00a0{S['serie']}",curto=f"II Div. Série {S['serie']}",assoc='FPF',escalao='Sub-17',jornada=11,apuram=2,zona=S['zona'],
       aviso=av+(' '+S['nota'] if S['nota'] else ''),ordem=[K(x['t']) for x in tab],equipas=EQ,jogos={},ultimos=sorted((q for q in con if q['j']>=10),key=lambda q:-q['j']),proxima=[],marcadores=[]))
     print('Série',S['serie'],len(con),'de 66 resultados')

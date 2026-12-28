@@ -89,7 +89,7 @@ for S in B['series']:
     con=[dict(j=q['j'],data=q['data'],casa=K(a),fora=K(b),golos=q['golos']) for (a,b),q in J.items() if q['golos']]
     ult=[q for q in con if q['j']>=10]
     out.append(dict(id=S['id'],f3='s2f',simples=True,fim=True,prova=f"Nacional Sub-15, II\u00a0Divisão, Série\u00a0{S['serie']}",curto=f"II Div. Série {S['serie']}",assoc='FPF',escalao='Sub-15',jornada=11,apuram=2,zona=S['zona'],
-      aviso=('Primeira fase concluída. '+('Todos os 66 resultados são conhecidos.' if len(con)==66 else f'Conhecem-se {len(con)} dos 66 resultados.')+(' '+S['nota'] if S['nota'] else '')),
+      aviso=('Primeira fase concluída. '+('Todos os 66 resultados são conhecidos.' if len(con)==66 else f'Conhecem-se {len(con)} dos 66 resultados.')+(f" Resultados homologados pela FPF (comunicado oficial n.º {S['homologado']})"+'.' if S.get('homologado') else '')+(' '+S['nota'] if S['nota'] else '')),
       ordem=[K(x['t']) for x in tab],equipas=EQ,jogos={},ultimos=sorted(ult,key=lambda q:-q['j']),proxima=[],marcadores=[]))
     print('Série',S['serie'],len(con),'de 66 resultados')
 erros+=[f'equipa técnica de equipa desconhecida: {t}' for t in B['tecnica'] if t not in nomes]
