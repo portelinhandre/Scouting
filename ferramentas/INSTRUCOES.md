@@ -312,6 +312,7 @@ Páginas `/sport-football/<nome>`, 5 segundos entre pedidos (regras em "Fonte do
 - Jogo: cena, escolha dos equipamentos, "Ver sem cor", "Para o dia do jogo" (lista gerada pelos dados, vistos só no aparelho), "Pôr no calendário" (.ics) e outros jogos da jornada.
 - **Depois de mudar `visual.css`, `visual.js` ou `exportar.js`, correr `python3 ferramentas/versoes.py`** e enviar também `index.html` e `sw.js`. Sem isto, os telemóveis usam o estilo antigo com a página nova.
 - **Novas fases (`fase3()`):** escolhe-se o grupo (`gruposF`) e só ele aparece, com uma jornada de cada vez (`data-jf`). Antes do primeiro resultado mostra a lista das equipas; depois, a classificação. Nas páginas dos escalões, as fases ficam em "A seguir", com a data de início (`estadoF`).
+- **Jogos uma jornada de cada vez (`blJ`/`corpoJ`):** provas, escalões, novas fases e "Preparar um jogo"; no início, um dia de cada vez. Abre na próxima jornada por jogar; os jogos em atraso aparecem por baixo. `faltaJ` diz quem folga ou que jogo falta marcar.
 - Nomes nas camisolas só no distrital sénior, que tem fichas de jogo.
 - `sw.js` guarda a última versão para funcionar sem rede (rede primeiro). Ao acrescentar um JSON novo à página, juntá-lo à lista `BASE`. As horas são lidas como `15:00` ou `15h00` e mostradas sempre `15h00`.
 
