@@ -4,7 +4,7 @@ Com --ver só confere e falha se estiver desatualizado."""
 import hashlib,re,sys
 from pathlib import Path
 R=Path(__file__).resolve().parent.parent;mal=0
-GERAL=('visual.css','visual.js','exportar.js','plano.js');OBS=('observador.css','observador-regras.js','observador-textos.js','observador-nomeacoes.js','observador.js')
+GERAL=('visual.css','visual.js','exportar.js','plano.js','nomeacoes.js');OBS=('observador.css','observador-regras.js','observador-textos.js','nomeacoes.js','observador.js')
 for alvo,L in (('index.html',GERAL),('observador.html',OBS),('sw.js',GERAL+OBS)):
     a=(R/alvo).read_text();b=a
     for f in L:

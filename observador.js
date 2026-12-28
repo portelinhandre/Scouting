@@ -18,7 +18,7 @@ const porRever=()=>{const n=J.ev.filter(O.pendente).length;return n?`<div class=
 /* Lista e dados do jogo */
 function inicio(){const L=lista();document.title='Caderno do observador';
  return`<section class="cab"><div class="in"><h1>Caderno do observador</h1><p>Leva a folha para o jogo, passa os lances uma vez e tem a sugestão de nota, as mensagens e os tópicos da reunião.</p></div></section><div class="in pg">${L.length?`<h2>Os meus jogos</h2><ul class="jgs">${L.map(j=>`<li><a href="#j/${j.id}/lances"><b>${es(titulo(j))}</b><span class="mut">${es(quando(j.data))}${j.prova?', '+es(j.prova):''}. ${j.ev.length?`${j.ev.length} ${j.ev.length===1?'registo':'registos'}`:'Sem registos'}</span></a></li>`).join('')}</ul>`:''}
- <h2${L.length?' class="esp"':''}>Escolhe o jogo pelas nomeações</h2><div id="nms">${nomeacoes()}</div><h2 class="esp">Ou pela lista da plataforma</h2><p class="mut">Abre o caderno com as equipas, a data, a hora e o campo. Aqui estão os seniores distritais. Nas outras provas, abre o jogo na <a href="./#jogo">plataforma</a> e carrega em «Observar este jogo».</p><div id="esc">${escolha()}</div><div class="ac"><a class="bt" href="#novo">Escrever outro jogo à mão</a><a class="bt" href="#folha">Folha em branco</a></div>
+ <h2${L.length?' class="esp"':''}>Escolhe o jogo que vais observar</h2><p class="mut">Abre logo o caderno com as equipas, a data, a hora e o campo. Para vir também a equipa de arbitragem e o observador, <a href="./#nomeacoes">junta primeiro o PDF das nomeações</a> na plataforma. Aqui estão os seniores distritais. Nas outras provas, abre o jogo na <a href="./#jogo">plataforma</a> e carrega em «Observar este jogo».</p><div id="esc">${escolha()}</div><div class="ac"><a class="bt" href="#novo">Escrever outro jogo à mão</a><a class="bt" href="#folha">Folha em branco</a></div>
  <div class="av"><p><strong>Fica tudo só neste aparelho.</strong> A página não envia nada a ninguém. Se limpares os dados do navegador, perdes os jogos. Num computador partilhado, apaga o jogo no fim.</p><p>É uma ferramenta pessoal, não oficial. Sugere a nota pelas regras do guia da AF Setúbal, mas quem decide és tu.</p></div></div>`}
 const campos=j=>`<div class="gr"><label>Equipa da casa (A)<input name="casa" required maxlength="60" value="${es(j.casa)}"></label><label>Equipa de fora (B)<input name="fora" required maxlength="60" value="${es(j.fora)}"></label><label>Data<input type="date" name="data" required value="${es(j.data)}"></label><label>Hora de início<input type="time" name="hora" value="${es(j.hora)}"></label><label class="l">Campo<input name="campo" maxlength="90" value="${es(j.campo)}"></label><label>Prova<input name="prova" maxlength="60" value="${es(j.prova)}"></label><label>Número do jogo<input name="numero" maxlength="20" value="${es(j.numero)}"></label></div>
  <h3>Equipa de arbitragem</h3><div class="gr"><label>Árbitro<input name="A" maxlength="60" autocomplete="off" value="${es(j.nomes.A)}"></label><label>Categoria do árbitro<select name="cat">${ops([['','Outra'],...O.CATS.map(c=>[c,c])],j.cat)}</select></label><label>Assistente 1<input name="AA1" maxlength="60" autocomplete="off" value="${es(j.nomes.AA1)}"></label><label>Assistente 2<input name="AA2" maxlength="60" autocomplete="off" value="${es(j.nomes.AA2)}"></label><label>O teu nome<input name="obs" maxlength="60" value="${es(j.obs)}"></label></div>`;
@@ -27,35 +27,24 @@ function novo(){document.title='Novo jogo';const j=O.novoJogo({obs:lista()[0]?.o
 /* Escolher um jogo da plataforma: um toque abre o caderno já preenchido. Mostra a semana mais próxima; o resto fica em "Mostrar mais". */
 let prv='',mais=false;try{prv=localStorage['observador-prova']||''}catch{}
 const dia=n=>{const x=new Date();x.setDate(x.getDate()+n);return new Date(x-x.getTimezoneOffset()*6e4).toISOString().slice(0,10)},dias=(a,b)=>Math.abs(new Date(a)-new Date(b))/864e5;
-const existe=(d,L=lista())=>L.find(j=>j.data===(d.data||'')&&(j.casa===d.casa&&j.fora===d.fora||d.numero&&j.numero===d.numero));
-/* Nomeações: o PDF abre-se neste aparelho e fica só na memória da página. */
-let NM=null,nmE='',nmQ='';
-function nomeacoes(){const c=`<label class="bt f fic">${NM?'Abrir outro PDF':'Abrir PDF das nomeações'}<input type="file" id="pdf" accept="application/pdf,.pdf"></label>`;
- if(!NM)return`<p class="mut">Descarrega o PDF da semana na <a href="https://afsetubal.fpf.pt/Associa%C3%A7%C3%A3o/Documenta%C3%A7%C3%A3o/Nomea%C3%A7%C3%B5es-de-%C3%81rbitros" target="_blank" rel="noopener noreferrer">página da AF Setúbal</a> e abre-o aqui. O caderno fica logo com o árbitro, os assistentes e o observador. O ficheiro não sai deste aparelho.</p>${c}<div id="nme" role="status">${nmE}</div>`;
- return`${c}<label class="esp2 bl">Procurar equipa, árbitro ou observador<input type="search" id="nmq" value="${es(nmQ)}" autocomplete="off"></label><div id="nml">${nmLista()}</div>`}
-function nmLista(){const L=lista(),eu=O.limpa(L.find(j=>j.obs)?.obs||''),q=O.limpa(nmQ.trim()),meu=n=>!!eu&&n.obs.some(o=>O.limpa(o)===eu);
- const li=(t,l)=>l.length?`<h3>${t}</h3><ul class="esj">${l.slice(0,40).map(n=>`<li><button type="button" data-nom="${NM.indexOf(n)}"><b>${es(titulo(n))}</b><span class="mut">${es(`${n.prova.split(' - ')[0]}, ${quando(n.data)}${n.hora?', '+hh(n.hora):''}. Árbitro: ${n.nomes.A||'por indicar'}${n.obs.length?`. Observador: ${n.obs.join(', ')}`:''}`)}${existe(n,L)?'. Já está no caderno':''}</span></button></li>`).join('')}</ul>${l.length>40?`<p class="mut esp2">Há mais ${l.length-40}. Escreve mais alguma coisa para encurtar a lista.</p>`:''}`:'';
- if(q){const l=NM.filter(n=>q.split(/\s+/).every(w=>O.limpa([titulo(n),n.prova,n.nomes.A,n.nomes.AA1,n.nomes.AA2,...n.obs].join(' ')).includes(w)));return li('Resultados',l)||'<p class="mut esp2">Nenhum jogo encontrado neste PDF.</p>'}
- const a=NM.filter(meu),b=NM.filter(n=>n.obs.length&&!meu(n));return li('Nomeado para ti',a)+li(a.length?'Outros jogos com observador':'Jogos com observador',b)+`<p class="mut esp2">${a.length+b.length?'':'Nenhum jogo de futebol deste PDF tem observador indicado. '}O PDF tem ${NM.length} jogos de futebol. Procura para veres os outros.</p>`}
-async function lePdf(f){nmE='<p>A ler o ficheiro…</p>';if($('nme'))$('nme').innerHTML=nmE;
- try{const[T]=await Promise.all([O.abrePdf(f),aCarregar]),J=T.filter(n=>!n.futsal);if(!T.length)throw 0;if(!J.length){NM=null;nmE='<p class="erro">Este PDF só tem jogos de futsal, e o caderno é para futebol.</p>'}else{const G=(PJ||[]).flatMap(p=>p.jogos);NM=J.map(n=>{const g=O.naPlataforma(n,G);return g?{...n,casa:g.casa,fora:g.fora,campo:g.campo||n.campo}:n});nmE=nmQ=''}}
- catch{NM=null;nmE='<p class="erro">Não consegui ler nomeações neste ficheiro. Confirma que é o PDF da AF Setúbal, tal como o descarregaste.</p>'}
- if($('nms'))$('nms').innerHTML=nomeacoes()}
+const existe=(d,L=lista())=>L.find(j=>j.data===(d.data||'')&&j.casa===d.casa&&j.fora===d.fora||d.numero&&j.numero===d.numero);
 function escolha(){
  if(!PJ)return'<p class="mut">A carregar os jogos…</p>';if(!PJ.length)return'<p class="mut">Não foi possível carregar os jogos da plataforma. Podes escrever os dados à mão.</p>';
  const p=PJ.find(x=>x.id===prv)||PJ[0],h=dia(0),L=lista(),T=[['Próximos jogos',p.jogos.filter(g=>g.data>=h)],['Já jogados',p.jogos.filter(g=>g.data<h).reverse()]];let tapa=0;
- const H=T.map(([t,l])=>{const v=mais?l:l.filter(g=>dias(g.data,l[0].data)<6);tapa+=l.length-v.length;return v.length?`<h3>${t}</h3><ul class="esj">${v.map(g=>`<li><button type="button" data-jogo="${p.jogos.indexOf(g)}"><b>${es(titulo(g))}</b><span class="mut">${es([quando(g.data),g.hora&&hh(g.hora)].filter(Boolean).join(', '))}${existe(g,L)?'. Já está no caderno':''}</span></button></li>`).join('')}</ul>`:''}).join('');
+ const H=T.map(([t,l])=>{const v=mais?l:l.filter(g=>dias(g.data,l[0].data)<6);tapa+=l.length-v.length;return v.length?`<h3>${t}</h3><ul class="esj">${v.map(g=>{const c=comNom(g);return`<li><button type="button" data-jogo="${p.jogos.indexOf(g)}"><b>${es(titulo(g))}</b><span class="mut">${es([quando(c.data),c.hora&&hh(c.hora)].filter(Boolean).join(', ')+(c.nomes?.A?`. Árbitro: ${c.nomes.A}`:'')+(c.obs?`. Observador: ${c.obs}`:''))}${existe(c,L)?'. Já está no caderno':''}</span></button></li>`}).join('')}</ul>`:''}).join('');
  return`<label>Prova<select id="ep">${ops(PJ.map(x=>[x.id,x.nome]),p.id)}</select></label>${H||'<p class="mut esp2">Sem jogos marcados nesta altura.</p>'}${tapa?`<button class="lig" type="button" data-maisj>Mostrar mais ${tapa} ${tapa===1?'jogo':'jogos'}</button>`:''}`}
+/* Junta ao jogo o que as nomeações guardadas na plataforma trazem. Com vários observadores, prefere quem já usa este caderno. */
+function comNom(g){const n=NOM.de(g);if(!n)return g;const eu=NOM.limpa(lista().find(j=>j.obs)?.obs||'');return{...g,data:n.data,hora:n.hora||g.hora,campo:g.campo||n.campo,numero:n.numero,nomes:{...n.nomes},obs:n.obs.find(o=>NOM.limpa(o)===eu)||n.obs[0]||''}}
 /* Cria o jogo, ou abre o que já existe com as mesmas equipas e data. */
-function observa(d,troca){const ir=id=>{const u=`#j/${id}/lances`;troca?location.replace(u):location.hash=u},ja=existe(d);if(ja){completa(ja,d);return ir(ja.id)}
- const {arbitro,casaN,foraN,...x}=d;if(!x.obs)delete x.obs;J=O.novoJogo({obs:lista()[0]?.obs||'',...x,id:novoId()});if(arbitro)J.nomes.A=arbitro;if(guarda()){pede();ir(J.id)}}
+function observa(g,troca){const d=comNom(g),ir=id=>{const u=`#j/${id}/lances`;troca?location.replace(u):location.hash=u},ja=existe(d);if(ja){completa(ja,d);return ir(ja.id)}
+ const {arbitro,casaN,foraN,h,pid,...x}=d;if(!x.obs)delete x.obs;J=O.novoJogo({obs:lista()[0]?.obs||'',...x,id:novoId()});if(arbitro)J.nomes.A=arbitro;if(guarda()){pede();ir(J.id)}}
 /* Jogo que já existe: preenche o que falta e só troca o que lá está se o observador quiser. */
-function completa(j,d){const N={A:d.nomes?.A||d.arbitro,AA1:d.nomes?.AA1,AA2:d.nomes?.AA2},C=[['numero','número do jogo',j,d.numero],['hora','hora',j,d.nomes&&d.hora],['campo','campo',j,j.campo?'':d.campo],['obs','observador',j,d.obs],...Object.keys(N).map(k=>[k,O.QUEM[k].toLowerCase(),j.nomes,N[k]])].filter(([k,,o,v])=>v&&o[k]!==v),dif=C.filter(([k,,o])=>o[k]);
+function completa(j,d){const N={A:d.nomes?.A||d.arbitro,AA1:d.nomes?.AA1,AA2:d.nomes?.AA2},C=[['numero','número do jogo',j,d.numero],['data','data',j,d.nomes&&d.data],['hora','hora',j,d.nomes&&d.hora],['campo','campo',j,j.campo?'':d.campo],['obs','observador',j,d.obs],...Object.keys(N).map(k=>[k,O.QUEM[k].toLowerCase(),j.nomes,N[k]])].filter(([k,,o,v])=>v&&o[k]!==v),dif=C.filter(([k,,o])=>o[k]);
  if(!C.length)return;C.filter(([k,,o])=>!o[k]).forEach(([k,,o,v])=>o[k]=v);
  if(dif.length&&confirm(`As nomeações trazem dados diferentes dos que tens:\n\n${dif.map(([k,t,o,v])=>`${t}: ${o[k]} → ${v}`).join('\n')}\n\nQueres atualizar?`))dif.forEach(([k,,o,v])=>o[k]=v);J=j;guarda()}
 const novoId=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6),pede=()=>navigator.storage?.persist?.().catch(()=>{});
-let aCarregar;function carrega(){if(PJ?.length)return;return aCarregar=fetch('dados.json').then(r=>r.json()).then(d=>{const a=dia(-21),b=dia(35);
- PJ=d.provas.map(p=>{const m=new Map;[...Object.values(p.equipas).flatMap(e=>e.proximos||[]),...p.proxima,...Object.values(p.jogos)].forEach(g=>{if(g.data>=a&&g.data<=b&&p.equipas[g.casa]&&p.equipas[g.fora])m.set(g.casa+g.fora,{casa:p.equipas[g.casa].curto,fora:p.equipas[g.fora].curto,casaN:p.equipas[g.casa].nome,foraN:p.equipas[g.fora].nome,data:g.data,hora:(g.hora||'').replace('h',':'),campo:g.campo||'',prova:p.prova,jornada:g.j||'',arbitro:(g.arbitro||'').replace(/\s*\(.*/,'')})});return{id:p.id,nome:p.prova,jogos:[...m.values()].sort((x,y)=>x.data<y.data?-1:x.data>y.data?1:0)}});
+function carrega(){if(PJ?.length)return;fetch('dados.json').then(r=>r.json()).then(d=>{const a=dia(-21),b=dia(35);
+ const T=NOM.jogosDe(d.provas).filter(g=>g.data>=a&&g.data<=b).map(g=>({...g,hora:g.hora.replace('h',':')})).sort((x,y)=>x.data<y.data?-1:x.data>y.data?1:0);PJ=d.provas.map(p=>({id:p.id,nome:p.prova,jogos:T.filter(g=>g.pid===p.id)}));
  if($('esc'))$('esc').innerHTML=escolha()}).catch(()=>{PJ=[];if($('esc'))$('esc').innerHTML=escolha()})}
 const lerForm=(f,j)=>{const d=new FormData(f);for(const k of['casa','fora','data','hora','campo','prova','numero','cat','obs'])j[k]=String(d.get(k)||'').trim();for(const k of['A','AA1','AA2'])j.nomes[k]=String(d.get(k)||'').trim();return j};
 
@@ -113,8 +102,7 @@ M.addEventListener('submit',e=>{e.preventDefault();const f=e.target;
  else if(f.id==='fasp'){const d=e.submitter?.value||'c',t=f.t.value.trim();if(t){const x=J.ev.find(y=>O.asp(y)&&y.q===Q&&y.cap===f.cap.value&&y.t===t);if(x){x.d=d;x.k=d==='c'?0:1}else O.novoLance(J,{c:'ASP',cap:f.cap.value,q:Q,d,t});muda()}}});
 M.addEventListener('keydown',e=>{if(e.target.id==='lin'&&e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();juntaLinhas()}});
 M.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
- if(d.nom){const {futsal,...n}=NM[d.nom],eu=O.limpa(lista().find(j=>j.obs)?.obs||'');observa({...n,obs:n.obs.find(o=>O.limpa(o)===eu)||n.obs[0]||''})}
- else if(d.jogo)observa((PJ.find(x=>x.id===prv)||PJ[0]).jogos[d.jogo]);
+ if(d.jogo)observa((PJ.find(x=>x.id===prv)||PJ[0]).jogos[d.jogo]);
  else if('maisj'in d){mais=true;$('esc').innerHTML=escolha();$('ep').focus()}
  else if('quem'in d){Q=d.v;baixa=false;desenha(b.id)}
  else if(d.ed){ed=ed===+d.ed?0:+d.ed;desenha('e-'+d.ed)}
@@ -139,9 +127,8 @@ M.addEventListener('change',e=>{const t=e.target,f=t.closest('[data-f]');
  else if(t.id==='edir'){J.ed[Q]=t.checked;muda()}
  else if(t.id==='minha'){baixa=t.value==='b';if(!baixa)O.escolheNota(J,Q,t.value===''?null:+t.value);muda(baixa?'baixo':'')}
  else if(t.id==='baixo'){const v=Math.round(parseFloat(t.value.replace(',','.'))*100)/100;if(v>=0&&v<7){O.escolheNota(J,Q,v);muda()}else toast('Escreve uma nota entre 0,00 e 6,99')}
- else if(t.id==='pdf'){if(t.files[0])lePdf(t.files[0])}
  else if(t.id==='ep'){prv=t.value;mais=false;try{localStorage['observador-prova']=prv}catch{}$('esc').innerHTML=escolha();$('ep').focus()}});
-M.addEventListener('input',e=>{if(e.target.id==='nmq'){nmQ=e.target.value;$('nml').innerHTML=nmLista()}else if(e.target.id==='fim'){J.fim=e.target.value;guarda();$('pz').textContent=prazo()}else if(e.target.id==='et'){lance(e.target.closest('[data-f]').dataset.f).t=e.target.value.trim();guarda()}});
+M.addEventListener('input',e=>{if(e.target.id==='fim'){J.fim=e.target.value;guarda();$('pz').textContent=prazo()}else if(e.target.id==='et'){lance(e.target.closest('[data-f]').dataset.f).t=e.target.value.trim();guarda()}});
 /* O mesmo jogo aberto noutra janela: fica a versão mais recente. */
 addEventListener('storage',e=>{if(J&&e.key===PRE+J.id){const n=le(J.id);if(n){J=n;if(!/^(TEXTAREA|INPUT)$/.test(document.activeElement?.tagName))desenha()}else location.hash=''}});
 addEventListener('hashchange',rota);rota();

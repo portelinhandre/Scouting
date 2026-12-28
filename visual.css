@@ -101,3 +101,8 @@
 /* Separadores da prova e da área */
 .v-sep{gap:0;padding:0 max(5vw - 12px,4px)}.v-sep button{flex:1 0 auto;padding:0 9px;min-height:50px}.v-sep button[aria-current]{box-shadow:inset 0 -4px var(--sol)}.v-pn[hidden]{display:none}@media(min-width:800px){.v-sep button{flex:none;padding:0 22px;font-size:17px;min-height:56px}}
 @media print{.v-sep{display:none}.v-pn[hidden]{display:block}}
+/* Nomeações */
+.fic{position:relative;overflow:hidden}.fic input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}.fic:focus-within{outline:3px solid var(--sol);outline-offset:2px}#nme{margin-top:16px}
+.nml a{display:block;text-decoration:none;padding:13px 4px;border-bottom:1px solid var(--line)}.nml a:hover{background:var(--alt)}.nml b{display:block;font:600 20px/1.25 Oswald,sans-serif}
+.nmj{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px) 24px}dl.nmj{display:flex;flex-wrap:wrap;gap:12px 40px}.nmj dt{font-size:14px;opacity:.8}.nmj dd{margin:0;font-weight:600}
+.nmt{margin:18px 0}

@@ -1,7 +1,8 @@
-/* Caderno do observador: lê o PDF das nomeações da AF Setúbal. Tudo no aparelho; não guarda nem envia o ficheiro.
+/* Nomeações da AF Setúbal: lê o PDF semanal e junta-as aos jogos que já estão na plataforma (window.NOM).
+   Tudo no aparelho de quem abre o PDF: guarda só os jogos que encontrou na plataforma e não envia nada.
    lerNomeacoes recebe, por página, os textos com a posição: {x, y (de cima para baixo), t}. */
 (g=>{
-const O=g.OBS,limpa=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(),MIN=/^(de|do|da|dos|das|e|o|a|d')$/i;
+const limpa=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(),MIN=/^(de|do|da|dos|das|e|o|a|d')$/i;
 const maiuscula=w=>w.toLowerCase().replace(/(^|[^a-zà-ú])([a-zà-ú])/g,(_,a,b)=>a+b.toUpperCase());
 /* O PDF vem em maiúsculas. Nas equipas, as siglas curtas ficam como estão. */
 const pessoa=t=>t.split(/\s+/).map((w,i)=>i&&MIN.test(w)?w.toLowerCase():maiuscula(w)).join(' ');
@@ -34,11 +35,23 @@ function lerNomeacoes(paginas){
   return{...j,casa:lugar(s.slice(0,c).join(' - ')),fora:lugar(s.slice(c).join(' - ')),campo:lugar(j.campo.replace(/\s*\([^)]*\)(\s*-)?\s*/,', ').replace(/,\s*$/,'')).replace(/\s+,/g,','),jornada:(/(\d+)ª Jornada$/.exec(j.prova)||[])[1]||'',futsal:/futsal/i.test(j.prova)}})}
 /* O mesmo jogo na plataforma tem nomes mais curtos: junta-os pela data e pelas palavras dos nomes. Basta uma equipa certa, porque cada uma só joga uma vez por dia. */
 const GEN=/^(clube|futebol|desportivo|desportiva|grupo|uniao|associacao|sport|sporting|atletico|juventude|centro|cultural|recreativo|municipal|olimpico)$/,pal=t=>limpa(t).split(/[^a-z0-9]+/).filter(w=>w.length>3&&!GEN.test(w)),comum=(a,b)=>{const B=pal(b);return pal(a).some(w=>B.includes(w))};
-const naPlataforma=(n,L)=>{if(!/^cd seniores [12]/.test(limpa(n.prova)))return null;const D=L.filter(g=>g.data===n.data),c=g=>comum(n.casa,g.casa+' '+(g.casaN||'')),f=g=>comum(n.fora,g.fora+' '+(g.foraN||'')),um=r=>r.length===1?r[0]:null;return um(D.filter(g=>c(g)&&f(g)))||um(D.filter(g=>c(g)||f(g)))};
+const perto=(a,b)=>Math.abs(new Date(a)-new Date(b))<=7*864e5;
+/* Se o jogo mudou de dia, só o aceita com as duas equipas certas e até uma semana de diferença. */
+const naPlataforma=(n,L)=>{if(!/^cd seniores [12]/.test(limpa(n.prova)))return null;const D=L.filter(g=>g.data===n.data),c=g=>comum(n.casa,g.casa+' '+(g.casaN||'')),f=g=>comum(n.fora,g.fora+' '+(g.foraN||'')),um=r=>r.length===1?r[0]:null;return um(D.filter(g=>c(g)&&f(g)))||um(D.filter(g=>c(g)||f(g)))||um(L.filter(g=>g.data&&perto(g.data,n.data)&&c(g)&&f(g)))};
+/* Jogos dos seniores distritais, a partir das provas de dados.json. h é o endereço da página do jogo. */
+const jogosDe=P=>P.filter(p=>/^(1|2a|2b)$/.test(p.id)).flatMap(p=>{const m=new Map,poe=(g,h)=>{const a=p.equipas[g.casa],b=p.equipas[g.fora];if(a&&b&&g.data)m.set(g.casa+'/'+g.fora,{h,pid:p.id,prova:p.prova,jornada:g.j||'',casa:a.curto,casaN:a.nome,fora:b.curto,foraN:b.nome,data:g.data,hora:(g.hora||'').replace(':','h'),campo:g.campo||'',arbitro:(g.arbitro||'').replace(/\s*\(.*/,'')})};
+ [...Object.values(p.equipas).flatMap(e=>e.proximos||[]),...p.proxima||[]].forEach(g=>poe(g,`jogo/${g.casa}/${g.fora}`));Object.entries(p.jogos).forEach(([id,g])=>poe(g,id));return[...m.values()]});
+/* Guardadas por equipas e data da plataforma. Ao fim de dois meses saem. */
+const SIT='nomeacoes',ch=g=>[g.casa,g.fora,g.data].join('|');let mem=null;
+const todas=()=>{try{return JSON.parse(localStorage.getItem(SIT))||mem||{}}catch{return mem||{}}},de=g=>todas()[ch(g)]||null;
+function junta(N,L){const T=todas(),lim=Date.now()-60*864e5,J=[];for(const k in T)if(!(new Date(T[k].data)>lim))delete T[k];
+ N.filter(n=>!n.futsal).forEach(n=>{const g=naPlataforma(n,L);if(g){T[ch(g)]={numero:n.numero,data:n.data,hora:n.hora,campo:n.campo,nomes:n.nomes,obs:n.obs};J.push(g)}});
+ mem=T;let ok=true;try{localStorage.setItem(SIT,JSON.stringify(T))}catch{ok=false}return{total:N.length,juntos:J,guardou:ok}}
+function apaga(){mem=null;try{localStorage.removeItem(SIT)}catch{}}
 /* A biblioteca só se carrega quando alguém abre um PDF. */
 async function abrePdf(ficheiro){const P=await import('./pdfjs/pdf.min.js');P.GlobalWorkerOptions.workerSrc='pdfjs/pdf.worker.min.js';
  const T=P.getDocument({data:new Uint8Array(await ficheiro.arrayBuffer()),disableFontFace:true,useSystemFonts:false,useWasm:false}),d=await T.promise,R=[];
  try{for(let n=1;n<=d.numPages;n++){const p=await d.getPage(n),h=p.view[3];R.push((await p.getTextContent()).items.filter(i=>i.str).map(i=>({x:i.transform[4],y:h-i.transform[5],t:i.str})));p.cleanup()}}finally{T.destroy()}
  return lerNomeacoes(R)}
-Object.assign(O,{lerNomeacoes,naPlataforma,abrePdf,limpa});
+g.NOM={lerNomeacoes,naPlataforma,jogosDe,junta,de,todas,apaga,abrePdf,limpa};
 })(globalThis);
