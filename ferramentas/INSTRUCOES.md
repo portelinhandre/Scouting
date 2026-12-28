@@ -315,6 +315,7 @@ A plataforma é para árbitros prepararem jogos. Escreve sempre com neutralidade
 ## Campos dos clubes
 - `base/campos.json` guarda o campo habitual por clube; `python3 ferramentas/campos.py` gera `campos.json`, lido pela preparação do jogo.
 - Primeira lista de siglas: equipas que lá jogam. Segunda: mesmo clube noutros escalões (a formação pode não jogar no campo dos seniores: a página diz "Campo por confirmar" e só refere o outro campo; não vai na partilha nem no PDF/PPT).
+- `fpf`: campos dos programas de jogos da FPF (o utilizador envia os PDF), com relvado e medidas; mandam sobre os outros. `jovens`: escalões do mesmo clube a que servem só de sugestão.
 - Relvado só com fonte (natural ou sintético); sem fonte fica vazio.
 
 ## Ficha do jogo
