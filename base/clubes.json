@@ -55,7 +55,8 @@
     "Guilherme Soças",
     "Tomás Silva",
     "Luís Filipe",
-    "André Leça"
+    "André Leça",
+    "Gonçalo Monteiro"
    ],
    "AVA": [
     "Bruninho",
@@ -188,7 +189,7 @@
   "equipamentos": [
    {
     "tipo": "Principal",
-    "desc": "Bordô com branco nos ombros, calção branco",
+    "desc": "Bordô com branco nos ombros, calção branco, meias bordô",
     "camisola": {
      "base": "#651a35",
      "manga": "#651a35",
@@ -197,11 +198,11 @@
      "ombro": "#ffffff"
     },
     "calcao": "#ffffff",
-    "meias": null
+    "meias": "#5a1730"
    },
    {
     "tipo": "Alternativo",
-    "desc": "Branco, por confirmar na loja",
+    "desc": "Camisola branca com pormenores bordô, calção branco, meias brancas com riscas bordô",
     "camisola": {
      "base": "#ffffff",
      "manga": "#ffffff",
@@ -210,7 +211,7 @@
      "ombro": null
     },
     "calcao": "#ffffff",
-    "meias": null
+    "meias": "#ffffff"
    },
    {
     "tipo": "Guarda-redes",
@@ -240,7 +241,7 @@
    }
   ],
   "marca": "Adidas",
-  "equip_nota": "Principal: camisola de 2026 na loja oficial da Desportiva. Calção e guarda-redes são modelos de 2025/26 da mesma loja. O alternativo vem da apresentação do clube e não aparece na loja."
+  "equip_nota": "Principal: camisola de 2026 na loja oficial da Desportiva. Calção e guarda-redes são modelos de 2025/26 da mesma loja. O alternativo vem da apresentação do clube e não aparece na loja. Meias e alternativo: fotografias de jogo do Jornal de Desporto de outubro de 2026. O principal também foi usado com calção bordô, em setembro e outubro de 2026."
  },
  "CPI": {
   "nome": "CD Cova da Piedade",
@@ -423,17 +424,22 @@
     "Rodrigo Cunha",
     "Guilherme Nobre",
     "João Rodrigues",
-    "Guilherme Santos"
+    "Guilherme Santos",
+    "Pedro Rodrigues",
+    "Leonardo Paulino"
    ],
    "MED": [
     "Rúben Santos",
     "Afonso Mendes",
-    "André Nunes"
+    "André Nunes",
+    "Eric António"
    ],
    "AVA": [
     "Tomás Massacote",
     "Guilherme Grosa",
-    "Tiago Neves"
+    "Tiago Neves",
+    "Martim Seca",
+    "Tiago Silva"
    ]
   },
   "alcunhas": {},
@@ -486,7 +492,7 @@
   ],
   "marca": "Claw",
   "equip_nota": "Principal e guarda-redes: loja oficial da Claw, kit de jogo de setembro de 2026. O branco foi fotografado pelo Jornal de Desporto em outubro de 2026, em dois jogos fora.",
-  "pos_fonte": "zerozero"
+  "pos_fonte": "zerozero e o Jornal de Desporto"
  },
  "CMO": {
   "nome": "CO Montijo",
@@ -550,14 +556,20 @@
    },
    {
     "tipo": "Guarda-redes",
-    "desc": "[por confirmar]",
-    "camisola": null,
-    "calcao": null,
-    "meias": null
+    "desc": "Todo laranja",
+    "camisola": {
+     "base": "#f27a1f",
+     "manga": "#f27a1f",
+     "gola": "#f27a1f",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#f27a1f",
+    "meias": "#f27a1f"
    }
   ],
   "marca": "CDT (2025/26)",
-  "equip_nota": "Fotografia do Jornal de Desporto de 19 de setembro de 2026. Marca segundo o Football Kit Archive, da época passada.",
+  "equip_nota": "Fotografia do Jornal de Desporto de 19 de setembro de 2026. Marca segundo o Football Kit Archive, da época passada. Guarda-redes: fotografia da equipa de juniores no Jornal de Desporto de 5 de dezembro de 2026.",
   "nota": "Hélio Pinto substituiu Fábio Rego a 25 de novembro, depois do jogo no Barreiro.",
   "pos_fonte": "zerozero"
  },
@@ -676,7 +688,20 @@
   "cor2": "#111111",
   "campo": "Campo Cornélio Palma, Palmela",
   "treinador": "Luís Conceição",
-  "tecnica": [],
+  "tecnica": [
+   {
+    "nome": "Tiago Perdigão",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "Gabriel Santos",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "Hugo Ribeiro",
+    "funcao": "Treinador de guarda-redes"
+   }
+  ],
   "setores": {
    "GR": [
     "José Marinheiro"
@@ -763,7 +788,31 @@
   "campo": "Campo da Verderena, Barreiro",
   "treinador": "Luís Manuel",
   "tecnica": [],
-  "setores": {},
+  "setores": {
+   "GR": [],
+   "DEF": [
+    "Pedro José",
+    "Guilherme Candeias",
+    "Calilo Cissé",
+    "Tiago Nunes",
+    "Iero Seidi",
+    "Matheus Prado",
+    "Dionatan Santos",
+    "Ricardo Moreira"
+   ],
+   "MED": [
+    "João Bandeira",
+    "Marcelino Sá",
+    "Ricardo Canário",
+    "Tomás Gutierres",
+    "Miguel Hernandez",
+    "Rodrigo Loureiro"
+   ],
+   "AVA": [
+    "João Ratinho",
+    "Ayrton Lima"
+   ]
+  },
   "alcunhas": {},
   "equipamentos": [
    {
@@ -802,7 +851,8 @@
   ],
   "marca": "Joma",
   "equip_nota": "Fotografias do Jornal de Desporto de setembro e dezembro de 2026. A de dezembro é Joma, com calção branco; em agosto e setembro aparecem camisolas às riscas Puma e Nike.",
-  "nota": "Terceiro treinador da época: Jorge Prazeres saiu a 27 de novembro, Martins Ventura foi interino e Luís Manuel estreou-se na 12.ª jornada. Os três jogos à porta fechada e a perda de três pontos estão suspensos até à decisão do recurso; a tabela ainda não desconta esses pontos."
+  "nota": "Terceiro treinador da época: Jorge Prazeres saiu a 27 de novembro, Martins Ventura foi interino e Luís Manuel estreou-se na 12.ª jornada. Os três jogos à porta fechada e a perda de três pontos estão suspensos até à decisão do recurso; a tabela ainda não desconta esses pontos.",
+  "pos_fonte": "Jornal de Desporto"
  },
  "VGA": {
   "nome": "Vasco da Gama AC",
@@ -811,7 +861,20 @@
   "cor2": "#f3b70c",
   "campo": "Estádio Municipal, Sines",
   "treinador": "Paulo Silva",
-  "tecnica": [],
+  "tecnica": [
+   {
+    "nome": "José Gamito",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "Filipe Pires",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "Dino Ablum",
+    "funcao": "Treinador de guarda-redes"
+   }
+  ],
   "setores": {
    "GR": [
     "Cedric Lopes",
@@ -819,17 +882,29 @@
    ],
    "DEF": [
     "Valdir Silva",
-    "Vasco Fernandes"
+    "Vasco Fernandes",
+    "Daniel Santos",
+    "Manuel Guerreiro",
+    "Jairo Souza",
+    "Ali Echhabi"
    ],
    "MED": [
     "Sandro Conceição",
     "Alexandro Gomes",
-    "Jefri Soares"
+    "Jefri Soares",
+    "António Ribeiro",
+    "Afonso Raposo",
+    "Gonçalo Torpes",
+    "João Viegas",
+    "Pedro Sousa"
    ],
    "AVA": [
     "André Trindade",
     "Edi Silva",
-    "Filipe Ribeiro"
+    "Filipe Ribeiro",
+    "Modou Samb",
+    "João Oliveira",
+    "João Gonçalves"
    ]
   },
   "alcunhas": {},
@@ -849,7 +924,7 @@
    },
    {
     "tipo": "Alternativo",
-    "desc": "Camisola branca com pormenores pretos, calção preto",
+    "desc": "Camisola branca com pormenores pretos, calção e meias pretos",
     "camisola": {
      "base": "#ffffff",
      "manga": "#ffffff",
@@ -858,7 +933,7 @@
      "ombro": null
     },
     "calcao": "#161616",
-    "meias": null
+    "meias": "#161616"
    },
    {
     "tipo": "Guarda-redes",
@@ -870,7 +945,7 @@
   ],
   "marca": "DK Sportswear",
   "equip_nota": "Fotografias do Jornal de Desporto de agosto e setembro de 2026.",
-  "pos_fonte": "zerozero"
+  "pos_fonte": "zerozero e o Jornal de Desporto"
  },
  "MOI": {
   "nome": "Moitense",
@@ -879,7 +954,24 @@
   "cor2": "#c8202c",
   "campo": "Juncal Desportos, Moita",
   "treinador": "Hugo Ferreira",
-  "tecnica": [],
+  "tecnica": [
+   {
+    "nome": "António Coimbra",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "José Manuel",
+    "funcao": "Treinador de guarda-redes"
+   },
+   {
+    "nome": "Daniel Silva",
+    "funcao": "Preparador físico"
+   },
+   {
+    "nome": "Pedro Delgado",
+    "funcao": "Analista"
+   }
+  ],
   "setores": {
    "GR": [
     "João Crespo",
@@ -957,7 +1049,16 @@
   "cor2": "#ffe01a",
   "campo": "Complexo Desportivo, Alfarim",
   "treinador": "Edu Machado",
-  "tecnica": [],
+  "tecnica": [
+   {
+    "nome": "João Tomás",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "André Costa",
+    "funcao": "Treinador de guarda-redes"
+   }
+  ],
   "setores": {
    "GR": [
     "Rafael Farinha"
@@ -966,21 +1067,29 @@
     "Henrique Rosa",
     "Jorge Polido",
     "Alex Correia",
-    "Paulo Mendes"
+    "Paulo Mendes",
+    "Hernâni Aguiar",
+    "Henrique Ezequiel",
+    "Miguel Gatinho",
+    "Tiago Duarte",
+    "Gabriel Henriques"
    ],
    "MED": [
     "Micael Pereira",
     "Leandro Tavares",
     "Iuri Gonçalves",
     "Manuel Ezequiel",
-    "Tiago Silva"
+    "Tiago Silva",
+    "Mário Abreu"
    ],
    "AVA": [
     "Martim Sousa",
     "Edson Vicente",
     "Diogo Galvão",
     "Rodrigo Costa",
-    "Alexandre Parada"
+    "Alexandre Parada",
+    "Rodrigo Duarte",
+    "Rodrigo Seminário"
    ]
   },
   "alcunhas": {},
@@ -1022,7 +1131,7 @@
   "marca": "Select",
   "equip_nota": "Principal: fotografia do Jornal de Desporto de 6 de dezembro de 2026. Guarda-redes: fotografia de equipa de maio de 2026, da época passada.",
   "nota": "Edu Machado substituiu Dinis Rosa antes da 4.ª jornada.",
-  "pos_fonte": "zerozero"
+  "pos_fonte": "zerozero e o Jornal de Desporto"
  },
  "CHA": {
   "nome": "Charneca de Caparica FC",
@@ -1031,8 +1140,46 @@
   "cor2": "#f7e01e",
   "campo": "Campo do Cassapo, Charneca de Caparica",
   "treinador": "Ricardo Aires",
-  "tecnica": [],
-  "setores": {},
+  "tecnica": [
+   {
+    "nome": "Diogo Duarte",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "Daniel Silva",
+    "funcao": "Preparador físico"
+   },
+   {
+    "nome": "Tânia Ferreira",
+    "funcao": "Massagista"
+   }
+  ],
+  "setores": {
+   "GR": [],
+   "DEF": [
+    "Duarte Raposo",
+    "Diogo Camões",
+    "Tiago Mendes",
+    "Alexandre Silva",
+    "Bruno Teixeira"
+   ],
+   "MED": [
+    "David Barroso",
+    "Bruno Pinheiro",
+    "Guilherme Sampaio",
+    "David Fortuna",
+    "Pedro Lopes"
+   ],
+   "AVA": [
+    "Rodrigo António",
+    "Gustavo Naia",
+    "Diogo Oliveira",
+    "Mário Gomes",
+    "Duarte Algarvio",
+    "Leandro Lopes",
+    "Mário Escruleasa"
+   ]
+  },
   "alcunhas": {},
   "equipamentos": [
    {
@@ -1089,7 +1236,8 @@
    }
   ],
   "marca": "Adidas",
-  "equip_nota": "Loja oficial da Desportiva, modelos publicados em agosto de 2026. Alternativo: página dos veteranos do clube em veteranos.pt, por confirmar nos seniores."
+  "equip_nota": "Loja oficial da Desportiva, modelos publicados em agosto de 2026. Alternativo: página dos veteranos do clube em veteranos.pt, por confirmar nos seniores.",
+  "pos_fonte": "Jornal de Desporto"
  },
  "SEI": {
   "nome": "Seixal 1925",
@@ -1098,7 +1246,28 @@
   "cor2": "#2f4a9e",
   "campo": "Estádio Municipal do Bravo, Seixal",
   "treinador": "Tiago Correia",
-  "tecnica": [],
+  "tecnica": [
+   {
+    "nome": "David da Piedade",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "António Lopes",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "Fábio Santos",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "Rodrigo F.",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "Ana Raquel",
+    "funcao": "Enfermeira"
+   }
+  ],
   "setores": {
    "GR": [
     "Tiago Jota"
@@ -1185,7 +1354,31 @@
   "campo": "Campo Miróbriga, Santiago do Cacém",
   "treinador": "João Nunes",
   "tecnica": [],
-  "setores": {},
+  "setores": {
+   "GR": [],
+   "DEF": [
+    "Tiago Brito",
+    "Edmilson Gomes",
+    "Tiago Farinha",
+    "Lucas Bridey",
+    "João Vítor"
+   ],
+   "MED": [
+    "Henrique Sequeira",
+    "Luís Andrade",
+    "Diogo Rodrigues",
+    "Simão Silva",
+    "Rúben Cabral"
+   ],
+   "AVA": [
+    "Vavá",
+    "Fábio Dieb",
+    "Epifânio Cá",
+    "Manuel Godinho",
+    "Jean Dasylva",
+    "João Raposo"
+   ]
+  },
   "alcunhas": {},
   "equipamentos": [
    {
@@ -1228,7 +1421,8 @@
   ],
   "marca": "G7 Sport",
   "equip_nota": "Fotografias do Jornal de Desporto de agosto e setembro de 2026. A branca é G7 Sport; a de riscas ainda traz a marca Aronick, por isso falta confirmar se é a desta época.",
-  "nota": "Carlos Ferreira saiu no fim de outubro. Houve soluções interinas até João Nunes, que aparece nas fichas desde a 9.ª jornada."
+  "nota": "Carlos Ferreira saiu no fim de outubro. Houve soluções interinas até João Nunes, que aparece nas fichas desde a 9.ª jornada.",
+  "pos_fonte": "Jornal de Desporto"
  },
  "AMO": {
   "nome": "Amora FC “B”",
@@ -1278,8 +1472,42 @@
   "cor2": "#1b9be6",
   "campo": "Campo Adelino Cais Esteves, Lagameças",
   "treinador": "Hugo Mira",
-  "tecnica": [],
-  "setores": {},
+  "tecnica": [
+   {
+    "nome": "José Cardoso",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "Miguel Rocha",
+    "funcao": "Diretor técnico"
+   }
+  ],
+  "setores": {
+   "GR": [],
+   "DEF": [
+    "André Soares",
+    "Samuel Dias",
+    "Luís Kiame",
+    "André Moreira"
+   ],
+   "MED": [
+    "Diogo Nascimento",
+    "Rodrigo Paulino",
+    "Fabrício Izzo",
+    "Francisco Nunes",
+    "Martim Rocha",
+    "Miguel Fialho",
+    "Santiago Dias",
+    "Henrique Clemente"
+   ],
+   "AVA": [
+    "Bruno Cipriano",
+    "Rafael Pais",
+    "Diogo Varela",
+    "Juan Izzo",
+    "Júlio César"
+   ]
+  },
   "alcunhas": {},
   "equipamentos": [
    {
@@ -1310,6 +1538,7 @@
    }
   ],
   "marca": "Select",
-  "equip_nota": "Camisola vestida pelo treinador na apresentação da equipa, em O Setubalense de 1 de setembro de 2026. Falta confirmar se é a de jogo."
+  "equip_nota": "Camisola vestida pelo treinador na apresentação da equipa, em O Setubalense de 1 de setembro de 2026. Falta confirmar se é a de jogo.",
+  "pos_fonte": "Jornal de Desporto"
  }
 }

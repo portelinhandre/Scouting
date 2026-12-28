@@ -65,7 +65,32 @@
     "funcao": "Treinadora de guarda-redes"
    }
   ],
-  "setores": {},
+  "setores": {
+   "GR": [],
+   "DEF": [
+    "Abel Piedade",
+    "João Castanho"
+   ],
+   "MED": [
+    "Guilherme Morais",
+    "Rodrigo Ribeiro",
+    "Igor Correia",
+    "Márcio Loureiro",
+    "Tiago Ferreira",
+    "André Rodrigues",
+    "Diogo Pinheiro",
+    "João Casaca",
+    "João Lopes",
+    "Miguel Martins",
+    "Diogo Almeida",
+    "Tiago Lopes"
+   ],
+   "AVA": [
+    "Diogo Graça",
+    "Rodrigo Pereira",
+    "Pedro Piedade"
+   ]
+  },
   "alcunhas": {},
   "equipamentos": [
    {
@@ -103,7 +128,8 @@
    }
   ],
   "marca": "Adidas",
-  "equip_nota": "Alternativo: fotografia do Jornal de Desporto de 4 de setembro de 2026, no jogo com o SC Moitense. Principal: cores indicadas na página da equipa de veteranos do clube em veteranos.pt, sem indicação de época; falta confirmar nos seniores."
+  "equip_nota": "Alternativo: fotografia do Jornal de Desporto de 4 de setembro de 2026, no jogo com o SC Moitense. Principal: cores indicadas na página da equipa de veteranos do clube em veteranos.pt, sem indicação de época; falta confirmar nos seniores.",
+  "pos_fonte": "Jornal de Desporto"
  },
  "BAN": {
   "nome": "UDC Banheirense",
@@ -130,7 +156,8 @@
     "Rafael Lopes",
     "Rafael Monteiro",
     "Hugo Dores",
-    "Tiago Ferreira"
+    "Tiago Ferreira",
+    "Simão Batista"
    ],
    "MED": [
     "Carlos Ferreira",
@@ -138,7 +165,9 @@
     "Alfredo Júnior",
     "Simão Afonso",
     "Tomás Braz",
-    "Afonso Jerónimo"
+    "Afonso Jerónimo",
+    "Nilton Martins",
+    "Tiago Santos"
    ],
    "AVA": [
     "João Adão",
@@ -146,7 +175,9 @@
     "Guilherme Fernandes",
     "Aduramane Morato",
     "Filipe Maia",
-    "Rodrigo Melo"
+    "Rodrigo Melo",
+    "Tiago Sobral",
+    "Denicelser Major"
    ]
   },
   "alcunhas": {},
@@ -213,7 +244,29 @@
     "funcao": "Apoio diretivo"
    }
   ],
-  "setores": {},
+  "setores": {
+   "GR": [],
+   "DEF": [
+    "Bruno Santiago",
+    "João Pacheco",
+    "Francisco Pires",
+    "Diogo Martins",
+    "Felipe Neves",
+    "Tomás Pires"
+   ],
+   "MED": [
+    "Afonso Palminha",
+    "Gustavo Guerreiro",
+    "Gaspar Carvalho",
+    "Denilson Pontes",
+    "Rodrigo Santinhos"
+   ],
+   "AVA": [
+    "Cláudio Centeno",
+    "Melquias Dadá",
+    "Matheus Viana"
+   ]
+  },
   "alcunhas": {},
   "equipamentos": [
    {
@@ -247,7 +300,8 @@
   ],
   "marca": "Claw",
   "equip_nota": "Fotografia do Jornal de Desporto de 23 de outubro de 2026. Faltam o calção e as meias.",
-  "nota": "Regresso ao futebol sénior depois de vários anos, com muitos jogadores vindos dos juniores."
+  "nota": "Regresso ao futebol sénior depois de vários anos, com muitos jogadores vindos dos juniores.",
+  "pos_fonte": "Jornal de Desporto"
  },
  "CRI": {
   "nome": "CRI, Alhos Vedros",
@@ -385,18 +439,29 @@
    ],
    "DEF": [
     "Rafael Simões",
-    "Fábio Espírito Santo"
+    "Fábio Espírito Santo",
+    "Raul Avinte",
+    "Carlos Esteves",
+    "Rodrigo Silva",
+    "Mauro Spencer"
    ],
    "MED": [
     "Gonçalo Grilo",
     "João Soares",
-    "Diogo Nunes"
+    "Diogo Nunes",
+    "Fabinho",
+    "Micael Veiga",
+    "Natan Santos",
+    "Edilson Furtado"
    ],
    "AVA": [
     "Fábio Mendes",
     "Pedro Nunes",
     "Rodrigo Onofre",
-    "Diogo Ferreira"
+    "Diogo Ferreira",
+    "José Aleixo",
+    "Fábio Santos",
+    "Pedro Candé"
    ]
   },
   "alcunhas": {},
@@ -460,19 +525,28 @@
    ],
    "DEF": [
     "Eurico Martins",
-    "Onildo Costa"
+    "Onildo Costa",
+    "João Carvalho",
+    "David Dias",
+    "Rúben Leston",
+    "Tiago Ferreira",
+    "Simão Freire"
    ],
    "MED": [
     "João Pena",
     "Rafael Sardo",
     "Henrique Santos",
     "Afonso Santos",
-    "Gonçalo Ribeiro"
+    "Gonçalo Ribeiro",
+    "Rodrigo Oliveira",
+    "Rafael Oliveira",
+    "Diogo Figueiredo"
    ],
    "AVA": [
     "Cláudio Soares",
     "Kurt Lopes",
-    "Pedro Barros"
+    "Pedro Barros",
+    "João Graça"
    ]
   },
   "alcunhas": {},
@@ -527,7 +601,7 @@
   "marca": "adidas",
   "equip_nota": "Loja da Desportiva: principal de agosto de 2025, alternativos de abril de 2026; por confirmar se se mantêm em 2026/27.",
   "nota": "O jogo da 9.ª jornada com o CRI não se realizou, por falta de policiamento. A decisão está por conhecer.",
-  "pos_fonte": "zerozero"
+  "pos_fonte": "zerozero e o Jornal de Desporto"
  },
  "QTC": {
   "nome": "AD Quinta do Conde",
@@ -656,7 +730,9 @@
     "Alexandre Boucinha",
     "Paulo Santos",
     "Bruno Silva",
-    "Filipe Gomes"
+    "Filipe Gomes",
+    "Quende Ié",
+    "Elvis Luz"
    ]
   },
   "alcunhas": {},
@@ -785,7 +861,26 @@
   "campo": "Campo da Quinta da Carvalheira, Alhos Vedros",
   "treinador": "Augusto Mata",
   "tecnica": [],
-  "setores": {},
+  "setores": {
+   "GR": [],
+   "DEF": [
+    "Tiago Ferreira",
+    "João Ventura",
+    "Bruno Modesto"
+   ],
+   "MED": [
+    "Lenine Santo",
+    "Pedro Pereira",
+    "José Rodrigues",
+    "Martinho Freitas",
+    "Gonçalo Silva",
+    "Tiago Neto",
+    "Gustavo Lopes"
+   ],
+   "AVA": [
+    "Tomás Correia"
+   ]
+  },
   "alcunhas": {},
   "equipamentos": [
    {
@@ -804,7 +899,7 @@
    },
    {
     "tipo": "Alternativo",
-    "desc": "Todo preto",
+    "desc": "Todo preto, com pormenores verdes na camisola",
     "camisola": {
      "base": "#161616",
      "manga": "#161616",
@@ -823,9 +918,10 @@
     "meias": null
    }
   ],
-  "marca": null,
-  "equip_nota": "Cores indicadas na página da equipa de veteranos do clube em veteranos.pt, sem indicação de época; falta confirmar nos seniores. A página não diz se as listas são horizontais ou verticais.",
-  "nota": "O treinador Augusto Mata é conhecido por Guta."
+  "marca": "Play",
+  "equip_nota": "Cores indicadas na página da equipa de veteranos do clube em veteranos.pt, sem indicação de época; falta confirmar nos seniores. A página não diz se as listas são horizontais ou verticais. Marca e camisola alternativa: fotografia do Jornal de Desporto de 25 de setembro de 2026.",
+  "nota": "O treinador Augusto Mata é conhecido por Guta.",
+  "pos_fonte": "Jornal de Desporto"
  },
  "ZAM": {
   "nome": "ACRUT Zambujalense",
@@ -857,19 +953,24 @@
     "Miguel Silva",
     "Igor Veríssimo",
     "Bernardo Veríssimo",
-    "Nuno Pereira"
+    "Nuno Pereira",
+    "Gonçalo Carvalho",
+    "André Marques",
+    "Luís Correia"
    ],
    "MED": [
     "Pedro Pereira",
     "Daniel Gomes",
     "Daniel Santos",
-    "Diogo Formiga"
+    "Diogo Formiga",
+    "Duscher Carvalho"
    ],
    "AVA": [
     "João Coelho",
     "Wilson Semedo",
     "Beferson Leitão",
-    "Heverton Ido"
+    "Heverton Ido",
+    "Hélder Fonseca"
    ]
   },
   "alcunhas": {},
@@ -929,6 +1030,6 @@
   ],
   "marca": "adidas",
   "equip_nota": "Loja da Desportiva, artigos de 2025/26; por confirmar se se mantêm em 2026/27.",
-  "pos_fonte": "zerozero"
+  "pos_fonte": "zerozero e o Jornal de Desporto"
  }
 }

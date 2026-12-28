@@ -379,3 +379,9 @@ A plataforma é para árbitros prepararem jogos. Escreve sempre com neutralidade
 - `ferramentas/equip_clube.py` aplica-o a todas as provas. `campos.py` chama-o no fim, por isso `campos.py` tem de ser sempre o último a correr.
 - `base/equipamentos_pesquisa.json`: o que vem da pesquisa. Só completa: `muda` altera o tipo de um equipamento já existente (pela descrição) e `novos` acrescenta os tipos que faltam. Nunca substitui um equipamento já descrito.
 - Vários guarda-redes: `Guarda-redes`, `Guarda-redes 2`, `Guarda-redes 3`. Novo desenho na camisola: `barra` (uma faixa horizontal no peito).
+
+## Jornal de Desporto: plantéis, equipas técnicas e cores (distritais)
+
+- O feed `https://www.jornaldedesporto.pt/feeds/posts/default?alt=json&max-results=150&start-index=N&published-min=…` traz o texto e as fotografias de todos os artigos. As páginas estão em `/feeds/pages/default?alt=json`.
+- Os artigos "Mercado de transferências" (agosto de 2026) e a página da 2.ª Divisão têm os plantéis por posição e as equipas técnicas. As posições entram em `setores`, só para nomes que já estão nas fichas.
+- Quando o treinador muda, a equipa técnica anunciada no verão deixa de servir, salvo se a notícia disser quem fica.
