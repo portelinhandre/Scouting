@@ -372,3 +372,8 @@ A plataforma é para árbitros prepararem jogos. Escreve sempre com neutralidade
 - **Sem equipamento:** se nenhuma camisola for conhecida, `topo` mostra só o aviso "Equipamentos por confirmar".
 - **Página da prova no telemóvel:** `fecha()` recolhe também os marcadores (`s-mm`) e as regras (`s-rg`), nas provas e nas fases seguintes.
 - **Equipamentos na página da equipa:** só no topo (já não há secção `eq`); a descrição, a marca e a fonte (`equip_nota`) abrem em `dK`. Acima de 1000 px, o próximo jogo aparece por baixo das camisolas (`resumo(t,e,1)`).
+
+## Equipamentos confirmados por clube (28/12/2026)
+- `base/equipamentos_clube.json`: equipamentos enviados pelo dono da plataforma, um registo por clube com todas as `siglas`. Vale mais do que os outros ficheiros de equipamentos: não o substituas por fotografias da imprensa; só completa o que lá estiver a `null`.
+- `ferramentas/equip_clube.py` aplica-o a todas as provas. `campos.py` chama-o no fim, por isso `campos.py` tem de ser sempre o último a correr.
+- Vários guarda-redes: `Guarda-redes`, `Guarda-redes 2`, `Guarda-redes 3`. Novo desenho na camisola: `barra` (uma faixa horizontal no peito).

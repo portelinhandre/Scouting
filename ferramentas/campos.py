@@ -33,3 +33,4 @@ for t,r,m in B['distrital']:
     o[t]=[E[t]['campo'],r,3,m]
 json.dump(o,open(os.path.join(R,'campos.json'),'w'),ensure_ascii=False,separators=(',',':'))
 print(len(o),'equipas com campo')
+import equip_clube;equip_clube.aplica()
