@@ -1,12 +1,13 @@
-"""Põe em index.html e sw.js a versão (resumo do conteúdo) de visual.css, visual.js e exportar.js.
+"""Põe em index.html, observador.html e sw.js a versão (resumo do conteúdo) dos ficheiros de estilo e de código.
 Correr sempre que um destes ficheiros mudar: sem isto, quem já visitou a página fica com o estilo antigo guardado e vê tudo desarrumado.
 Com --ver só confere e falha se estiver desatualizado."""
 import hashlib,re,sys
 from pathlib import Path
 R=Path(__file__).resolve().parent.parent;mal=0
-for alvo in ('index.html','sw.js'):
+GERAL=('visual.css','visual.js','exportar.js');OBS=('observador.css','observador-regras.js','observador-textos.js','observador.js')
+for alvo,L in (('index.html',GERAL),('observador.html',OBS),('sw.js',GERAL+OBS)):
     a=(R/alvo).read_text();b=a
-    for f in ('visual.css','visual.js','exportar.js'):
+    for f in L:
         v=hashlib.sha1((R/f).read_bytes()).hexdigest()[:8]
         b,n=re.subn(r'(["\'])'+re.escape(f)+r'(\?v=\w+)?\1',lambda m:f'{m[1]}{f}?v={v}{m[1]}',b)
         assert n,(alvo,f)

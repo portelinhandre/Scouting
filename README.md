@@ -4,6 +4,7 @@ Plataforma de scouting da época 2026/27: seniores da AF Setúbal (1.ª Divisão
 
 - Início com a escolha entre Distrital, FPF (dividida por escalão) e Feminino, pesquisa e uma página por prova, equipa e jogo.
 - Download do scouting de cada equipa em PDF ou PowerPoint, feito no browser.
+- Caderno do observador (`observador.html`): ferramenta pessoal para observadores de árbitros, com os dados só no aparelho de cada um.
 
 É uma página estática: `index.html` lê `dados.json`, que é gerado por `ferramentas/constroi.py` a partir da pasta `base/`.
 

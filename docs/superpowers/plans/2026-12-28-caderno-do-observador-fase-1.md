@@ -41,8 +41,8 @@ Relatório (fase 2, precisa do PDF). Registo por toques e ficheiro com palavra-p
 
 **Produz:** `novoJogo(dados)`, `novoLance(jogo, dados)`, `calc(jogo, q, semErro)` → `{v, passos:[{lance, titulo, regra, v, opcao}], relevantes, cond}`, `notaFinal(jogo, q)`, `pendente(lance)`, `lerLinha(texto)` → `{lance}` ou `{erro}`, `ordem(jogo)`, `descreve(lance)`, `ESC`, `CAP`, `COD`, `n2(v)`.
 
-- [ ] Testes: cada linha da secção "Sugestão de nota" do desenho, com as notas exatas; dificuldades combinadas; categorias; erro de direito; as linhas de exemplo da folha
-- [ ] Ver falhar, escrever as regras, ver passar, guardar
+- [x] Testes: cada linha da secção "Sugestão de nota" do desenho, com as notas exatas; dificuldades combinadas; categorias; erro de direito; as linhas de exemplo da folha
+- [x] Ver falhar, escrever as regras, ver passar, guardar
 
 ### Tarefa 2: mensagens e reunião
 
@@ -50,8 +50,8 @@ Relatório (fase 2, precisa do PDF). Registo por toques e ficheiro com palavra-p
 
 **Produz:** `mensagens(jogo)` → `{notas, lances}`, `reuniao(jogo)` → texto, `prazos(jogo)` → `{sms, rel}` em datas, ou `null`.
 
-- [ ] Testes: formato exato do guia, nota condicionada, `SLC`, códigos, reunião sem nota, prazo depois da meia-noite
-- [ ] Ver falhar, escrever, ver passar, guardar
+- [x] Testes: formato exato do guia, nota condicionada, `SLC`, códigos, reunião sem nota, prazo depois da meia-noite
+- [x] Ver falhar, escrever, ver passar, guardar
 
 ### Tarefa 3: página
 
@@ -59,12 +59,12 @@ Relatório (fase 2, precisa do PDF). Registo por toques e ficheiro com palavra-p
 
 Endereços: `#` lista, `#novo` (aceita os dados do jogo), `#j/<id>/<lances|aspetos|nota|mensagens|reuniao|folha|dados>`. Guarda em `localStorage`, uma chave `observador:<id>` por jogo.
 
-- [ ] Teste no navegador: criar jogo, passar linhas, corrigir, apagar e anular, nota, mensagens, reunião, recarregar, armazenamento bloqueado, 360 px, folha numa só página A4
-- [ ] Escrever a página até passar, ver o aspeto, guardar
+- [x] Teste no navegador: criar jogo, passar linhas, corrigir, apagar e anular, nota, mensagens, reunião, recarregar, armazenamento bloqueado, 360 px, folha numa só página A4
+- [x] Escrever a página até passar, ver o aspeto, guardar
 
 ### Tarefa 4: ligação à plataforma
 
 **Ficheiros:** `index.html` (secção no início e botão na página do jogo), `sw.js`, `ferramentas/versoes.py`, `README.md`, `ferramentas/INSTRUCOES.md`
 
-- [ ] Teste no navegador: do início e do jogo chega-se ao caderno com os dados preenchidos; abre sem rede
-- [ ] Ligar, correr `versoes.py --ver`, guardar e enviar para o ramo
+- [x] Teste no navegador: do início e do jogo chega-se ao caderno com os dados preenchidos; abre sem rede
+- [x] Ligar, correr `versoes.py --ver`, guardar e enviar para o ramo

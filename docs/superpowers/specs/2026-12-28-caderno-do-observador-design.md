@@ -1,6 +1,6 @@
 # Caderno do observador: desenho
 
-Estado: à espera de aprovação. O capítulo "Relatório" será afinado quando chegar o PDF do relatório ou a imagem do SCORE.
+Estado: aprovado em 28/12/2026, para construir por fases: **1)** folha, passagem dos lances, nota, mensagens e reunião; **2)** relatório; **3)** registo por toques e ficheiro para o computador. O capítulo "Relatório" será afinado quando chegar o PDF do relatório ou a imagem do SCORE.
 
 As decisões marcadas **(proposta)** foram tomadas por quem escreveu este documento e podem ser mudadas. As restantes vêm da conversa ou dos documentos da AFS.
 
@@ -112,7 +112,7 @@ Não são calculados, ficam ao critério do observador: correção de decisões,
 ## Mensagens
 
 - **Notas**, uma linha por elemento: `Equipa A – Equipa B, Árbitro – (nome), Nota – 8,40, (observador)`. Com erro relevante: `Nota – 7,80 (8,40)`.
-- **Lances críticos:** `Equipa A – Equipa B, Min 40 PP, (observador)`, ou `SLC` se não houver. Códigos do guia: PP, PP (Errado), CV, CV (Errado), CA2B, CA2 (Errado), FJ (Errado), Golo, Golo (Errado), OUTR. Amarelos simples e aspetos não entram.
+- **Lances críticos:** `Equipa A – Equipa B, Min 40 PP, (observador)`, ou `SLC` se não houver. Códigos do guia: PP, PP (Errado), CV, CV (Errado), CA2B, CA2 (Errado), FJ (Errado), Golo (bem), Golo (mal) quando é mal anulado, Golo (Errado) quando é mal validado, OUTR. Amarelos simples e aspetos não entram.
 - Mostra quanto falta para os 60 minutos, a contar do fim do jogo.
 - O número de destino não vem na ferramenta; o observador já o tem no guia.
 
