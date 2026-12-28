@@ -34,7 +34,10 @@ try{
  await vai(p,'Lances');await p.evaluate(()=>{Storage.prototype.setItem=()=>{throw new DOMException('cheio','QuotaExceededError')}});await p.fill('#lin','80 CA 3A +');await p.press('#lin','Enter');A.ok(await p.isVisible('#aviso'));
  await p.reload();p.once('dialog',d=>d.accept());await vai(p,'Jogo');await p.click('text=Apagar este jogo');await p.waitForSelector('text=Ainda não tens jogos');
  /* a partir da plataforma */
- await p.goto(U);await p.waitForSelector('#s-obs');await largura(p,'início');if(FT)await p.locator('#s-obs').screenshot({path:FT+'/inicio.png'});await p.click('#s-obs a');await p.waitForURL(/observador\.html/);
+ await p.goto(U);await p.waitForSelector('#s-obs');await largura(p,'início');if(FT)await p.locator('#s-obs').screenshot({path:FT+'/inicio.png'});await p.click('text=Imprimir folha em branco');await p.waitForSelector('.fo');A.match(await p.innerText('.fo h2'),/A: _+ – B: _+/);await largura(p,'folha em branco');
+ const umaPag=async n=>{await p.emulateMedia({media:'print'});const f=await p.pdf({preferCSSPageSize:true});A.equal((f.toString('latin1').match(/\/Type\s*\/Page\b/g)||[]).length,1,n);if(FT)fs.writeFileSync(`${FT}/${n}.pdf`,f);await p.emulateMedia({media:null})};await umaPag('folha-em-branco');
+ await p.goto(U+'#jogo/AMO/CIN');await p.click('text=Imprimir folha do observador');await p.waitForSelector('.fo');A.match(await p.innerText('.fo'),/Amora[\s\S]*10 de janeiro, 15h00/);await umaPag('folha-do-jogo');A.equal(await p.evaluate(()=>Object.keys(localStorage).filter(k=>k.startsWith('observador:')).length),0);
+ await p.goto(U);await p.click('#s-obs a');await p.waitForURL(/observador\.html/);
  await p.click('text=Novo jogo');await p.waitForSelector('#ej');await p.selectOption('#ej','0');A.ok(await p.inputValue('[name=casa]'));A.match(await p.inputValue('[name=data]'),/^20/);
  await p.goto(U+'#jogo/AMO/CIN');await p.waitForSelector('text=Observar este jogo');await p.click('text=Observar este jogo');await p.waitForURL(/observador/);A.match(await p.inputValue('[name=casa]'),/Amora/);A.equal(await p.inputValue('[name=data]'),'2027-01-10');A.equal(await p.inputValue('[name=hora]'),'15:00');
 }catch(e){console.error(e);process.exitCode=1}
