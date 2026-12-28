@@ -8,11 +8,11 @@ def completa(e,x):
     L=e.get('equipamentos') or []
     for k in L:
         if k['desc'] in x['muda']:k['tipo']=x['muda'][k['desc']]
-    for k in L:
-        if k['desc'] in x.get('pecas',{}):k.update(x['pecas'][k['desc']])
     for z in x['novos']:
         v=[k for k in L if k['tipo']==z['tipo'] and '[por confirmar]' not in k['desc']]
         if not v:L.append(json.loads(json.dumps(z)))
+    for k in L: # depois dos novos, para as peças chegarem também a eles
+        if k['desc'] in x.get('pecas',{}):k.update(x['pecas'][k['desc']])
     tem={k['tipo'] for k in L if '[por confirmar]' not in k['desc']}
     L=[k for k in L if '[por confirmar]' not in k['desc'] or k['tipo'] not in tem]
     O=['Principal','Alternativo','Terceiro','Quarto','Usado em jogo','Guarda-redes','Guarda-redes 2','Guarda-redes 3']

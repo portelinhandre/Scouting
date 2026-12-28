@@ -968,6 +968,177 @@
    [
     "F17-LPS"
    ]
+  ],
+  [
+   "Estádio do Desportivo de Ronfe",
+   "Ronfe",
+   null,
+   [],
+   [
+    "F29-RON"
+   ]
+  ],
+  [
+   "Estádio de Ribes",
+   "Santa Maria de Oliveira",
+   null,
+   [],
+   [
+    "F29-OL2"
+   ]
+  ],
+  [
+   "Complexo Desportivo Elias Pereira",
+   "Sacavém",
+   "sintético",
+   [],
+   [
+    "S2-SAC"
+   ]
+  ],
+  [
+   "Estádio José Arcanjo",
+   "Olhão",
+   null,
+   [],
+   [
+    "S2-OLH"
+   ]
+  ],
+  [
+   "Estádio 1.º de Maio",
+   "Montemor-o-Novo",
+   null,
+   [],
+   [
+    "S2-UNI"
+   ]
+  ],
+  [
+   "Estádio Municipal de Armação de Pêra",
+   "",
+   "sintético",
+   [],
+   [
+    "F29-ARM"
+   ]
+  ],
+  [
+   "Campo da Arregaça",
+   "Coimbra",
+   null,
+   [],
+   [
+    "F29-UNI"
+   ]
+  ],
+  [
+   "Campo Ribeiro Real",
+   "Câmara de Lobos",
+   null,
+   [],
+   [
+    "F29-XAV"
+   ]
+  ],
+  [
+   "Estádio Municipal da Pedreira",
+   "São Pedro do Sul",
+   null,
+   [],
+   [
+    "F29-SAM"
+   ]
+  ],
+  [
+   "Estádio Trigueiros de Aragão",
+   "Alcains",
+   null,
+   [],
+   [
+    "S2-ALC"
+   ]
+  ],
+  [
+   "Campo Municipal da Correlhã",
+   "Ponte de Lima",
+   null,
+   [],
+   [
+    "S2-COR"
+   ]
+  ],
+  [
+   "Complexo Desportivo Fernando Mamede",
+   "Beja",
+   null,
+   [],
+   [
+    "F29-BEJ"
+   ]
+  ],
+  [
+   "Juncal Desportos",
+   "Moita",
+   "sintético",
+   [],
+   [
+    "F29-MOI"
+   ]
+  ],
+  [
+   "Estádio Dom Manuel de Mello",
+   "Almeirim",
+   null,
+   [],
+   [
+    "F29-ALM"
+   ]
+  ],
+  [
+   "Campo Albano Tomé Feteira",
+   "Vieira de Leiria",
+   "sintético",
+   [],
+   [
+    "S2-VIE"
+   ]
+  ],
+  [
+   "Campo da Eira",
+   "Odiáxere",
+   "sintético",
+   [],
+   [
+    "S2-ODI"
+   ]
+  ],
+  [
+   "Estádio Municipal da Marinha Grande",
+   "",
+   null,
+   [],
+   [
+    "S2-MAR"
+   ]
+  ],
+  [
+   "Estádio de São Sebastião",
+   "Mirandela",
+   "natural",
+   [],
+   [
+    "F29-MIR"
+   ]
+  ],
+  [
+   "Estádio Municipal de Portimão",
+   "",
+   null,
+   [],
+   [
+    "S23-POR"
+   ]
   ]
  ],
  "fpf": [

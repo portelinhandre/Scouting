@@ -392,3 +392,9 @@ A plataforma é para árbitros prepararem jogos. Escreve sempre com neutralidade
 - Lojas oficiais dos clubes (Gil Vicente, Famalicão, Vitória FC) vendem o conjunto 2026/27.
 - Muitos sites de clubes têm fotografias de jogo nas notícias (`/wp-json/wp/v2/posts?per_page=40&_embed=wp:featuredmedia`), que mostram também o adversário. Confirmar o adversário pelo calendário e a data antes de gravar. Ler sempre primeiro o robots.txt completo: se proibir `/wp-json/`, não usar.
 - Em `base/equipamentos_pesquisa.json` só vale uma entrada por sigla (a última): juntar à existente, nunca criar outra.
+
+## Futebol feminino: treinadores e jogadoras da IV Divisão
+
+- magrica.pt (API `wp-json/wp/v2/posts`, robots permite) entrevista jogadoras e treinadores da IV Divisão, sobretudo das séries D e E: a ficha no início do texto tem clube, idade, posição e número. Só entram jogadoras com 18 anos ou mais; as de julho e agosto podem ser da época anterior.
+- A hora do jogo não conta como falta: é o árbitro que a escreve.
+- Campos: quando só se sabe o campo principal do clube, a sigla da formação entra na quinta posição de `clubes` em `base/campos.json` (aparece com aviso para confirmar).

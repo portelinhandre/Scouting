@@ -181,6 +181,10 @@
    [
     "Cláudio Araújo",
     "Treinador-adjunto"
+   ],
+   [
+    "Tomás Ferreira",
+    "Treinador-adjunto"
    ]
   ],
   "JUV": [
@@ -505,6 +509,42 @@
    [
     "Tiago Freitas",
     "Treinador de guarda-redes"
+   ]
+  ],
+  "CUC": [
+   [
+    "Carlos Mota",
+    "Treinador"
+   ]
+  ],
+  "LRO": [
+   [
+    "Nuno Silva",
+    "Treinador"
+   ]
+  ],
+  "ARG": [
+   [
+    "Rui Ferreira",
+    "Treinador"
+   ]
+  ],
+  "CRU": [
+   [
+    "Luís Azevedo",
+    "Treinador"
+   ]
+  ],
+  "LOB": [
+   [
+    "Arlindo Silva",
+    "Treinador"
+   ]
+  ],
+  "SMT": [
+   [
+    "Fábio Cunha",
+    "Treinador"
    ]
   ]
  },
