@@ -1983,9 +1983,219 @@
    "Lisboa",
    "sintético",
    "100 x 65 m"
+  ],
+  [
+   "NAC-PAR",
+   "Estádio Municipal das Laranjeiras",
+   "Paredes",
+   "natural",
+   "105 x 65 m"
+  ],
+  [
+   "NAC-LEC",
+   "Estádio do Leça FC",
+   "Leça da Palmeira",
+   "natural",
+   "105 x 68 m"
+  ],
+  [
+   "NAC-MCO",
+   "Estádio Municipal do Marco de Canaveses",
+   "Marco de Canaveses",
+   "natural",
+   "105 x 68 m"
+  ],
+  [
+   "NAC-VIA",
+   "Estádio Dr. José de Matos",
+   "Viana do Castelo",
+   "natural",
+   "104 x 68 m"
+  ],
+  [
+   "NAC-VAR",
+   "Estádio do Varzim Sport Club",
+   "Póvoa de Varzim",
+   "natural",
+   "103 x 66 m"
+  ],
+  [
+   "NAC-FAF",
+   "Estádio Municipal de Fafe",
+   "Fafe",
+   "natural",
+   "105 x 68 m"
+  ],
+  [
+   "NAC-PAC",
+   "Estádio Capital do Móvel",
+   "Paços de Ferreira",
+   "natural",
+   "103 x 65 m"
+  ],
+  [
+   "NAC-VSB",
+   "Campo n.º 5 do Complexo Desportivo Dr. António Pimenta Machado",
+   "Guimarães",
+   "natural",
+   "100 x 65 m"
+  ],
+  [
+   "NAC-TRO",
+   "Estádio do Clube Desportivo Trofense",
+   "Trofa",
+   "natural",
+   "105 x 65 m"
+  ],
+  [
+   "NAC-SJV",
+   "Estádio do Sporting Clube São João de Ver",
+   "Santa Maria da Feira",
+   "natural",
+   "100 x 65 m"
+  ],
+  [
+   "NAC-BEL",
+   "Estádio do Restelo",
+   "Lisboa",
+   "natural",
+   "105 x 68 m"
+  ],
+  [
+   "NAC-ATL",
+   "Estádio da Tapadinha",
+   "Lisboa",
+   "natural",
+   "105 x 67 m"
+  ],
+  [
+   "NAC-USA",
+   "Campo Chã das Padeiras",
+   "Santarém",
+   "natural",
+   "100 x 64 m"
+  ],
+  [
+   "NAC-MAF",
+   "Parque Desportivo Municipal de Mafra",
+   "Mafra",
+   "natural",
+   "102 x 64 m"
+  ],
+  [
+   "NAC-OLI",
+   "Estádio Carlos Osório",
+   "Oliveira de Azeméis",
+   "natural",
+   "100 x 64 m"
+  ],
+  [
+   "NAC-LOU",
+   "Estádio Algarve",
+   "Parque das Cidades, Almancil",
+   "natural",
+   "105 x 68 m"
+  ],
+  [
+   "NAC-LUS",
+   "Campo Estrela",
+   "Évora",
+   "natural",
+   "105 x 68 m"
+  ],
+  [
+   "NAC-CAL",
+   "Campo da Mata",
+   "Caldas da Rainha",
+   "natural",
+   "104 x 65 m"
+  ],
+  [
+   "NAC-COV",
+   "Estádio Municipal José dos Santos Pinto",
+   "Covilhã",
+   "natural",
+   "100 x 64 m"
+  ],
+  [
+   "NAC-SER",
+   "Estádio Municipal D. Nuno Álvares Pereira",
+   "Cernache do Bonjardim",
+   "natural",
+   "105 x 68 m"
+  ],
+  [
+   "FEM-MAR",
+   "Estádio da Imaculada Conceição",
+   "Funchal",
+   "natural",
+   "101 x 64 m"
+  ],
+  [
+   "FEM-FCP",
+   "Estádio Luís Filipe Menezes",
+   "Vila Nova de Gaia",
+   "natural",
+   "105 x 68 m"
+  ],
+  [
+   "FEM-RIO",
+   "Estádio do Rio Ave FC",
+   "Vila do Conde",
+   "natural",
+   "105 x 68 m"
+  ],
+  [
+   "FEM-RAC",
+   "Complexo Municipal de Atletismo",
+   "Setúbal",
+   "natural",
+   "100 x 64 m"
+  ],
+  [
+   "FEM-BRA",
+   "Estádio Amélia Morais",
+   "Dume, Braga",
+   "natural",
+   "105 x 68 m"
+  ],
+  [
+   "FEM-TOR",
+   "Campo Manuel Marques",
+   "Torres Vedras",
+   "natural",
+   "104 x 67 m"
+  ],
+  [
+   "FEM-SLB",
+   "Campo n.º 1 do Benfica Campus",
+   "Seixal",
+   "natural",
+   "105 x 68 m"
+  ],
+  [
+   "FEM-SCP",
+   "Estádio Aurélio Pereira",
+   "Alcochete",
+   "natural",
+   "105 x 68 m"
+  ],
+  [
+   "FEM-VAL",
+   "Estádio Dr. Jorge Sampaio",
+   "Pedroso, Vila Nova de Gaia",
+   "natural",
+   "105 x 68 m"
+  ],
+  [
+   "FEM-VSC",
+   "Campo n.º 5 do Complexo Desportivo Dr. António Pimenta Machado",
+   "Guimarães",
+   "natural",
+   "100 x 65 m"
   ]
  ],
- "fonte_fpf": "Programas de jogos da FPF: CO 134 (20/08/2026, Sub-17 II), CO 413 (Liga Feminina Sub-19, 2.ª fase), CO 429 (21/12/2026, Sub-17 II, 2.ª fase), CO 438 (23/12/2026, Liga Next Gen, 2.ª fase), CO 443 (23/12/2026, Sub-19 II, 2.ª fase) e CO 446 (24/12/2026, Sub-17 I, 2.ª fase)",
+ "fonte_fpf": "Programas de jogos da FPF: CO 35 (16/07/2026, Liga 3, 1.ª fase), CO 60 (28/07/2026, Liga BPI, 1.ª fase), CO 134 (20/08/2026, Sub-17 II), CO 413 (Liga Feminina Sub-19, 2.ª fase), CO 429 (21/12/2026, Sub-17 II, 2.ª fase), CO 438 (23/12/2026, Liga Next Gen, 2.ª fase), CO 443 (23/12/2026, Sub-19 II, 2.ª fase) e CO 446 (24/12/2026, Sub-17 I, 2.ª fase)",
  "jovens": {
   "S2-AVS": "S27-AVS",
   "S19-FAM": "S27-FAM",
