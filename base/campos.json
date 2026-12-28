@@ -3322,79 +3322,433 @@
    "Massamá, Queluz",
    "sintético",
    "100 x 64 m"
+  ],
+  [
+   "S19-BRA",
+   "Campo n.º 1 da Cidade Desportiva do SC Braga",
+   "Dume, Braga",
+   "natural",
+   "105 x 68 m"
+  ],
+  [
+   "S19-RIO",
+   "Campo de Treinos n.º 1 do Rio Ave FC",
+   "Vila do Conde",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "S19-FCP",
+   "Estádio Dr. Jorge Sampaio",
+   "Pedroso, Vila Nova de Gaia",
+   "natural",
+   "105 x 68 m"
+  ],
+  [
+   "S19-VSC",
+   "Campo n.º 6 do Complexo Desportivo Dr. António Pimenta Machado",
+   "Guimarães",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "S19-FAM",
+   "Campo n.º 1 da Academia do FC Famalicão",
+   "Esmeriz",
+   "sintético",
+   "102 x 66 m"
+  ],
+  [
+   "S19-GIL",
+   "Complexo Desportivo de São Martinho",
+   "São Martinho de Vila Frescainha, Barcelos",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "S19-ACV",
+   "Campo 1.º de Maio (Fontelo)",
+   "Viseu",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "S19-FEI",
+   "Campo 2 do Complexo Rodrigo Nunes",
+   "Santa Maria da Feira",
+   "natural",
+   "105 x 68 m"
+  ],
+  [
+   "S19-VIZ",
+   "Campo Municipal de Santo Adrião",
+   "Santo Adrião, Vizela",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "S19-MOR",
+   "Campo n.º 2 do Moreirense FC",
+   "Moreira de Cónegos",
+   "sintético",
+   "102 x 64 m"
+  ],
+  [
+   "S19-SCP",
+   "Estádio Aurélio Pereira",
+   "Alcochete",
+   "natural",
+   "105 x 68 m"
+  ],
+  [
+   "S19-SLB",
+   "Campo n.º 1 do Benfica Campus",
+   "Seixal",
+   "natural",
+   "105 x 68 m"
+  ],
+  [
+   "S19-MAF",
+   "Campo Dr. Mário Silveira",
+   "Mafra",
+   "natural",
+   "101 x 64 m"
+  ],
+  [
+   "S19-FAR",
+   "Campo do Complexo Desportivo da Penha",
+   "Faro",
+   "sintético",
+   "103 x 68 m"
+  ],
+  [
+   "S19-STC",
+   "Complexo Desportivo do Lajedo",
+   "Ponta Delgada",
+   "natural",
+   "100 x 68 m"
+  ],
+  [
+   "S19-CPI",
+   "Campo n.º 3 do Estádio Pina Manique",
+   "Lisboa",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "S19-LEI",
+   "Campo da Academia da UD Leiria (campo da mata)",
+   "Quintas do Sirol, Santa Eufémia, Leiria",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "S19-ORI",
+   "Campo Eng.º Carlos Salema",
+   "Marvila, Lisboa",
+   "natural",
+   "104 x 64 m"
+  ],
+  [
+   "S19-TOR",
+   "Campo n.º 1 da Academia do Torreense, Complexo Desportivo de Arenes",
+   "Torres Vedras",
+   "sintético",
+   "104 x 68 m"
+  ],
+  [
+   "S19-ALV",
+   "Campo 1 do Centro de Formação do FC Alverca",
+   "Alverca",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "S15-FCP",
+   "Estádio Dr. Jorge Sampaio",
+   "Pedroso, Vila Nova de Gaia",
+   "natural",
+   "105 x 68 m"
+  ],
+  [
+   "S15-TON",
+   "Parque de Jogos Bairro Novo",
+   "Nandufe",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "S15-FAM",
+   "Campo n.º 1 da Academia do FC Famalicão",
+   "Esmeriz",
+   "sintético",
+   "102 x 66 m"
+  ],
+  [
+   "S15-FEI",
+   "Campo 6 do Complexo Rodrigo Nunes",
+   "Sanfins, Santa Maria da Feira",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "S15-GIL",
+   "Complexo Desportivo de São Martinho",
+   "São Martinho de Vila Frescainha, Barcelos",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "S15-TAB",
+   "Complexo Desportivo da Taboeira",
+   "Taboeira, Aveiro",
+   "sintético",
+   "102 x 67 m"
+  ],
+  [
+   "S15-PAC",
+   "Campo de Treinos n.º 1 do FC Paços de Ferreira",
+   "Paços de Ferreira",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "S15-VSC",
+   "Campo n.º 6 do Complexo Desportivo Dr. António Pimenta Machado",
+   "Guimarães",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "S15-RIO",
+   "Campo de Treinos n.º 1 do Rio Ave FC",
+   "Vila do Conde",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "S15-BRA",
+   "Campo n.º 2 da Cidade Desportiva do SC Braga",
+   "Dume, Braga",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "S15-SAN",
+   "Campo da Escola Superior Agrária",
+   "Santarém",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "S15-ANC",
+   "Parque Desportivo de Ançã",
+   "Ançã",
+   "sintético",
+   "100 x 68 m"
+  ],
+  [
+   "S15-SLB",
+   "Campo n.º 7 do Benfica Campus",
+   "Seixal",
+   "natural",
+   "105 x 68 m"
+  ],
+  [
+   "S15-POR",
+   "Campo Major David Neto 2",
+   "Portimão",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "S15-BEL",
+   "Campo Major Baptista da Silva",
+   "Lisboa",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "S15-VFC",
+   "Campo do Olival",
+   "Águas de Moura",
+   "sintético",
+   "104 x 64 m"
+  ],
+  [
+   "S15-ALV",
+   "Campo 1 do Centro de Formação do FC Alverca",
+   "Alverca",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "S15-SCP",
+   "Estádio Aurélio Pereira",
+   "Alcochete",
+   "natural",
+   "105 x 68 m"
+  ],
+  [
+   "S15-FAR",
+   "Campo do Complexo Desportivo da Penha",
+   "Faro",
+   "sintético",
+   "103 x 68 m"
+  ],
+  [
+   "S15-EST",
+   "Campo n.º 2 do CTFD",
+   "Monte Estoril",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "F29-BRAB",
+   "Campo n.º 2 da Cidade Desportiva do SC Braga",
+   "Dume, Braga",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "F29-VSCB",
+   "Campo n.º 6 do Complexo Desportivo Dr. António Pimenta Machado",
+   "Guimarães",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "F29-RIO",
+   "Campo de Treinos n.º 1 do Rio Ave FC",
+   "Vila do Conde",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "F29-LXS",
+   "Complexo Desportivo Óscar Marques",
+   "Matosinhos",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "F29-VAL",
+   "Complexo Desportivo de Valadares",
+   "Valadares",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "F29-HER",
+   "Campo do CCD Porto",
+   "Porto",
+   "sintético",
+   "95 x 60 m"
+  ],
+  [
+   "F29-ALBB",
+   "Estádio Municipal António Augusto Martins Pereira",
+   "Albergaria-a-Velha",
+   "sintético",
+   "103 x 67 m"
+  ],
+  [
+   "F29-BEM",
+   "Campo Quebramar, Complexo de Campos de Treino do Estádio Municipal de Aveiro",
+   "Taboeira, Aveiro",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "F29-TON",
+   "Campo do Corte",
+   "Campo de Besteiros",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "F29-CCM",
+   "Parque de Jogos do Soutocico",
+   "Soutocico",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "F29-VID",
+   "Estádio Municipal da Marinha Grande",
+   "Marinha Grande",
+   "natural",
+   "105 x 67 m"
+  ],
+  [
+   "F29-OUR",
+   "Campo da Caridade",
+   "Ourém",
+   "sintético",
+   "102 x 64 m"
+  ],
+  [
+   "F29-CPI",
+   "Campo n.º 3 do Estádio Pina Manique",
+   "Lisboa",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "F29-ALV",
+   "Campo 1 do Centro de Formação do FC Alverca",
+   "Alverca",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "F29-AMO",
+   "Parque do Serrado",
+   "Amora",
+   "sintético",
+   "102 x 65 m"
+  ],
+  [
+   "F29-FER",
+   "Estádio da Nora n.º 2",
+   "Ferreiras",
+   "sintético",
+   "92 x 56 m"
   ]
  ],
- "fonte_fpf": "Programas de jogos da FPF: CO 35 (16/07/2026, Liga 3, 1.ª fase), CO 53 (25/07/2026, Campeonato de Portugal, 1.ª fase), CO 60 (28/07/2026, Liga BPI, 1.ª fase), CO 134 (20/08/2026, Sub-17 II), CO 138 (21/08/2026, Liga Feminina Sub-17, 1.ª fase), CO 142 (II Divisão feminina, 1.ª fase), CO 191 (08/09/2026, III Divisão feminina, 1.ª fase), CO 192 (IV Divisão feminina, 1.ª fase), CO 413 (Liga Feminina Sub-19, 2.ª fase), CO 429 (21/12/2026, Sub-17 II, 2.ª fase), CO 438 (23/12/2026, Liga Next Gen, 2.ª fase), CO 443 (23/12/2026, Sub-19 II, 2.ª fase) e CO 446 (24/12/2026, Sub-17 I, 2.ª fase)",
+ "fonte_fpf": "Programas de jogos da FPF: CO 15 (Sub-19 I, 1.ª fase), CO 87 (10/08/2026, Sub-15 I, 1.ª fase), CO 35 (16/07/2026, Liga 3, 1.ª fase), CO 53 (25/07/2026, Campeonato de Portugal, 1.ª fase), CO 60 (28/07/2026, Liga BPI, 1.ª fase), CO 134 (20/08/2026, Sub-17 II), CO 138 (21/08/2026, Liga Feminina Sub-17, 1.ª fase), CO 142 (II Divisão feminina, 1.ª fase), CO 191 (08/09/2026, III Divisão feminina, 1.ª fase), CO 192 (IV Divisão feminina, 1.ª fase), CO 360 (27/11/2026, Sub-19 II feminina, 2.ª fase), CO 413 (Liga Feminina Sub-19, 2.ª fase), CO 429 (21/12/2026, Sub-17 II, 2.ª fase), CO 438 (23/12/2026, Liga Next Gen, 2.ª fase), CO 443 (23/12/2026, Sub-19 II, 2.ª fase) e CO 446 (24/12/2026, Sub-17 I, 2.ª fase)",
  "jovens": {
   "S2-AVS": "S27-AVS",
-  "S19-FAM": "S27-FAM",
-  "S15-FAM": "S27-FAM",
-  "S19-GIL": "S27-GIL",
-  "S15-GIL": "S27-GIL",
-  "S19-MOR": "S27-MOR",
   "S2-MOR": "S27-MOR",
-  "S19-BRA": "S27-BRB",
-  "S15-BRA": "S27-BRB",
   "S2-BRB": "S27-BRB",
-  "S19-VSC": "S27-VSB",
-  "S15-VSC": "S27-VSB",
   "S2-VSB": "S27-VSB",
   "S2-SAJ": "S27-SAJ",
-  "S15-TAB": "S27-TAB",
-  "S19-ACV": "S27-ACV",
   "S2-ACV": "S27-ACV",
-  "S15-ANC": "S27-ANC",
-  "S15-TON": "S27-TON",
-  "S19-FCP": "S27-POB",
-  "S15-FCP": "S27-POB",
   "S2-POB": "S27-POB",
-  "S19-RIO": "S27-RIO",
-  "S15-RIO": "S27-RIO",
-  "S15-SAN": "S27-SAN",
   "S2-CSM": "S27-MAR",
   "S2-CAL": "S27-CAL",
   "S2-MRZ": "S27-MRZ",
-  "S19-SCP": "S27-SPB",
-  "S15-SCP": "S27-SPB",
   "S2-SPB": "S27-SPB",
-  "S19-LEI": "S27-UDL",
   "S2-UDL": "S27-UDL",
-  "S19-FAR": "S27-FAR",
-  "S15-FAR": "S27-FAR",
-  "S15-BEL": "S27-BEL",
   "S2-BEL": "S27-BEL",
   "S2-DES": "S27-DES",
   "S2-JUV": "S27-JUV",
-  "S15-POR": "S27-POR",
-  "S19-SLB": "S27-SLB",
-  "S15-SLB": "S27-SLB",
   "S2-SLB": "S27-SLB",
   "S2-LEI": "S29-LEI",
-  "S15-PAC": "S29-PAC",
   "S2-LOU": "S29-LOU",
-  "S15-EST": "S29-EST",
   "S2-ACA": "S29-ACA",
   "S2-ELV": "S29-ELV",
   "S2-CHA": "S29-CHA",
   "S2-MIR": "S29-MIR",
   "S2-VAR": "S29-VAR",
-  "S15-VFC": "S29-VFC",
   "S2-NOG": "S29-NOG",
   "S2-BEI": "S29-BMR",
-  "S19-FEI": "S17-FEI",
-  "S19-VIZ": "S27-VIZ",
-  "S19-CPI": "S17-CPI",
-  "S19-ALV": "S17-ALV",
-  "S15-FEI": "S17-FEI",
-  "S15-ALV": "S17-ALV",
   "S2-BOA": "S27-BOA",
   "S2-VIZ": "S27-VIZ",
   "S2-CPI": "S17-CPI",
   "F29-FAMB": "F19-FAM",
-  "F29-ALBB": "F19-ALB",
   "F29-GIL": "FEM-GIL",
   "F29-AGN": "FEM-AGN",
-  "F29-LXS": "FEM-LXS",
   "F29-NOG": "FEM-NOG",
   "F29-ALN": "FEM-ALN",
   "F29-ERM": "FEM-ERM",
@@ -3409,9 +3763,6 @@
   "F29-VGF": "FEM-VGF",
   "F29-ILH": "FEM-ILH",
   "F29-ADF": "FEM-ADF",
-  "F29-CPI": "FEM-CPI",
-  "F29-ALV": "FEM-ALV",
-  "F29-FER": "FEM-FER",
   "F29-EST": "FEM-EST",
   "F29-GUI": "FEM-GUI"
  },

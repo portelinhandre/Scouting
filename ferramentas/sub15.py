@@ -6,7 +6,11 @@ pl=lambda n,a,b:f"{n} {a if n==1 else b}"
 from equip_jovens import eqj
 KIT=dict(BRA='NAC-BRB',VSC='NAC-VSB',PAC='NAC-PAC',BEL='NAC-BEL',ALV='NAC-ALB',VFC='NAC-VFC') # equipamentos do mesmo clube, já na plataforma
 out=[]
-HR=lambda a,b,q:{'hora':B['horas'][a+'-'+b]} if not q['golos'] and a+'-'+b in B.get('horas',{}) else {}   # hora conhecida de um jogo por fazer
+def HR(a,b,q):   # hora de um jogo por fazer: conhecida ('horas') ou do programa inicial da FPF ('programa', prog=1)
+    k=a+'-'+b
+    if q['golos']: return {}
+    if k in B.get('horas',{}): return {'hora':B['horas'][k]}
+    return {'hora':B['programa'][k],'prog':1} if k in B.get('programa',{}) else {}
 for S in B['series']:
     L=[t for t,_,_ in S['equipas']];K=lambda t:'S15-'+t;J={}
     for i,l in enumerate(B['matriz'].split('|')):

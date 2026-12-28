@@ -2264,8 +2264,7 @@
      "golos": [
       4,
       0
-     ],
-     "ded": true
+     ]
     },
     {
      "j": 1,
@@ -2275,8 +2274,7 @@
      "golos": [
       0,
       5
-     ],
-     "ded": true
+     ]
     },
     {
      "j": 1,
@@ -2286,8 +2284,7 @@
      "golos": [
       0,
       4
-     ],
-     "ded": true
+     ]
     },
     {
      "j": 2,
@@ -2531,7 +2528,7 @@
     },
     {
      "j": 9,
-     "data": "2026-11-21",
+     "data": "2026-11-22",
      "casa": "AGN",
      "fora": "FIN",
      "golos": [
@@ -2628,7 +2625,7 @@
     }
    },
    "zona": "A linha separa as duas equipas apuradas para a 2.ª fase das que seguem para a Taça Nacional.",
-   "aviso": "O FC Ferreirense desistiu, por isso cada equipa fez sete jogos. Conhecem-se os 28 resultados. 3 marcadores saíram das contas da tabela, sem notícia direta.",
+   "aviso": "O FC Ferreirense desistiu, por isso cada equipa fez sete jogos. Os 28 resultados estão homologados pela FPF (comunicado oficial n.º 342).",
    "notas": {},
    "tecnica": {
     "GIL": [
@@ -2746,8 +2743,7 @@
      "golos": [
       2,
       2
-     ],
-     "ded": true
+     ]
     },
     {
      "j": 1,
@@ -2757,8 +2753,7 @@
      "golos": [
       1,
       1
-     ],
-     "ded": true
+     ]
     },
     {
      "j": 1,
@@ -2768,8 +2763,7 @@
      "golos": [
       3,
       0
-     ],
-     "ded": true
+     ]
     },
     {
      "j": 1,
@@ -2779,8 +2773,7 @@
      "golos": [
       0,
       2
-     ],
-     "ded": true
+     ]
     },
     {
      "j": 2,
@@ -3201,7 +3194,7 @@
     }
    },
    "zona": "A linha separa as duas equipas apuradas para a 2.ª fase das que seguem para a Taça Nacional.",
-   "aviso": "Conhecem-se os 36 resultados. 4 marcadores saíram das contas da tabela, sem notícia direta.",
+   "aviso": "Os 36 resultados estão homologados pela FPF (comunicado oficial n.º 342).",
    "notas": {},
    "tecnica": {}
   },
@@ -3322,7 +3315,7 @@
     },
     {
      "j": 1,
-     "data": "2026-09-26",
+     "data": "2026-10-14",
      "casa": "SAJ",
      "fora": "OLI",
      "golos": [
@@ -3749,7 +3742,7 @@
     }
    },
    "zona": "A linha separa as três equipas apuradas para a 2.ª fase das que seguem para a Taça Nacional.",
-   "aviso": "Conhecem-se os 36 resultados.",
+   "aviso": "Os 36 resultados estão homologados pela FPF (comunicado oficial n.º 342).",
    "notas": {},
    "tecnica": {
     "BOA": [
@@ -3874,8 +3867,7 @@
      "golos": [
       1,
       0
-     ],
-     "ded": true
+     ]
     },
     {
      "j": 1,
@@ -3919,7 +3911,7 @@
     },
     {
      "j": 2,
-     "data": "2026-10-03",
+     "data": "2026-10-05",
      "casa": "NEG",
      "fora": "BEM",
      "golos": [
@@ -4306,7 +4298,7 @@
     }
    },
    "zona": "A linha separa as duas equipas apuradas para a 2.ª fase das que seguem para a Taça Nacional.",
-   "aviso": "Conhecem-se os 36 resultados. 1 marcador saiu das contas da tabela, sem notícia direta.",
+   "aviso": "Os 36 resultados estão homologados pela FPF (comunicados oficiais n.os 342 e 370).",
    "notas": {},
    "tecnica": {
     "TON": [
@@ -4436,8 +4428,7 @@
      "golos": [
       0,
       6
-     ],
-     "ded": true
+     ]
     },
     {
      "j": 1,
@@ -4447,8 +4438,7 @@
      "golos": [
       6,
       0
-     ],
-     "ded": true
+     ]
     },
     {
      "j": 1,
@@ -4458,8 +4448,7 @@
      "golos": [
       4,
       0
-     ],
-     "ded": true
+     ]
     },
     {
      "j": 2,
@@ -4503,7 +4492,7 @@
     },
     {
      "j": 3,
-     "data": "2026-10-11",
+     "data": "2026-10-10",
      "casa": "CCM",
      "fora": "ADF",
      "golos": [
@@ -4513,7 +4502,7 @@
     },
     {
      "j": 3,
-     "data": "2026-10-11",
+     "data": "2026-10-10",
      "casa": "ALM",
      "fora": "VID",
      "golos": [
@@ -4533,14 +4522,13 @@
     },
     {
      "j": 3,
-     "data": "2026-10-11",
+     "data": "2026-11-18",
      "casa": "VGF",
      "fora": "ILH",
      "golos": [
       3,
       1
-     ],
-     "ded": true
+     ]
     },
     {
      "j": 4,
@@ -4881,7 +4869,7 @@
     }
    },
    "zona": "A linha separa as três equipas apuradas para a 2.ª fase das que seguem para a Taça Nacional.",
-   "aviso": "Conhecem-se os 36 resultados. 4 marcadores saíram das contas da tabela, sem notícia direta.",
+   "aviso": "Os 36 resultados estão homologados pela FPF (comunicado oficial n.º 342).",
    "notas": {
     "CDE": "A Taça Nacional Feminina Sub-19 foi anunciada com 45 clubes, mas o CAD Entroncamento não aparece no calendário conhecido. Por confirmar."
    },
@@ -4979,8 +4967,7 @@
      "golos": [
       1,
       1
-     ],
-     "ded": true
+     ]
     },
     {
      "j": 1,
@@ -4990,8 +4977,7 @@
      "golos": [
       0,
       7
-     ],
-     "ded": true
+     ]
     },
     {
      "j": 2,
@@ -5035,7 +5021,7 @@
     },
     {
      "j": 3,
-     "data": "2026-10-11",
+     "data": "2026-11-14",
      "casa": "NGR",
      "fora": "REAL",
      "golos": [
@@ -5101,8 +5087,7 @@
      "golos": [
       3,
       0
-     ],
-     "ded": true
+     ]
     },
     {
      "j": 5,
@@ -5333,10 +5318,8 @@
     }
    },
    "zona": "A linha separa as duas equipas apuradas para a 2.ª fase das que seguem para a Taça Nacional.",
-   "aviso": "Conhecem-se os 28 resultados. 3 marcadores saíram das contas da tabela, sem notícia direta.",
-   "notas": {
-    "SIN": "O jogo com o Casa Pia aparece com 7–0 na FPF e com 4–0 noutra fonte; ficou o da FPF, que bate com a tabela."
-   },
+   "aviso": "O Calipolense desistiu, por isso cada equipa fez sete jogos. Os 28 resultados estão homologados pela FPF (comunicados oficiais n.os 342 e 370).",
+   "notas": {},
    "tecnica": {
     "REAL": [
      [
@@ -5886,7 +5869,7 @@
     }
    },
    "zona": "A linha separa as duas equipas apuradas para a 2.ª fase das que seguem para a Taça Nacional.",
-   "aviso": "Conhecem-se os 36 resultados.",
+   "aviso": "Os 36 resultados estão homologados pela FPF (comunicado oficial n.º 342).",
    "notas": {},
    "tecnica": {
     "GUI": [
@@ -6629,28 +6612,32 @@
     "HER",
     "VSCB",
     null,
-    3
+    3,
+    "15:00"
    ],
    [
     "2027-01-03",
     "VSCB",
     "LXS",
     null,
-    4
+    4,
+    "15:00"
    ],
    [
     "2027-01-03",
     "RIO",
     "ALBB",
     null,
-    4
+    4,
+    "15:00"
    ],
    [
     "2027-01-03",
     "BRAB",
     "BEM",
     null,
-    4
+    4,
+    "15:00"
    ],
    [
     "2027-01-23",
@@ -6664,140 +6651,160 @@
     "LXS",
     "VAL",
     null,
-    5
+    5,
+    "15:00"
    ],
    [
     "2027-01-09",
     "HER",
     "RIO",
     null,
-    5
+    5,
+    "15:00"
    ],
    [
     "2027-01-09",
     "BEM",
     "VSCB",
     null,
-    5
+    5,
+    "15:00"
    ],
    [
     "2027-01-09",
     "ALBB",
     "BRAB",
     null,
-    5
+    5,
+    "15:00"
    ],
    [
     "2027-01-16",
     "VAL",
     "VSCB",
     null,
-    6
+    6,
+    "15:00"
    ],
    [
     "2027-01-16",
     "BRAB",
     "HER",
     null,
-    6
+    6,
+    "15:00"
    ],
    [
     "2027-01-16",
     "ALBB",
     "BEM",
     null,
-    6
+    6,
+    "15:00"
    ],
    [
     "2027-01-16",
     "RIO",
     "LXS",
     null,
-    6
+    6,
+    "15:00"
    ],
    [
     "2027-01-31",
     "BEM",
     "VAL",
     null,
-    7
+    7,
+    "15:00"
    ],
    [
     "2027-01-31",
     "HER",
     "ALBB",
     null,
-    7
+    7,
+    "15:00"
    ],
    [
     "2027-01-31",
     "LXS",
     "BRAB",
     null,
-    7
+    7,
+    "15:00"
    ],
    [
     "2027-01-31",
     "VSCB",
     "RIO",
     null,
-    7
+    7,
+    "15:00"
    ],
    [
     "2027-02-13",
     "VAL",
     "RIO",
     null,
-    8
+    8,
+    "15:00"
    ],
    [
     "2027-02-13",
     "BEM",
     "HER",
     null,
-    8
+    8,
+    "15:00"
    ],
    [
     "2027-02-13",
     "VSCB",
     "BRAB",
     null,
-    8
+    8,
+    "15:00"
    ],
    [
     "2027-02-13",
     "LXS",
     "ALBB",
     null,
-    8
+    8,
+    "15:00"
    ],
    [
     "2027-02-20",
     "BRAB",
     "VAL",
     null,
-    9
+    9,
+    "15:00"
    ],
    [
     "2027-02-20",
     "HER",
     "LXS",
     null,
-    9
+    9,
+    "15:00"
    ],
    [
     "2027-02-20",
     "RIO",
     "BEM",
     null,
-    9
+    9,
+    "15:00"
    ],
    [
     "2027-02-20",
     "ALBB",
     "VSCB",
     null,
-    9
+    9,
+    "15:00"
    ],
    [
     "2026-12-21",
@@ -6814,133 +6821,152 @@
     "VAL",
     "ALBB",
     null,
-    10
+    10,
+    "15:00"
    ],
    [
     "2027-03-07",
     "RIO",
     "BRAB",
     null,
-    10
+    10,
+    "15:00"
    ],
    [
     "2027-03-07",
     "LXS",
     "BEM",
     null,
-    10
+    10,
+    "15:00"
    ],
    [
     "2027-03-13",
     "HER",
     "VAL",
     null,
-    11
+    11,
+    "15:00"
    ],
    [
     "2027-03-13",
     "LXS",
     "VSCB",
     null,
-    11
+    11,
+    "15:00"
    ],
    [
     "2027-03-13",
     "BEM",
     "BRAB",
     null,
-    11
+    11,
+    "15:00"
    ],
    [
     "2027-03-13",
     "ALBB",
     "RIO",
     null,
-    11
+    11,
+    "15:00"
    ],
    [
     "2027-04-03",
     "VAL",
     "LXS",
     null,
-    12
+    12,
+    "16:00"
    ],
    [
     "2027-04-03",
     "RIO",
     "HER",
     null,
-    12
+    12,
+    "16:00"
    ],
    [
     "2027-04-03",
     "BRAB",
     "ALBB",
     null,
-    12
+    12,
+    "16:00"
    ],
    [
     "2027-04-03",
     "VSCB",
     "BEM",
     null,
-    12
+    12,
+    "16:00"
    ],
    [
     "2027-04-10",
     "VSCB",
     "VAL",
     null,
-    13
+    13,
+    "16:00"
    ],
    [
     "2027-04-10",
     "HER",
     "BRAB",
     null,
-    13
+    13,
+    "16:00"
    ],
    [
     "2027-04-10",
     "BEM",
     "ALBB",
     null,
-    13
+    13,
+    "16:00"
    ],
    [
     "2027-04-10",
     "LXS",
     "RIO",
     null,
-    13
+    13,
+    "16:00"
    ],
    [
     "2027-05-01",
     "VAL",
     "BEM",
     null,
-    14
+    14,
+    "16:00"
    ],
    [
     "2027-05-01",
     "ALBB",
     "HER",
     null,
-    14
+    14,
+    "16:00"
    ],
    [
     "2027-05-01",
     "RIO",
     "VSCB",
     null,
-    14
+    14,
+    "16:00"
    ],
    [
     "2027-05-01",
     "BRAB",
     "LXS",
     null,
-    14
+    14,
+    "16:00"
    ]
   ],
   "jm": [
@@ -7066,310 +7092,436 @@
     "CPI",
     "CCM",
     null,
-    4
+    4,
+    "15:00"
    ],
    [
     "2027-01-03",
     "TON",
     "ALV",
     null,
-    4
+    4,
+    "15:00"
    ],
    [
     "2027-01-03",
     "AMO",
     "OUR",
     null,
-    4
+    4,
+    "15:00"
    ],
    [
     "2027-01-03",
     "FER",
     "VID",
     null,
-    4
+    4,
+    "15:00"
    ],
    [
     "2027-01-09",
     "ALV",
     "CPI",
     null,
-    5
+    5,
+    "15:00"
    ],
    [
     "2027-01-09",
     "VID",
     "TON",
     null,
-    5
+    5,
+    "15:00"
    ],
    [
     "2027-01-09",
     "CCM",
     "AMO",
     null,
-    5
+    5,
+    "15:00"
    ],
    [
     "2027-01-09",
     "OUR",
     "FER",
     null,
-    5
+    5,
+    "15:00"
    ],
    [
     "2027-01-16",
     "CPI",
     "VID",
     null,
-    6
+    6,
+    "15:00"
    ],
    [
     "2027-01-16",
     "CCM",
     "OUR",
     null,
-    6
+    6,
+    "15:00"
    ],
    [
     "2027-01-16",
     "AMO",
     "ALV",
     null,
-    6
+    6,
+    "15:00"
    ],
    [
     "2027-01-16",
     "TON",
     "FER",
     null,
-    6
+    6,
+    "15:00"
    ],
    [
     "2027-01-31",
     "FER",
     "CPI",
     null,
-    7
+    7,
+    "15:00"
    ],
    [
     "2027-01-31",
     "ALV",
     "CCM",
     null,
-    7
+    7,
+    "15:00"
    ],
    [
     "2027-01-31",
     "VID",
     "AMO",
     null,
-    7
+    7,
+    "15:00"
    ],
    [
     "2027-01-31",
     "OUR",
     "TON",
     null,
-    7
+    7,
+    "15:00"
    ],
    [
     "2027-02-13",
     "TON",
     "CPI",
     null,
-    8
+    8,
+    "15:00"
    ],
    [
     "2027-02-13",
     "VID",
     "CCM",
     null,
-    8
+    8,
+    "15:00"
    ],
    [
     "2027-02-13",
     "FER",
     "AMO",
     null,
-    8
+    8,
+    "15:00"
    ],
    [
     "2027-02-13",
     "OUR",
     "ALV",
     null,
-    8
+    8,
+    "15:00"
    ],
    [
     "2027-02-20",
     "CCM",
     "FER",
     null,
-    9
+    9,
+    "15:00"
    ],
    [
     "2027-02-20",
     "ALV",
     "VID",
     null,
-    9
+    9,
+    "15:00"
    ],
    [
     "2027-02-20",
     "CPI",
     "OUR",
     null,
-    9
+    9,
+    "15:00"
    ],
    [
     "2027-02-20",
     "AMO",
     "TON",
     null,
-    9
+    9,
+    "15:00"
    ],
    [
     "2027-03-07",
     "CPI",
     "AMO",
     null,
-    10
+    10,
+    "15:00"
    ],
    [
     "2027-03-07",
     "TON",
     "CCM",
     null,
-    10
+    10,
+    "15:00"
    ],
    [
     "2027-03-07",
     "FER",
     "ALV",
     null,
-    10
+    10,
+    "15:00"
    ],
    [
     "2027-03-07",
     "VID",
     "OUR",
     null,
-    10
+    10,
+    "15:00"
    ],
    [
     "2027-03-13",
     "CCM",
     "CPI",
     null,
-    11
+    11,
+    "15:00"
    ],
    [
     "2027-03-13",
     "OUR",
     "AMO",
     null,
-    11
+    11,
+    "15:00"
    ],
    [
     "2027-03-13",
     "ALV",
     "TON",
     null,
-    11
+    11,
+    "15:00"
    ],
    [
     "2027-03-13",
     "VID",
     "FER",
     null,
-    11
+    11,
+    "15:00"
    ],
    [
     "2027-04-03",
     "CPI",
     "ALV",
     null,
-    12
+    12,
+    "16:00"
    ],
    [
     "2027-04-03",
     "AMO",
     "CCM",
     null,
-    12
+    12,
+    "16:00"
    ],
    [
     "2027-04-03",
     "TON",
     "VID",
     null,
-    12
+    12,
+    "16:00"
    ],
    [
     "2027-04-03",
     "FER",
     "OUR",
     null,
-    12
+    12,
+    "16:00"
    ],
    [
     "2027-04-10",
     "VID",
     "CPI",
     null,
-    13
+    13,
+    "16:00"
    ],
    [
     "2027-04-10",
     "OUR",
     "CCM",
     null,
-    13
+    13,
+    "16:00"
    ],
    [
     "2027-04-10",
     "FER",
     "TON",
     null,
-    13
+    13,
+    "16:00"
    ],
    [
     "2027-04-10",
     "ALV",
     "AMO",
     null,
-    13
+    13,
+    "16:00"
    ],
    [
     "2027-05-01",
     "CPI",
     "FER",
     null,
-    14
+    14,
+    "16:00"
    ],
    [
     "2027-05-01",
     "CCM",
     "ALV",
     null,
-    14
+    14,
+    "16:00"
    ],
    [
     "2027-05-01",
     "TON",
     "OUR",
     null,
-    14
+    14,
+    "16:00"
    ],
    [
     "2027-05-01",
     "AMO",
     "VID",
     null,
-    14
+    14,
+    "16:00"
    ]
-  ]
+  ],
+  "recintos": {
+   "BRAB": [
+    "Campo n.º 2 da Cidade Desportiva do SC Braga, Dume, Braga",
+    "sintético",
+    "105 x 68 m"
+   ],
+   "VSCB": [
+    "Campo n.º 6 do Complexo Desportivo Dr. António Pimenta Machado, Guimarães",
+    "sintético",
+    "100 x 64 m"
+   ],
+   "RIO": [
+    "Campo de Treinos n.º 1 do Rio Ave FC, Vila do Conde",
+    "sintético",
+    "105 x 68 m"
+   ],
+   "LXS": [
+    "Complexo Desportivo Óscar Marques, Matosinhos",
+    "sintético",
+    "105 x 68 m"
+   ],
+   "VAL": [
+    "Complexo Desportivo de Valadares",
+    "sintético",
+    "105 x 68 m"
+   ],
+   "HER": [
+    "Campo do CCD Porto",
+    "sintético",
+    "95 x 60 m"
+   ],
+   "ALBB": [
+    "Estádio Municipal António Augusto Martins Pereira, Albergaria-a-Velha",
+    "sintético",
+    "103 x 67 m"
+   ],
+   "BEM": [
+    "Campo Quebramar, Complexo de Campos de Treino do Estádio Municipal de Aveiro, Taboeira, Aveiro",
+    "sintético",
+    "105 x 68 m"
+   ],
+   "TON": [
+    "Campo do Corte, Campo de Besteiros",
+    "sintético",
+    "100 x 64 m"
+   ],
+   "CCM": [
+    "Parque de Jogos do Soutocico",
+    "sintético",
+    "100 x 64 m"
+   ],
+   "VID": [
+    "Estádio Municipal da Marinha Grande",
+    "natural",
+    "105 x 67 m"
+   ],
+   "OUR": [
+    "Campo da Caridade, Ourém",
+    "sintético",
+    "102 x 64 m"
+   ],
+   "CPI": [
+    "Campo n.º 3 do Estádio Pina Manique, Lisboa",
+    "sintético",
+    "100 x 64 m"
+   ],
+   "ALV": [
+    "Campo 1 do Centro de Formação do FC Alverca",
+    "sintético",
+    "105 x 68 m"
+   ],
+   "AMO": [
+    "Parque do Serrado, Amora",
+    "sintético",
+    "102 x 65 m"
+   ],
+   "FER": [
+    "Estádio da Nora n.º 2, Ferreiras",
+    "sintético",
+    "92 x 56 m"
+   ]
+  }
  },
  "taca": {
   "id": "f29-taca",

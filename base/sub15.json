@@ -2300,5 +2300,21 @@
   "GIL-RIO": "11h00",
   "VFC-EST": "11h00",
   "SCP-FAR": "16h00"
+ },
+ "programa": {
+  "RIO-PAC": "11h00",
+  "BRA-GIL": "11h00",
+  "VSC-FAM": "11h00",
+  "TAB-FCP": "11h00",
+  "TON-FEI": "11h00",
+  "POR-ALV": "15h00",
+  "ANC-BEL": "15h00",
+  "SAN-SLB": "11h00",
+  "EST-SCP": "11h00",
+  "ALV-VFC": "11h00",
+  "BEL-POR": "11h00",
+  "SLB-ANC": "11h00",
+  "FAR-SAN": "11h00",
+  "fonte": "Programa de jogos da FPF, CO 87 (10/08/2026): horas iniciais, por confirmar."
  }
 }

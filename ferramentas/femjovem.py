@@ -92,7 +92,7 @@ for S in B['provas']:
             tf=tab(gr,[(q[1],q[2],q[3]) for q in F['jc' if ca else 'jm'] if q[3]]);z=next(dict(y,pos=i) for i,y in enumerate(tf,1) if y['t']==t)
             if z['j']: f3['f3']['reg']=z
         if fi and t in F2['campeao']+F2['manutencao']:
-            no=t in F2['campeao'];gr=F2['campeao' if no else 'manutencao'];f3=dict(f3=dict(fase='campeao' if no else 'manut',serie=None,adv=[K(a) for a in gr if a!=t],jogos=[dict(j=q[4],data=q[0],casa=K(q[1]),fora=K(q[2]),golos=q[3]) for q in F2['jc' if no else 'jm'] if t in q[1:3]]))
+            no=t in F2['campeao'];gr=F2['campeao' if no else 'manutencao'];f3=dict(f3=dict(fase='campeao' if no else 'manut',serie=None,adv=[K(a) for a in gr if a!=t],jogos=[dict(j=q[4],data=q[0],casa=K(q[1]),fora=K(q[2]),golos=q[3],**extra(q[5] if len(q)>5 else None,F2.get('recintos',{}).get(q[1]))) for q in F2['jc' if no else 'jm'] if t in q[1:3]]))
             z=next(dict(y,pos=i) for i,y in enumerate(tab(gr,[(q[1],q[2],q[3]) for q in F2['jc' if no else 'jm'] if q[3]]),1) if y['t']==t)
             if z['j']: f3['f3']['reg']=z
         elif fi and TN:
@@ -114,6 +114,7 @@ f3=dict(id=F['id'],fem=True,nivel='Formação',escalao='Sub-19',nome=F['nome'],c
 f3=[f3]
 if F2:
     Q=F2['campeao']+F2['manutencao'];W={t:(o,o['equipas']['F29-'+t]) for o in out for t in Q if 'F29-'+t in o['equipas']};K=lambda t:'F29-'+t
+    jg=lambda q:dict(j=q[4],data=q[0],casa=K(q[1]),fora=K(q[2]),golos=q[3],**extra(q[5] if len(q)>5 else None,F2.get('recintos',{}).get(q[1])))
     kf=lambda k,j:[dict(x,t=K(x['t'])) for x in tab(F2[k],[(q[1],q[2],q[3]) for q in F2[j] if q[3]])]
     if set(W)!=set(Q): print('ERRO: apurados sem série',set(Q)-set(W));sys.exit(1)
     f3.append(dict(id=F2['id'],fem=True,nivel='Formação',escalao='Sub-19',nome=F2['nome'],curto='Sub-19 II, 2.ª fase',titulo='II Divisão Feminina Sub-19: 2.ª\u00a0fase',lead='As duas primeiras de cada série e as duas melhores terceiras, em duas séries de oito.',tc='Série Norte',tm='Série Sul',resumo='Séries Norte e Sul, 16 equipas',
