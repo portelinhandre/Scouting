@@ -2291,5 +2291,14 @@
    ],
    "f": "terrasdoave.pt, agosto de 2026"
   }
+ },
+ "horas": {
+  "FCP-VSC": "11h00",
+  "FAM-BRA": "11h00",
+  "FEI-TAB": "11h00",
+  "PAC-TON": "11h00",
+  "GIL-RIO": "11h00",
+  "VFC-EST": "11h00",
+  "SCP-FAR": "16h00"
  }
 }

@@ -6,6 +6,7 @@ pl=lambda n,a,b:f"{n} {a if n==1 else b}"
 from equip_jovens import eqj
 KIT=dict(BRA='NAC-BRB',VSC='NAC-VSB',PAC='NAC-PAC',BEL='NAC-BEL',ALV='NAC-ALB',VFC='NAC-VFC') # equipamentos do mesmo clube, já na plataforma
 out=[]
+HR=lambda a,b,q:{'hora':B['horas'][a+'-'+b]} if not q['golos'] and a+'-'+b in B.get('horas',{}) else {}   # hora conhecida de um jogo por fazer
 for S in B['series']:
     L=[t for t,_,_ in S['equipas']];K=lambda t:'S15-'+t;J={}
     for i,l in enumerate(B['matriz'].split('|')):
@@ -32,7 +33,7 @@ for S in B['series']:
             if t not in(a,b): continue
             c=a==t;G=q['golos'];r=None
             if G: m,s=(G if c else G[::-1]);r='V' if m>s else 'E' if m==s else 'D'
-            res.append(dict(j=q['j'],data=q['data'],casa=c,adv=K(b if c else a),golos=G,r=r))
+            res.append(dict(j=q['j'],data=q['data'],casa=c,adv=K(b if c else a),golos=G,r=r,**HR(a,b,q)))
         res.sort(key=lambda q:(q['data'],q['j']));feitos=[q for q in res if q['data']<=hoje];px=[q for q in res if q['data']>hoje];con=[q for q in feitos if q['golos']]
         som=lambda Q:(sum(q['golos'][0 if q['casa'] else 1] for q in Q),sum(q['golos'][1 if q['casa'] else 0] for q in Q),sum(3*(q['r']=='V')+(q['r']=='E') for q in Q))
         # época completa conhecida jogo a jogo: tem de bater com a tabela publicada e com os pontos publicados depois
@@ -66,7 +67,7 @@ for S in B['series']:
             a,b,c=som(u);txt=f"Últimos cinco jogos: {pl(c,'ponto','pontos')}, golos {a}–{b}."
             (F if c>=10 else W if c<=4 else []).append(txt)
         EQ[K(t)]=dict(sig=t,emblema=os.path.exists(os.path.join(R,'emblemas',K(t)+'.png')),nome=next(n for a,n,_ in S['equipas'] if a==t),curto=next(n for a,_,n in S['equipas'] if a==t),cor='#0c3f48',cor2='#ffc53d',pos=pos,reg={k:x[k] for k in('j','v','e','d','gm','gs','pts')},agora=ag,forma=[q['r'] for q in u] if all(q['golos'] for q in u) else [],fortes=F[:5],vigiar=W[:5],res=feitos,conhecidos=len(con),proximos=px[:3],tecnica=[dict(nome=n,funcao=f) for n,f in B['tecnica'].get(t,{}).get('l',[])],**({'kit':KIT[t]} if t in KIT else eqj('sub15',t)))
-    jog=[dict(j=q['j'],data=q['data'],casa=K(a),fora=K(b),golos=q['golos']) for (a,b),q in J.items()]
+    jog=[dict(j=q['j'],data=q['data'],casa=K(a),fora=K(b),golos=q['golos'],**HR(a,b,q)) for (a,b),q in J.items()]
     fut=sorted((q for q in jog if q['data']>hoje),key=lambda q:(q['j'],q['data']));con=sorted((q for q in jog if q['golos']),key=lambda q:(q['data'],q['j']))
     feit=[q for q in jog if q['data']<=hoje]
     out.append(dict(id=S['id'],simples=True,prova=f"Nacional Sub-15, I\u00a0Divisão, Série\u00a0{S['serie']}",curto=f"Sub-15 {S['serie']}",assoc='FPF',escalao='Sub-15',jornada=N,apuram=5,
