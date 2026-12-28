@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25",
+ "atualizado": "2026-12-28",
  "datas": {
   "liga3": [
    "2026-08-09",
@@ -181,8 +181,20 @@
   ],
   "SER": [
    [
-    "Natan Costa",
+    "Israel Dionísio",
     "Treinador"
+   ],
+   [
+    "Tiago André",
+    "Treinador-adjunto"
+   ],
+   [
+    "António Manuel",
+    "Preparador físico"
+   ],
+   [
+    "Miguel Assunção",
+    "Treinador de guarda-redes"
    ]
   ],
   "BRB": [
@@ -784,7 +796,8 @@
   "DEZ": "Em novembro, o Conselho de Disciplina da FPF desclassificou o clube e suspendeu-o por um ano. O tribunal suspendeu a execução dessas sanções (Correio de Sintra, 30/11/2026) e a equipa continua em prova.",
   "PAR": "Já garantiu um lugar na fase de subida.",
   "SJV": "O treinador Sandro Raniere saiu em novembro. O sucessor está por confirmar.",
-  "USE": "O treinador Pedro Emanuel saiu para a Naval em novembro. O sucessor está por confirmar."
+  "USE": "O treinador Pedro Emanuel saiu para a Naval em novembro. O sucessor está por confirmar.",
+  "SER": "O treinador Natan Costa saiu em dezembro e Martim Freitas orientou a equipa nos dois últimos jogos. Israel Dionísio foi anunciado a 28 de dezembro (O Jogo)."
  },
  "series": [
   {
