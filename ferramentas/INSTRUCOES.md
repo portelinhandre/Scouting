@@ -387,3 +387,8 @@ A plataforma é para árbitros prepararem jogos. Escreve sempre com neutralidade
 - Quando o treinador muda, a equipa técnica anunciada no verão deixa de servir, salvo se a notícia disser quem fica.
 - Meias: quando não há informação, assumem a cor do calção em todos os clubes (decisão do dono). `equip_clube.py` trata disso no fim; as meias confirmadas mantêm-se.
 - Loja da Desportiva: `https://desportiva.pt/wp-json/wc/store/v1/products?category=ID&per_page=100` (ids em `/products/categories`). Os produtos "Kit de jogo", "Calção" e "Kit guarda redes" mostram camisola, calção e meias. A claw.pt tem a mesma API.
+
+### Equipamentos: onde se veem calções e meias
+- Lojas oficiais dos clubes (Gil Vicente, Famalicão, Vitória FC) vendem o conjunto 2026/27.
+- Muitos sites de clubes têm fotografias de jogo nas notícias (`/wp-json/wp/v2/posts?per_page=40&_embed=wp:featuredmedia`), que mostram também o adversário. Confirmar o adversário pelo calendário e a data antes de gravar. Ler sempre primeiro o robots.txt completo: se proibir `/wp-json/`, não usar.
+- Em `base/equipamentos_pesquisa.json` só vale uma entrada por sigla (a última): juntar à existente, nunca criar outra.
