@@ -624,9 +624,7 @@
    [
     "NAC-SIN"
    ],
-   [
-    "F29-SIN"
-   ]
+   []
   ],
   [
    "Estádio Municipal de Albufeira",
@@ -655,7 +653,6 @@
    ],
    [
     "FEM-REAL",
-    "F29-REAL",
     "S17-REA",
     "S2-REA"
    ]
@@ -958,6 +955,18 @@
    [
     "FEM-FUT",
     "F19-FUT"
+   ]
+  ],
+  [
+   "Campo de Futebol de Vila Fria",
+   "Porto Salvo",
+   null,
+   [
+    "FEM-LPS",
+    "F29-LPS"
+   ],
+   [
+    "F17-LPS"
    ]
   ]
  ],
@@ -2265,37 +2274,212 @@
   "F29-FAMB": "F19-FAM",
   "F29-ALBB": "F19-ALB"
  },
-"distrital":[["PES", "sintético", "100 x 66"],
- ["SES", "natural", "105 x 64"],
- ["CPI", "natural", "105 x 68"],
- ["CIN", "sintético", "100 x 65"],
- ["CMO", "sintético", "104 x 68"],
- ["GRA", "sintético", "105 x 65"],
- ["PAL", "sintético", "100 x 64"],
- ["BAR", "sintético", "100 x 64"],
- ["VGA", "natural", "105 x 68"],
- ["MOI", "sintético", "105 x 66"],
- ["ALF", "sintético", "100 x 65"],
- ["CHA", "sintético", "95 x 64"],
- ["SEI", "sintético", "100 x 64"],
- ["USA", "natural", null],
- ["LAG", "sintético", "100 x 52"],
- ["AFO", "sintético", "95 x 60"],
- ["ALC", "sintético", "100 x 68"],
- ["ALS", "sintético", "100 x 60"],
- ["CAR", "sintético", "100 x 64"],
- ["MEL", "sintético", "94 x 54"],
- ["OLI", "sintético", "92,6 x 55"],
- ["PIN", "sintético", "104 x 66"],
- ["AGM", "sintético", "104 x 64"],
- ["ARR", "sintético", "105 x 66"],
- ["BAN", "sintético", "100 x 64"],
- ["BMA", "sintético", "95 x 56"],
- ["CRI", "sintético", null],
- ["FAB", "natural", "105 x 66"],
- ["QTC", "sintético", "90 x 63"],
- ["SCM", "sintético", "104 x 64"],
- ["VIN", "sintético", "100 x 64"],
- ["ZAM", "sintético", "93,7 x 63"]],
-"fonte_distrital":"AF Setúbal, calendário da Taça Joaquim José Sousa Marques 2026/27 (05/08/2026). Medida em falta: União SC (não vem) e CRI (vem 60 x 40, que não serve para futebol de 11)."
+ "distrital": [
+  [
+   "PES",
+   "sintético",
+   "100 x 66"
+  ],
+  [
+   "SES",
+   "natural",
+   "105 x 64"
+  ],
+  [
+   "CPI",
+   "natural",
+   "105 x 68"
+  ],
+  [
+   "CIN",
+   "sintético",
+   "100 x 65"
+  ],
+  [
+   "CMO",
+   "sintético",
+   "104 x 68"
+  ],
+  [
+   "GRA",
+   "sintético",
+   "105 x 65"
+  ],
+  [
+   "PAL",
+   "sintético",
+   "100 x 64"
+  ],
+  [
+   "BAR",
+   "sintético",
+   "100 x 64"
+  ],
+  [
+   "VGA",
+   "natural",
+   "105 x 68"
+  ],
+  [
+   "MOI",
+   "sintético",
+   "105 x 66"
+  ],
+  [
+   "ALF",
+   "sintético",
+   "100 x 65"
+  ],
+  [
+   "CHA",
+   "sintético",
+   "95 x 64"
+  ],
+  [
+   "SEI",
+   "sintético",
+   "100 x 64"
+  ],
+  [
+   "USA",
+   "natural",
+   null
+  ],
+  [
+   "LAG",
+   "sintético",
+   "100 x 52"
+  ],
+  [
+   "AFO",
+   "sintético",
+   "95 x 60"
+  ],
+  [
+   "ALC",
+   "sintético",
+   "100 x 68"
+  ],
+  [
+   "ALS",
+   "sintético",
+   "100 x 60"
+  ],
+  [
+   "CAR",
+   "sintético",
+   "100 x 64"
+  ],
+  [
+   "MEL",
+   "sintético",
+   "94 x 54"
+  ],
+  [
+   "OLI",
+   "sintético",
+   "92,6 x 55"
+  ],
+  [
+   "PIN",
+   "sintético",
+   "104 x 66"
+  ],
+  [
+   "AGM",
+   "sintético",
+   "104 x 64"
+  ],
+  [
+   "ARR",
+   "sintético",
+   "105 x 66"
+  ],
+  [
+   "BAN",
+   "sintético",
+   "100 x 64"
+  ],
+  [
+   "BMA",
+   "sintético",
+   "95 x 56"
+  ],
+  [
+   "CRI",
+   "sintético",
+   null
+  ],
+  [
+   "FAB",
+   "natural",
+   "105 x 66"
+  ],
+  [
+   "QTC",
+   "sintético",
+   "90 x 63"
+  ],
+  [
+   "SCM",
+   "sintético",
+   "104 x 64"
+  ],
+  [
+   "VIN",
+   "sintético",
+   "100 x 64"
+  ],
+  [
+   "ZAM",
+   "sintético",
+   "93,7 x 63"
+  ]
+ ],
+ "fonte_distrital": "AF Setúbal, calendário da Taça Joaquim José Sousa Marques 2026/27 (05/08/2026). Medida em falta: União SC (não vem) e CRI (vem 60 x 40, que não serve para futebol de 11).",
+ "vistos": [
+  [
+   "FEM-CPI",
+   "Campo n.º 3 do Complexo Desportivo de Rio Maior",
+   "Rio Maior",
+   null
+  ],
+  [
+   "FEM-SAC",
+   "Complexo Desportivo Elias Pereira, campo n.º 1",
+   "Sacavém",
+   null
+  ],
+  [
+   "F29-SMC",
+   "Complexo Desportivo da Murteira, campo n.º 2",
+   "Samora Correia",
+   null
+  ],
+  [
+   "F29-NGR",
+   "Campo de Jogos General Barnabé António Ferreira",
+   "Negrais",
+   null
+  ],
+  [
+   "FEM-PEN",
+   "Campo sintético do FC Penafiel",
+   "Penafiel",
+   "sintético"
+  ],
+  [
+   "F29-SIN",
+   "Campo n.º 2 do Sintrense",
+   "Sintra",
+   null
+  ],
+  [
+   "F29-REAL",
+   "Campo n.º 2 do Real SC",
+   "Queluz",
+   null
+  ]
+ ],
+ "fonte_vistos": "Campo onde a equipa jogou em casa esta época, visto num só jogo: leoesdeportosalvo.pt/competicao/ e pressnet.pt (Penafiel, 20/12/2026)."
 }
