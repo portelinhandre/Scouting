@@ -98,3 +98,6 @@
 
 /* Hora do jogo, escrita pelo árbitro */
 .hj{display:flex;flex-basis:100%;align-items:center;gap:14px;margin:12px 0 0;font-weight:600}.hj input{-webkit-appearance:none;appearance:none;width:128px;min-height:46px;padding:8px 12px;border:2px solid currentColor;border-radius:8px;background:#fff;color:#12262b;font:600 20px/1.2 "Public Sans",sans-serif;color-scheme:light}.hj input:focus-visible{outline:3px solid var(--sol);outline-offset:2px}.inf p.hjn{flex-basis:100%;margin:8px 0 20px!important;font-size:15px}
+/* Separadores da prova e da área */
+.v-sep{gap:0;padding:0 max(5vw - 12px,4px)}.v-sep button{flex:1 0 auto;padding:0 9px;min-height:50px}.v-sep button[aria-current]{box-shadow:inset 0 -4px var(--sol)}.v-pn[hidden]{display:none}@media(min-width:800px){.v-sep button{flex:none;padding:0 22px;font-size:17px;min-height:56px}}
+@media print{.v-sep{display:none}.v-pn[hidden]{display:block}}
