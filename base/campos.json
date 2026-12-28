@@ -1241,12 +1241,339 @@
    "Seixal",
    "natural",
    "105 x 68 m"
+  ],
+  [
+   "S29-LIM",
+   "Campo do Cruzeiro",
+   "Ponte de Lima",
+   "sintético",
+   "105 m x 65 m"
+  ],
+  [
+   "S29-AFS",
+   "Complexo Desportivo do CD Aves",
+   "Aves",
+   "sintético",
+   "100 m x 64 m"
+  ],
+  [
+   "S29-LAG",
+   "Campo do FC Lagares",
+   "Lagares",
+   "sintético",
+   "104 m x 64 m"
+  ],
+  [
+   "S29-MNH",
+   "Estádio Padre Avelino Peres Filipe",
+   "Marinhas",
+   "sintético",
+   "105 m x 68 m"
+  ],
+  [
+   "S29-CHA",
+   "Complexo Desportivo Francisco Carvalho",
+   "Chaves",
+   "sintético",
+   "105 m x 68 m"
+  ],
+  [
+   "S29-MIR",
+   "Estádio de São Sebastião",
+   "Mirandela",
+   "natural",
+   "103 m x 65 m"
+  ],
+  [
+   "S29-STM",
+   "Campo José Crisóstomo Gonçalves",
+   "Galegos Santa Maria, Barcelos",
+   "sintético",
+   "100 m x 64 m"
+  ],
+  [
+   "S29-VAR",
+   "Campo sintético n.º 1 do Estádio Municipal",
+   "Póvoa de Varzim",
+   "sintético",
+   "105 m x 68 m"
+  ],
+  [
+   "S29-CON",
+   "Estádio do Cruzeiro",
+   "Constantim",
+   "sintético",
+   "100 m x 64 m"
+  ],
+  [
+   "S29-ARR",
+   "Campo de Treinos do CD Arrifanense",
+   "Arrifana",
+   "sintético",
+   "105 m x 68 m"
+  ],
+  [
+   "S29-NAC",
+   "Cristiano Ronaldo Campus Futebol, estádio",
+   "Funchal",
+   "sintético",
+   "105 m x 67 m"
+  ],
+  [
+   "S29-GON",
+   "Campo de Treinos n.º 1 do Estádio de São Miguel",
+   "Gondomar",
+   "sintético",
+   "105 m x 68 m"
+  ],
+  [
+   "S29-LEI",
+   "Complexo Desportivo Óscar Marques",
+   "Matosinhos",
+   "sintético",
+   "105 m x 68 m"
+  ],
+  [
+   "S29-FRE",
+   "Campo de Treinos n.º 2 do SC Freamunde",
+   "Freamunde",
+   "sintético",
+   "100 m x 64 m"
+  ],
+  [
+   "S29-NOG",
+   "Estádio Municipal de Nogueira",
+   "Nogueira, Maia",
+   "sintético",
+   "105 m x 68 m"
+  ],
+  [
+   "S29-SAN",
+   "Campo de Futebol das Travessas",
+   "São João da Madeira",
+   "sintético",
+   "105 m x 68 m"
+  ],
+  [
+   "S29-ACA",
+   "Campo n.º 1 da Academia Briosa XXI",
+   "Coimbra",
+   "sintético",
+   "104 m x 68 m"
+  ],
+  [
+   "S29-ACV",
+   "Campo 1.º de Maio (Fontelo)",
+   "Viseu",
+   "sintético",
+   "100 m x 64 m"
+  ],
+  [
+   "S29-GOU",
+   "Estádio Municipal do Farvão",
+   "Gouveia",
+   "natural",
+   "100 m x 68 m"
+  ],
+  [
+   "S29-MRV",
+   "Complexo Desportivo de Cantanhede",
+   "Cantanhede",
+   "sintético",
+   "105 m x 68 m"
+  ],
+  [
+   "S29-TRA",
+   "Estádio Municipal Dr. Fernando Lopes",
+   "Trancoso",
+   "sintético",
+   "110 m x 68 m"
+  ],
+  [
+   "S29-BMR",
+   "Campo Nascente n.º 1 dos campos de treinos do Estádio Municipal de Aveiro",
+   "Taboeira, Aveiro",
+   "sintético",
+   "105 m x 68 m"
+  ],
+  [
+   "S29-UNI",
+   "Campo da Moita Santa",
+   "Cernache, Coimbra",
+   "sintético",
+   "100 m x 64 m"
+  ],
+  [
+   "S29-ATL",
+   "Campo da Quinta do Recanto",
+   "Mem Martins",
+   "sintético",
+   "100 m x 64 m"
+  ],
+  [
+   "S29-TON",
+   "Parque de Jogos do Bairro Novo",
+   "Nandufe, Tondela",
+   "sintético",
+   "100 m x 64 m"
+  ],
+  [
+   "S29-BEL",
+   "Campo Major Baptista da Silva",
+   "Lisboa",
+   "sintético",
+   "105 m x 68 m"
+  ],
+  [
+   "S29-AMA",
+   "Estádio Municipal de Oeiras Mário Wilson",
+   "Oeiras",
+   "sintético",
+   "105 m x 68 m"
+  ],
+  [
+   "S29-PAC",
+   "Campo de Treinos n.º 1 do FC Paços de Ferreira",
+   "Paços de Ferreira",
+   "sintético",
+   "105 m x 68 m"
+  ],
+  [
+   "S29-EST",
+   "Campo n.º 2 do CTFD",
+   "Monte Estoril",
+   "sintético",
+   "100 m x 64 m"
+  ],
+  [
+   "S29-LOU",
+   "Academia Forte Paixão",
+   "Lourosa",
+   "sintético",
+   "105 m x 68 m"
+  ],
+  [
+   "S29-MOR",
+   "Campo n.º 2 do Moreirense FC",
+   "Moreira de Cónegos",
+   "sintético",
+   "102 m x 64 m"
+  ],
+  [
+   "S29-ALC",
+   "Estádio Municipal Joaquim Maria Baptista",
+   "Alcanena",
+   "natural",
+   "105 m x 64 m"
+  ],
+  [
+   "S29-SAT",
+   "Campo da Escola Superior Agrária",
+   "Santarém",
+   "sintético",
+   "100 m x 64 m"
+  ],
+  [
+   "S29-AMO",
+   "Parque do Serrado",
+   "Amora",
+   "sintético",
+   "102 m x 65 m"
+  ],
+  [
+   "S29-CAL",
+   "Campo Municipal da Quinta da Boneca",
+   "Caldas da Rainha",
+   "sintético",
+   "100 m x 64 m"
+  ],
+  [
+   "S29-ELV",
+   "Estádio Municipal Domingos Carrilho Patalino",
+   "Elvas",
+   "natural",
+   "105 m x 68 m"
+  ],
+  [
+   "S29-MON",
+   "Campo da Liberdade",
+   "Montijo",
+   "sintético",
+   "104 m x 68 m"
+  ],
+  [
+   "S29-LUS",
+   "Campo de Jogos Carlos Alberto Sousa",
+   "São Mateus, Terceira",
+   "sintético",
+   "100 m x 64 m"
+  ],
+  [
+   "S29-SER",
+   "Centro de Treinos n.º 1 do Sertanense FC",
+   "Sertã",
+   "sintético",
+   "100 m x 64 m"
+  ],
+  [
+   "S29-QUA",
+   "Estádio Municipal de Quarteira",
+   "Quarteira",
+   "natural",
+   "103 m x 66 m"
+  ],
+  [
+   "S29-JUV",
+   "Campo n.º 1 do Complexo Desportivo Sanches de Miranda",
+   "Évora",
+   "sintético",
+   "100 m x 64 m"
+  ],
+  [
+   "S29-LGC",
+   "Campo n.º 2 da Academia do Lusitano Ginásio Clube",
+   "Évora",
+   "sintético",
+   "100 m x 64 m"
+  ],
+  [
+   "S29-LDC",
+   "Estádio Municipal de Loulé",
+   "Loulé",
+   "natural",
+   "103 m x 68 m"
+  ],
+  [
+   "S29-MOU",
+   "Campo n.º 2 do Complexo Desportivo do Moura AC",
+   "Moura",
+   "sintético",
+   "100 m x 64 m"
+  ],
+  [
+   "S29-POR",
+   "Campo Major David Neto 2",
+   "Portimão",
+   "sintético",
+   "100 m x 64 m"
+  ],
+  [
+   "S29-COI",
+   "Campo da Bela Vista",
+   "Setúbal",
+   "sintético",
+   "100 m x 65 m"
+  ],
+  [
+   "S29-VFC",
+   "Campo Municipal da Várzea",
+   "Setúbal",
+   "sintético",
+   "100 m x 64 m"
   ]
  ],
- "fonte_fpf": "CO 134 da FPF, 20/08/2026 (Sub-17 II Divisão, 1.ª fase)",
+ "fonte_fpf": "CO 134 (20/08/2026, Sub-17 II) e CO 443 (23/12/2026, Sub-19 II, 2.ª fase) da FPF",
  "jovens": {
-  "S29-LIM": "S27-LIM",
-  "S29-AFS": "S27-AVS",
   "S2-AVS": "S27-AVS",
   "S19-FAM": "S27-FAM",
   "S17-FAM": "S27-FAM",
@@ -1254,26 +1581,20 @@
   "S19-GIL": "S27-GIL",
   "S15-GIL": "S27-GIL",
   "S19-MOR": "S27-MOR",
-  "S29-MOR": "S27-MOR",
   "S2-MOR": "S27-MOR",
   "S19-BRA": "S27-BRB",
   "S17-BRA": "S27-BRB",
   "S15-BRA": "S27-BRB",
   "S2-BRB": "S27-BRB",
-  "S29-STM": "S27-SMA",
   "S19-VSC": "S27-VSB",
   "S17-VSC": "S27-VSB",
   "S15-VSC": "S27-VSB",
   "S2-VSB": "S27-VSB",
-  "S29-SAN": "S27-SAJ",
   "S2-SAJ": "S27-SAJ",
   "S15-TAB": "S27-TAB",
   "S19-ACV": "S27-ACV",
-  "S29-ACV": "S27-ACV",
   "S2-ACV": "S27-ACV",
   "S15-ANC": "S27-ANC",
-  "S29-GOU": "S27-GOU",
-  "S29-TON": "S27-TON",
   "S15-TON": "S27-TON",
   "S19-FCP": "S27-POB",
   "S17-FCP": "S27-POB",
@@ -1282,10 +1603,8 @@
   "S19-RIO": "S27-RIO",
   "S17-RIO": "S27-RIO",
   "S15-RIO": "S27-RIO",
-  "S29-SAT": "S27-SAN",
   "S15-SAN": "S27-SAN",
   "S2-CSM": "S27-MAR",
-  "S29-CAL": "S27-CAL",
   "S2-CAL": "S27-CAL",
   "S2-MRZ": "S27-MRZ",
   "S19-SCP": "S27-SPB",
@@ -1296,19 +1615,34 @@
   "S2-UDL": "S27-UDL",
   "S19-FAR": "S27-FAR",
   "S15-FAR": "S27-FAR",
-  "S29-BEL": "S27-BEL",
   "S15-BEL": "S27-BEL",
   "S2-BEL": "S27-BEL",
-  "S29-AMA": "S27-EST",
   "S2-DES": "S27-DES",
-  "S29-JUV": "S27-JUV",
   "S2-JUV": "S27-JUV",
-  "S29-LDC": "S27-LDC",
-  "S29-POR": "S27-POR",
   "S15-POR": "S27-POR",
   "S19-SLB": "S27-SLB",
   "S17-SLB": "S27-SLB",
   "S15-SLB": "S27-SLB",
-  "S2-SLB": "S27-SLB"
+  "S2-SLB": "S27-SLB",
+  "S17-LEI": "S29-LEI",
+  "S2-LEI": "S29-LEI",
+  "S17-PAC": "S29-PAC",
+  "S15-PAC": "S29-PAC",
+  "S17-CNA": "S29-NAC",
+  "S27-LOU": "S29-LOU",
+  "S2-LOU": "S29-LOU",
+  "S17-EST": "S29-EST",
+  "S15-EST": "S29-EST",
+  "S2-ACA": "S29-ACA",
+  "S2-ELV": "S29-ELV",
+  "S2-CHA": "S29-CHA",
+  "S2-MIR": "S29-MIR",
+  "S2-VAR": "S29-VAR",
+  "S17-AMO": "S29-AMO",
+  "S17-VFC": "S29-VFC",
+  "S15-VFC": "S29-VFC",
+  "S2-NOG": "S29-NOG",
+  "S17-BEM": "S29-BMR",
+  "S2-BEI": "S29-BMR"
  }
 }

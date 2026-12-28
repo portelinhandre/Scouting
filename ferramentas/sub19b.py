@@ -19,7 +19,12 @@ def tabela(L,jogos):
         for t,(m,s) in((a,g),(b,g[::-1])):
             x=T[t];x['j']+=1;x['v']+=m>s;x['e']+=m==s;x['d']+=m<s;x['gm']+=m;x['gs']+=s;x['pts']+=3*(m>s)+(m==s)
     return ordenar(T,[q[1:4] for q in jogos])
-def jogo(q): return dict(data=q[0],casa=K(q[1]),fora=K(q[2]),golos=q[3],j=q[4])
+# 2.ª fase: hora em q[5] e recinto de quem joga em casa (programa de jogos da FPF); 'piso' = relvado e medidas
+def jogo(q):
+    d=dict(data=q[0],casa=K(q[1]),fora=K(q[2]),golos=q[3],j=q[4]);r=F3.get('recintos',{}).get(q[1])
+    if len(q)>5 and q[5]: d['hora']=q[5]
+    if r: d['campo']=r[0];d['piso']=f'relvado {r[1]}, '+r[2].replace(' m x ',' por ')
+    return d
 for S in B['series']:
     for t,n,c in S['equipas']:
         if t not in S['desistiu']: nomes[t]=(n,c);onde[t]=S['serie']
