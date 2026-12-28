@@ -263,7 +263,8 @@ Páginas `/sport-football/<nome>`, 5 segundos entre pedidos (regras em "Fonte do
 
 ## Procurar equipamentos
 - Lojas que abrem: fcarouca.eu, www.boru.pt (catálogo de clubes regionais; Ançã e Alcanenense ainda sem produtos), amiense.pt, cfarmacenenses.pt/loja. A loja de www.clubedealbergaria.pt só tem camisolas de 2022/23 e 2025/26, e a do Espinho só 2025/26: **não usar**.
-- footballkitarchive.com recusa o Claude no robots.txt: não abrir.
+- footballkitarchive.com recusa o Claude no robots.txt: não abrir páginas nem imagens por nenhum meio. Os excertos da pesquisa podem ser lidos e dizem desenho, cores e marca: pesquisar "<Clube> 2026-27 Away Kit Design Colors" ou "… GK 1 Kit …" limitado a esse domínio (Firecrawl, 2 créditos por pesquisa). Só vale o endereço com `2026-27`. Não traz calções nem meias: ficam a `null`. Gravar em `base/equipamentos_pesquisa.json`.
+- Instagram e Facebook: a pesquisa só dá legendas, que quase nunca dizem as cores.
 - Quando só há a legenda do clube, escreve as cores na descrição e deixa `camisola: null`.
 - O que mais rende: a imprensa local, com fotografias datadas desta época. Onde o `robots.txt` o permite, procura em `https://<site>/wp-json/wp/v2/posts?search=…&after=…` e em `/media?search=…`; o `og:image` do artigo dá a fotografia. Funcionaram: asbeiras.pt (Coimbra), ointerior.pt (Guarda), derbydeourem.pt, gazetadascaldas.pt, almeirinense.com, osetubalense.com, acores.rtp.pt, acorianooriental.pt, defesadeespinho.pt, terrasdegaia.pt, diariodominho.pt, noticiasdoberco.pt e amorafcsad.pt.
 - afatv.pt: a miniatura de cada jogo da 1.ª distrital de Aveiro mostra as camisolas da época. As notícias (`/noticias-futebol`) trazem fotografias dos escalões de formação. claw.pt: loja oficial com os conjuntos de jogo.
@@ -376,4 +377,5 @@ A plataforma é para árbitros prepararem jogos. Escreve sempre com neutralidade
 ## Equipamentos confirmados por clube (28/12/2026)
 - `base/equipamentos_clube.json`: equipamentos enviados pelo dono da plataforma, um registo por clube com todas as `siglas`. Vale mais do que os outros ficheiros de equipamentos: não o substituas por fotografias da imprensa; só completa o que lá estiver a `null`.
 - `ferramentas/equip_clube.py` aplica-o a todas as provas. `campos.py` chama-o no fim, por isso `campos.py` tem de ser sempre o último a correr.
+- `base/equipamentos_pesquisa.json`: o que vem da pesquisa. Só completa: `muda` altera o tipo de um equipamento já existente (pela descrição) e `novos` acrescenta os tipos que faltam. Nunca substitui um equipamento já descrito.
 - Vários guarda-redes: `Guarda-redes`, `Guarda-redes 2`, `Guarda-redes 3`. Novo desenho na camisola: `barra` (uma faixa horizontal no peito).
