@@ -2615,5 +2615,25 @@
   ],
   "marca": "[por confirmar]",
   "equip_nota": "Fotografia do jogo em casa com o São Martinho, na Taça de Portugal, em outubro de 2026 (Discurso Directo). Falta confirmar qual é o principal."
+ },
+ {
+  "siglas": [
+   "S2-EFB"
+  ],
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Azul com gola branca, calção branco, meias azuis",
+    "camisola": {
+     "base": "#1f4fb0",
+     "manga": "#1f4fb0",
+     "gola": "#ffffff"
+    },
+    "calcao": "#ffffff",
+    "meias": "#1f4fb0"
+   }
+  ],
+  "marca": "[por confirmar]",
+  "equip_nota": "Indicação recebida em dezembro de 2026: idêntico ao principal do Belenenses."
  }
 ]
