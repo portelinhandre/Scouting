@@ -1,5 +1,5 @@
 /* Nomeações da AF Setúbal: lê o PDF semanal e junta-as aos jogos que já estão na plataforma (window.NOM).
-   Tudo no aparelho de quem abre o PDF: guarda só os jogos que encontrou na plataforma e não envia nada.
+   O PDF lê-se no aparelho: só seguem os jogos que existem na plataforma.
    lerNomeacoes recebe, por página, os textos com a posição: {x, y (de cima para baixo), t}. */
 (g=>{
 const limpa=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(),MIN=/^(de|do|da|dos|das|e|o|a|d')$/i;
@@ -41,17 +41,33 @@ const naPlataforma=(n,L)=>{if(!/^cd seniores [12]/.test(limpa(n.prova)))return n
 /* Jogos dos seniores distritais, a partir das provas de dados.json. h é o endereço da página do jogo. */
 const jogosDe=P=>P.filter(p=>/^(1|2a|2b)$/.test(p.id)).flatMap(p=>{const m=new Map,poe=(g,h)=>{const a=p.equipas[g.casa],b=p.equipas[g.fora];if(a&&b&&g.data)m.set(g.casa+'/'+g.fora,{h,pid:p.id,prova:p.prova,jornada:g.j||'',casa:a.curto,casaN:a.nome,fora:b.curto,foraN:b.nome,data:g.data,hora:(g.hora||'').replace(':','h'),campo:g.campo||'',arbitro:(g.arbitro||'').replace(/\s*\(.*/,'')})};
  [...Object.values(p.equipas).flatMap(e=>e.proximos||[]),...p.proxima||[]].forEach(g=>poe(g,`jogo/${g.casa}/${g.fora}`));Object.entries(p.jogos).forEach(([id,g])=>poe(g,id));return[...m.values()]});
-/* Guardadas por equipas e data da plataforma. Ao fim de dois meses saem. */
-const SIT='nomeacoes',ch=g=>[g.casa,g.fora,g.data].join('|');let mem=null;
-const todas=()=>{try{return JSON.parse(localStorage.getItem(SIT))||mem||{}}catch{return mem||{}}},de=g=>todas()[ch(g)]||null;
-function junta(N,L){const T=todas(),lim=Date.now()-60*864e5,J=[];for(const k in T)if(!(new Date(T[k].data)>lim))delete T[k];
- N.filter(n=>!n.futsal).forEach(n=>{const g=naPlataforma(n,L);if(g){T[ch(g)]={numero:n.numero,data:n.data,hora:n.hora,campo:n.campo,nomes:n.nomes,obs:n.obs};J.push(g)}});
- mem=T;let ok=true;try{localStorage.setItem(SIT,JSON.stringify(T))}catch{ok=false}return{total:N.length,juntos:J,guardou:ok}}
-function apaga(){mem=null;try{localStorage.removeItem(SIT)}catch{}}
+/* As nomeações estão em nomeacoes.json, iguais para toda a gente. Quem tem a chave do GitHub junta-lhes o PDF da semana.
+   O que ainda não chegou ao ficheiro fica neste aparelho; entre duas versões do mesmo jogo vale a mais recente (em). */
+const SIT='nomeacoes',CHV='gh:nomeacoes',FIC='https://api.github.com/repos/portelinhandre/Scouting/contents/nomeacoes.json',ch=g=>[g.casa,g.fora,g.data].join('|');let mem=null,pub={};
+const minhas=()=>{try{return JSON.parse(localStorage.getItem(SIT))||mem||{}}catch{return mem||{}}},poeM=T=>{mem=T;try{Object.keys(T).length?localStorage.setItem(SIT,JSON.stringify(T)):localStorage.removeItem(SIT)}catch{}};
+const une=(a,b)=>{const T={...a};for(const k in b)if(!T[k]||(b[k].em||'')>(T[k].em||''))T[k]=b[k];return T};
+const chave=()=>{try{return localStorage.getItem(CHV)||''}catch{return''}},todas=()=>chave()?une(pub,minhas()):pub;
+/* Se o jogo mudou de dia na plataforma, a nomeação continua a ser a dele até duas semanas de diferença. */
+const de=g=>{const T=todas(),n=T[ch(g)];if(n||!g.data)return n||null;const i=[g.casa,g.fora,''].join('|'),k=Object.keys(T).find(k=>k.startsWith(i)&&Math.abs(new Date(k.slice(i.length))-new Date(g.data))<=14*864e5);return k?T[k]:null};
+const poe=J=>{pub=J&&J.jogos||{};const m=minhas();for(const k in m)if(pub[k]&&(pub[k].em||'')>=(m[k].em||''))delete m[k];if(mem||Object.keys(m).length)poeM(m)};
+const carrega=()=>fetch('nomeacoes.json').then(r=>r.ok?r.json():null).then(poe).catch(()=>{});
+function junta(N,L){const T=minhas(),J=[],em=new Date().toISOString();
+ N.filter(n=>!n.futsal).forEach(n=>{const g=naPlataforma(n,L);if(g){T[ch(g)]={numero:n.numero,data:n.data,hora:n.hora,campo:n.campo,nomes:n.nomes,obs:n.obs,em};J.push(g)}});poeM(T);return{total:N.length,juntos:J}}
+const b64=t=>btoa(Array.from(new TextEncoder().encode(t),c=>String.fromCharCode(c)).join('')),deB64=t=>new TextDecoder().decode(Uint8Array.from(atob(t.replace(/\s/g,'')),c=>c.charCodeAt(0)));
+const pede=(k,o={})=>fetch(FIC,{...o,cache:'no-store',headers:{Accept:'application/vnd.github+json',Authorization:'Bearer '+k}}).catch(()=>{throw'rede'});
+const erro=r=>r.status===401?'chave':r.status===403||r.status===404?'acesso':'github';
+/* Lê primeiro a versão mais recente e só acrescenta. Se entretanto o ficheiro mudou, tenta de novo. */
+async function grava(vez=0){const k=chave(),m=minhas();if(!k)throw'chave';if(!Object.keys(m).length)return 0;
+ const r=await pede(k);if(!r.ok)throw erro(r);const a=await r.json(),J=JSON.parse(deB64(a.content)),T=une(J.jogos||{},m),q={name:'Scouting',email:'nomeacoes@portelinhandre.github.io'};
+ const w=await pede(k,{method:'PUT',body:JSON.stringify({message:'Nomeações da semana',content:b64(JSON.stringify({atualizado:new Date().toISOString().slice(0,10),jogos:T},null,1)+'\n'),sha:a.sha,committer:q,author:q})});
+ if((w.status===409||w.status===422)&&vez<2)return grava(vez+1);if(!w.ok)throw erro(w);const n=Object.keys(m).length;pub=T;return n}
+/* Só guarda a chave se o GitHub a aceitar. */
+async function liga(k){k=k.trim();if(!/^github_pat_\w{20,}$/.test(k))throw'formato';const r=await pede(k);if(!r.ok)throw erro(r);localStorage.setItem(CHV,k)}
+const desliga=()=>{try{localStorage.removeItem(CHV);localStorage.removeItem(SIT)}catch{}mem=null},porGravar=()=>{const m=minhas();return chave()?Object.keys(m).filter(k=>!pub[k]||(m[k].em||'')>(pub[k].em||'')).length:0};
 /* A biblioteca só se carrega quando alguém abre um PDF. */
 async function abrePdf(ficheiro){const P=await import('./pdfjs/pdf.min.js');P.GlobalWorkerOptions.workerSrc='pdfjs/pdf.worker.min.js';
  const T=P.getDocument({data:new Uint8Array(await ficheiro.arrayBuffer()),disableFontFace:true,useSystemFonts:false,useWasm:false}),d=await T.promise,R=[];
  try{for(let n=1;n<=d.numPages;n++){const p=await d.getPage(n),h=p.view[3];R.push((await p.getTextContent()).items.filter(i=>i.str).map(i=>({x:i.transform[4],y:h-i.transform[5],t:i.str})));p.cleanup()}}finally{T.destroy()}
  return lerNomeacoes(R)}
-g.NOM={lerNomeacoes,naPlataforma,jogosDe,junta,de,todas,apaga,abrePdf,limpa};
+g.NOM={lerNomeacoes,naPlataforma,jogosDe,junta,de,todas,abrePdf,limpa,poe,carrega,grava,liga,desliga,chave,porGravar};
 })(globalThis);
