@@ -304,7 +304,8 @@
     "Guilherme Correia",
     "André Pimenta",
     "Rafa Carvalho",
-    "João Alves"
+    "João Alves",
+    "Eduardo Pereira"
    ],
    "AVA": [
     "Luís Leal",
@@ -337,7 +338,7 @@
    },
    {
     "tipo": "Alternativo",
-    "desc": "Branco com dourado",
+    "desc": "Branco com dourado, calção branco",
     "camisola": {
      "base": "#ffffff",
      "manga": "#ffffff",
@@ -345,7 +346,7 @@
      "riscas": null,
      "ombro": "#d9a93c"
     },
-    "calcao": null,
+    "calcao": "#ffffff",
     "meias": null
    },
    {
@@ -376,7 +377,7 @@
    }
   ],
   "marca": "Adidas",
-  "equip_nota": "Loja oficial da Desportiva, camisolas 26/27. Os de guarda-redes estão na loja com etiqueta de formação. Calção e meias do principal: kit de competição da formação, na mesma loja.",
+  "equip_nota": "Loja oficial da Desportiva, camisolas 26/27. Os de guarda-redes estão na loja com etiqueta de formação. Calção e meias do principal: kit de competição da formação, na mesma loja. Calção do alternativo: recolha para a plataforma, dezembro de 2026.",
   "taca": {
    "titulo": "Taça AF Setúbal: 1.º na Série D, com 15–0 em golos",
    "jogos": [
@@ -415,7 +416,24 @@
   "cor2": "#f5d312",
   "campo": "Campo da Bela Vista, Setúbal",
   "treinador": "Alfredo Lopes",
-  "tecnica": [],
+  "tecnica": [
+   {
+    "nome": "João Sousa",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "Paulo Cacela",
+    "funcao": "Delegado"
+   },
+   {
+    "nome": "Gonçalo Silva",
+    "funcao": "Delegado"
+   },
+   {
+    "nome": "João Pereira",
+    "funcao": "Massagista"
+   }
+  ],
   "setores": {
    "GR": [
     "Afonso Pereira"
@@ -426,20 +444,28 @@
     "João Rodrigues",
     "Guilherme Santos",
     "Pedro Rodrigues",
-    "Leonardo Paulino"
+    "Leonardo Paulino",
+    "Bruno Costa"
    ],
    "MED": [
     "Rúben Santos",
     "Afonso Mendes",
     "André Nunes",
-    "Eric António"
+    "Eric António",
+    "João Alves",
+    "Joel Gomes",
+    "Bernardo Evaristo",
+    "Tiago Mascarenhas",
+    "Bernardo Nunes",
+    "Diogo Guerreiro"
    ],
    "AVA": [
     "Tomás Massacote",
     "Guilherme Grosa",
     "Tiago Neves",
     "Martim Seca",
-    "Tiago Silva"
+    "Tiago Silva",
+    "Arthur Medeiros"
    ]
   },
   "alcunhas": {},
@@ -457,7 +483,7 @@
     "meias": "#17181a"
    },
    {
-    "tipo": "Usado em jogo",
+    "tipo": "Alternativo",
     "desc": "Branco com pormenores amarelos, calção e meias amarelos",
     "camisola": {
      "base": "#ffffff",
@@ -491,7 +517,7 @@
    }
   ],
   "marca": "Claw",
-  "equip_nota": "Principal e guarda-redes: loja oficial da Claw, kit de jogo de setembro de 2026. O branco foi fotografado pelo Jornal de Desporto em outubro de 2026, em dois jogos fora.",
+  "equip_nota": "Principal e guarda-redes: loja oficial da Claw, kit de jogo de setembro de 2026. Alternativo: fotografias do Jornal de Desporto de outubro de 2026.",
   "pos_fonte": "zerozero e o Jornal de Desporto"
  },
  "CMO": {
@@ -501,7 +527,24 @@
   "cor2": "#ffd91c",
   "campo": "Campo da Liberdade, Montijo",
   "treinador": "Hélio Pinto",
-  "tecnica": [],
+  "tecnica": [
+   {
+    "nome": "Diogo Amieiro",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "Nuno Costa",
+    "funcao": "Delegado"
+   },
+   {
+    "nome": "Luís Marques",
+    "funcao": "Delegado"
+   },
+   {
+    "nome": "António Marques",
+    "funcao": "Massagista"
+   }
+  ],
   "setores": {
    "GR": [
     "Diogo Arreigota"
@@ -520,7 +563,8 @@
     "Gui Oliveira",
     "Gustavo Santo",
     "André Araújo",
-    "Alessio Omrani"
+    "Alessio Omrani",
+    "Tomás Barbeiro"
    ],
    "AVA": [
     "João Moura",
@@ -529,7 +573,8 @@
     "André Caeiro",
     "Omar Alani",
     "Pedro Rodrigues",
-    "Tiago Miguel"
+    "Tiago Miguel",
+    "Ivan Reis"
    ]
   },
   "alcunhas": {},
@@ -549,10 +594,16 @@
    },
    {
     "tipo": "Alternativo",
-    "desc": "[por confirmar]",
-    "camisola": null,
-    "calcao": null,
-    "meias": null
+    "desc": "Camisola azul-clara, calção azul-marinho, meias pretas",
+    "camisola": {
+     "base": "#2f9fe0",
+     "manga": "#2f9fe0",
+     "gola": "#2f9fe0",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#1b2350",
+    "meias": "#161616"
    },
    {
     "tipo": "Guarda-redes",
@@ -569,7 +620,7 @@
    }
   ],
   "marca": "CDT",
-  "equip_nota": "Fotografia do Jornal de Desporto de 19 de setembro de 2026. Marca segundo o Football Kit Archive, da época passada. Guarda-redes: fotografia da equipa de juniores no Jornal de Desporto de 5 de dezembro de 2026.",
+  "equip_nota": "Principal: fotografia do Jornal de Desporto de 19 de setembro de 2026. Alternativo: fotografia de jogo. Marca segundo o Football Kit Archive, da época passada. Guarda-redes: fotografia da equipa de juniores no Jornal de Desporto de 5 de dezembro de 2026.",
   "nota": "Hélio Pinto substituiu Fábio Rego a 25 de novembro, depois do jogo no Barreiro.",
   "pos_fonte": "zerozero"
  },
@@ -619,7 +670,8 @@
     "Rodrigo Mira",
     "Rafael Ganhão",
     "Micael Henriques",
-    "Afonso Mendes"
+    "Afonso Mendes",
+    "Miguel Duarte"
    ],
    "MED": [
     "Fernando Pira",
@@ -629,7 +681,8 @@
     "Simão Noronha",
     "Diogo Louro",
     "Mandit Singh",
-    "Martim Ribeiro"
+    "Martim Ribeiro",
+    "Miguel Kiame"
    ],
    "AVA": [
     "Ricky",
@@ -646,7 +699,7 @@
   "equipamentos": [
    {
     "tipo": "Principal",
-    "desc": "Riscas vermelhas e azuis",
+    "desc": "Riscas vermelhas e azuis, calção azul",
     "camisola": {
      "base": "#c61f31",
      "manga": "#c61f31",
@@ -654,7 +707,7 @@
      "riscas": "#1d3f9b",
      "ombro": null
     },
-    "calcao": null,
+    "calcao": "#1d3f9b",
     "meias": null
    },
    {
@@ -672,14 +725,20 @@
    },
    {
     "tipo": "Guarda-redes",
-    "desc": "[por confirmar]",
-    "camisola": null,
-    "calcao": null,
-    "meias": null
+    "desc": "Todo preto",
+    "camisola": {
+     "base": "#161616",
+     "manga": "#161616",
+     "gola": "#161616",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#161616",
+    "meias": "#161616"
    }
   ],
   "marca": "Lacatoni (2025/26)",
-  "equip_nota": "Principal de 2025/26, do Football Kit Archive. Falta confirmar 2026/27. Alternativo: fotografia do Jornal de Desporto de 20 de setembro de 2026."
+  "equip_nota": "Camisola principal de 2025/26, do Football Kit Archive. Alternativo: fotografia do Jornal de Desporto de 20 de setembro de 2026. Calção do principal e guarda-redes: recolha para a plataforma, dezembro de 2026."
  },
  "PAL": {
   "nome": "Palmelense FC",
@@ -751,7 +810,7 @@
    },
    {
     "tipo": "Alternativo",
-    "desc": "Preto com branco nos ombros",
+    "desc": "Preto com branco nos ombros, calção preto",
     "camisola": {
      "base": "#1a1a1c",
      "manga": "#1a1a1c",
@@ -759,7 +818,7 @@
      "riscas": null,
      "ombro": "#ffffff"
     },
-    "calcao": null,
+    "calcao": "#1a1a1c",
     "meias": null
    },
    {
@@ -777,7 +836,7 @@
    }
   ],
   "marca": "Adidas",
-  "equip_nota": "Loja oficial da Desportiva: camisola de jogo seniores e alternativa, modelos publicados em junho de 2025. Falta confirmar se são os de 2026/27. Calção e meias do principal: kit de jogo da formação, na mesma loja.",
+  "equip_nota": "Loja oficial da Desportiva: camisola de jogo seniores e alternativa, modelos de junho de 2025. Calção e meias do principal: kit de jogo da formação, na mesma loja. Calção do alternativo: recolha para a plataforma, dezembro de 2026.",
   "pos_fonte": "zerozero"
  },
  "BAR": {
@@ -787,7 +846,28 @@
   "cor2": "#f0b92a",
   "campo": "Campo da Verderena, Barreiro",
   "treinador": "Luís Manuel",
-  "tecnica": [],
+  "tecnica": [
+   {
+    "nome": "António Martins",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "Ricardo Almeida",
+    "funcao": "Treinador estagiário"
+   },
+   {
+    "nome": "Bruno Mestre",
+    "funcao": "Delegado"
+   },
+   {
+    "nome": "Pedro Piteira",
+    "funcao": "Delegado"
+   },
+   {
+    "nome": "Ana Gomes",
+    "funcao": "Técnica de SBV-DAE"
+   }
+  ],
   "setores": {
    "GR": [],
    "DEF": [
@@ -937,14 +1017,20 @@
    },
    {
     "tipo": "Guarda-redes",
-    "desc": "[por confirmar]",
-    "camisola": null,
-    "calcao": null,
-    "meias": null
+    "desc": "Todo laranja",
+    "camisola": {
+     "base": "#f27a1f",
+     "manga": "#f27a1f",
+     "gola": "#f27a1f",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#f27a1f",
+    "meias": "#f27a1f"
    }
   ],
   "marca": "DK Sportswear",
-  "equip_nota": "Fotografias do Jornal de Desporto de agosto e setembro de 2026.",
+  "equip_nota": "Principal e alternativo: fotografias do Jornal de Desporto de agosto e setembro de 2026. Guarda-redes: recolha para a plataforma, dezembro de 2026.",
   "pos_fonte": "zerozero e o Jornal de Desporto"
  },
  "MOI": {
@@ -1019,7 +1105,7 @@
    },
    {
     "tipo": "Alternativo",
-    "desc": "Camisola branca com gola preta (2025/26)",
+    "desc": "Camisola branca com gola preta, calção branco",
     "camisola": {
      "base": "#ffffff",
      "manga": "#ffffff",
@@ -1027,19 +1113,25 @@
      "riscas": null,
      "ombro": null
     },
-    "calcao": null,
+    "calcao": "#ffffff",
     "meias": null
    },
    {
     "tipo": "Guarda-redes",
-    "desc": "[por confirmar]",
-    "camisola": null,
-    "calcao": null,
-    "meias": null
+    "desc": "Todo preto",
+    "camisola": {
+     "base": "#161616",
+     "manga": "#161616",
+     "gola": "#161616",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#161616",
+    "meias": "#161616"
    }
   ],
   "marca": "Marca própria (UFCM 1923)",
-  "equip_nota": "Principal: fotografias do Jornal de Desporto de setembro e outubro de 2026. Alternativo: fotografia de dezembro de 2025, com camisola Mizuno; falta confirmar se se mantém.",
+  "equip_nota": "Principal: fotografias do Jornal de Desporto de setembro e outubro de 2026. Camisola alternativa: fotografia de dezembro de 2025. Calção do alternativo e guarda-redes: recolha para a plataforma, dezembro de 2026.",
   "pos_fonte": "zerozero"
  },
  "ALF": {
@@ -1366,7 +1458,16 @@
   "cor2": "#14265e",
   "campo": "Campo Miróbriga, Santiago do Cacém",
   "treinador": "João Nunes",
-  "tecnica": [],
+  "tecnica": [
+   {
+    "nome": "Carlos Carloto",
+    "funcao": "Delegado"
+   },
+   {
+    "nome": "João Mendonça",
+    "funcao": "Delegado"
+   }
+  ],
   "setores": {
    "GR": [],
    "DEF": [
@@ -1409,6 +1510,19 @@
    },
    {
     "tipo": "Alternativo",
+    "desc": "Todo roxo",
+    "camisola": {
+     "base": "#6b2fa0",
+     "manga": "#6b2fa0",
+     "gola": "#6b2fa0",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#6b2fa0",
+    "meias": "#6b2fa0"
+   },
+   {
+    "tipo": "Usado em jogo",
     "desc": "Camisola branca com faixa vertical azul e vermelha ao centro",
     "camisola": {
      "base": "#ffffff",
@@ -1433,7 +1547,7 @@
    }
   ],
   "marca": "G7 Sport",
-  "equip_nota": "Fotografias do Jornal de Desporto de agosto e setembro de 2026. A branca é G7 Sport; a de riscas ainda traz a marca Aronick, por isso falta confirmar se é a desta época.",
+  "equip_nota": "Principal e branco: fotografias do Jornal de Desporto de agosto e setembro de 2026. Alternativo roxo: recolha para a plataforma, dezembro de 2026.",
   "nota": "Carlos Ferreira saiu no fim de outubro. Houve soluções interinas até João Nunes, que aparece nas fichas desde a 9.ª jornada.",
   "pos_fonte": "Jornal de Desporto"
  },
@@ -1444,7 +1558,28 @@
   "cor2": "#ffe100",
   "campo": "Parque do Serrado, Amora",
   "treinador": "Jason Fortes",
-  "tecnica": [],
+  "tecnica": [
+   {
+    "nome": "André Gouveia",
+    "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "Artur Monteiro",
+    "funcao": "Treinador estagiário"
+   },
+   {
+    "nome": "Pedro Sebastião",
+    "funcao": "Delegado"
+   },
+   {
+    "nome": "Bruno Parreira",
+    "funcao": "Delegado"
+   },
+   {
+    "nome": "Iara Miguéis",
+    "funcao": "Técnica de SBV-DAE"
+   }
+  ],
   "setores": {},
   "alcunhas": {},
   "equipamentos": [
@@ -1524,34 +1659,47 @@
   "alcunhas": {},
   "equipamentos": [
    {
-    "tipo": "Camisola do clube",
-    "desc": "Riscas vermelhas e azuis",
+    "tipo": "Principal",
+    "desc": "Riscas verticais grená e azuis, gola amarela, calção e meias azuis",
     "camisola": {
-     "base": "#c8202c",
-     "manga": "#c8202c",
-     "gola": "#c8202c",
-     "riscas": "#1f4fc8"
+     "base": "#8a1838",
+     "manga": "#8a1838",
+     "gola": "#f0c419",
+     "riscas": "#1f4fc8",
+     "ombro": null
     },
-    "calcao": null,
-    "meias": null
+    "calcao": "#1f4fc8",
+    "meias": "#1f4fc8"
    },
    {
     "tipo": "Alternativo",
-    "desc": "[por confirmar]",
-    "camisola": null,
-    "calcao": null,
+    "desc": "Camisola preta com branco nos ombros, calção preto",
+    "camisola": {
+     "base": "#161616",
+     "manga": "#161616",
+     "gola": "#161616",
+     "riscas": null,
+     "ombro": "#ffffff"
+    },
+    "calcao": "#161616",
     "meias": null
    },
    {
     "tipo": "Guarda-redes",
-    "desc": "[por confirmar]",
-    "camisola": null,
-    "calcao": null,
-    "meias": null
+    "desc": "Todo cinzento",
+    "camisola": {
+     "base": "#97999d",
+     "manga": "#97999d",
+     "gola": "#97999d",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#97999d",
+    "meias": "#97999d"
    }
   ],
   "marca": "Select",
-  "equip_nota": "Camisola vestida pelo treinador na apresentação da equipa, em O Setubalense de 1 de setembro de 2026. Falta confirmar se é a de jogo.",
+  "equip_nota": "Principal e alternativo: fotografias da equipa. Guarda-redes: recolha para a plataforma, dezembro de 2026.",
   "pos_fonte": "Jornal de Desporto"
  }
 }

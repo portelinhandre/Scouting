@@ -6,7 +6,16 @@
   "cor2": "#f2d21f",
   "campo": "Sem campo próprio disponível: tem jogado na Arrentela e na Charneca de Caparica",
   "treinador": "Fausto Gonçalves",
-  "tecnica": [],
+  "tecnica": [
+   {
+    "nome": "Ricardo Santos",
+    "funcao": "Delegado"
+   },
+   {
+    "nome": "Luís Soares",
+    "funcao": "Delegado"
+   }
+  ],
   "setores": {},
   "alcunhas": {},
   "equipamentos": [
@@ -44,7 +53,7 @@
     "meias": null
    }
   ],
-  "marca": null,
+  "marca": "Play",
   "equip_nota": "Cores habituais do clube segundo a Wikipédia, sem indicação de época.",
   "nota": "Nuno Cirilo saiu a 10 de dezembro; Fausto Gonçalves aparece como treinador na ficha de 20 de dezembro. O campo do Pragal está indisponível e a equipa recebe em casa emprestada."
  },
@@ -607,7 +616,7 @@
    },
    {
     "tipo": "Alternativo",
-    "desc": "Preto com branco nas mangas",
+    "desc": "Preto com branco nas mangas, calção preto",
     "camisola": {
      "base": "#1b1b1d",
      "manga": "#1b1b1d",
@@ -615,7 +624,7 @@
      "riscas": null,
      "ombro": null
     },
-    "calcao": null,
+    "calcao": "#1b1b1d",
     "meias": null
    },
    {
@@ -659,7 +668,7 @@
    }
   ],
   "marca": "adidas",
-  "equip_nota": "Loja da Desportiva: principal de agosto de 2025, alternativos de abril de 2026; por confirmar se se mantêm em 2026/27. Guarda-redes: mesma loja, kits atualizados em dezembro de 2026.",
+  "equip_nota": "Loja da Desportiva: principal de agosto de 2025, alternativos de abril de 2026. Guarda-redes: mesma loja, kits atualizados em dezembro de 2026. Calção do alternativo preto: recolha para a plataforma, dezembro de 2026.",
   "nota": "O jogo da 9.ª jornada com o CRI não se realizou, por falta de policiamento. A decisão está por conhecer.",
   "pos_fonte": "zerozero e o Jornal de Desporto"
  },
@@ -750,14 +759,33 @@
    },
    {
     "tipo": "Guarda-redes",
-    "desc": "[por confirmar]",
-    "camisola": null,
-    "calcao": null,
-    "meias": null
+    "desc": "Todo verde",
+    "camisola": {
+     "base": "#1f9d55",
+     "manga": "#1f9d55",
+     "gola": "#1f9d55",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#1f9d55",
+    "meias": "#1f9d55"
+   },
+   {
+    "tipo": "Guarda-redes 2",
+    "desc": "Todo laranja",
+    "camisola": {
+     "base": "#f27a1f",
+     "manga": "#f27a1f",
+     "gola": "#f27a1f",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#f27a1f",
+    "meias": "#f27a1f"
    }
   ],
-  "marca": null,
-  "equip_nota": "Cores indicadas na página da equipa de veteranos do clube em veteranos.pt, sem indicação de época; falta confirmar nos seniores.",
+  "marca": "Play",
+  "equip_nota": "Principal e alternativo: página da equipa de veteranos do clube em veteranos.pt, sem indicação de época. Guarda-redes e marca: recolha para a plataforma, dezembro de 2026.",
   "nota": "Álvaro Mendes substituiu Nelson Costa em novembro e está no banco desde a 8.ª jornada.",
   "pos_fonte": "zerozero"
  },
@@ -768,7 +796,16 @@
   "cor2": "#ffffff",
   "campo": "Complexo Municipal, Vale da Amoreira",
   "treinador": "Ricardo Agostinho",
-  "tecnica": [],
+  "tecnica": [
+   {
+    "nome": "Jorge Macheta",
+    "funcao": "Treinador estagiário"
+   },
+   {
+    "nome": "Filipe Carvalheira",
+    "funcao": "Delegado"
+   }
+  ],
   "setores": {
    "GR": [
     "Gonçalo Gomes",
@@ -812,21 +849,33 @@
    },
    {
     "tipo": "Alternativo",
-    "desc": "[por confirmar]",
-    "camisola": null,
-    "calcao": null,
-    "meias": null
+    "desc": "Azul-marinho e azul-claro, calção e meias azul-marinho",
+    "camisola": {
+     "base": "#17264f",
+     "manga": "#17264f",
+     "gola": "#17264f",
+     "riscas": "#3f9fd8",
+     "ombro": null
+    },
+    "calcao": "#17264f",
+    "meias": "#17264f"
    },
    {
     "tipo": "Guarda-redes",
-    "desc": "[por confirmar]",
-    "camisola": null,
-    "calcao": null,
-    "meias": null
+    "desc": "Vermelho-alaranjado com amarelo nos ombros, calção e meias vermelho-alaranjados",
+    "camisola": {
+     "base": "#e2401f",
+     "manga": "#e2401f",
+     "gola": "#e2401f",
+     "riscas": null,
+     "ombro": "#d9b21f"
+    },
+    "calcao": "#e2401f",
+    "meias": "#e2401f"
    }
   ],
-  "marca": null,
-  "equip_nota": "Fotografia do Jornal de Desporto de 4 de setembro de 2026, no jogo com o Arrentela. Falta confirmar se é este o principal.",
+  "marca": "Lusitano",
+  "equip_nota": "Principal: fotografia do Jornal de Desporto de 4 de setembro de 2026. Alternativo e guarda-redes: fotografias de jogo.",
   "nota": "O clube tem pouco mais de um ano e faz a primeira época no futebol da AF Setúbal."
  },
  "TRA": {
@@ -903,14 +952,20 @@
    },
    {
     "tipo": "Guarda-redes",
-    "desc": "[por confirmar]",
-    "camisola": null,
-    "calcao": null,
-    "meias": null
+    "desc": "Todo cinzento",
+    "camisola": {
+     "base": "#97999d",
+     "manga": "#97999d",
+     "gola": "#97999d",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#97999d",
+    "meias": "#97999d"
    }
   ],
   "marca": null,
-  "equip_nota": "Principal: camisola confirmada nesta época pelas fotografias da ficha da FPF de 20/12/2026; calção e meias segundo o veteranos.pt. Alternativo: veteranos.pt, sem indicação de época.",
+  "equip_nota": "Principal: camisola confirmada pelas fotografias da ficha da FPF de 20/12/2026; calção e meias segundo o veteranos.pt. Alternativo: veteranos.pt, sem indicação de época. Guarda-redes: recolha para a plataforma, dezembro de 2026.",
   "nota": "Luís Gomes é o treinador: já estava no banco na ficha de 20 de dezembro, com o Zambujalense. Antes orientaram a equipa Alexandre Bonito e, desde a 4.ª jornada, Paulo Bicho."
  },
  "VIN": {
@@ -920,7 +975,16 @@
   "cor2": "#ffffff",
   "campo": "Campo da Quinta da Carvalheira, Alhos Vedros",
   "treinador": "Augusto Mata",
-  "tecnica": [],
+  "tecnica": [
+   {
+    "nome": "André Marinheiro",
+    "funcao": "Delegado"
+   },
+   {
+    "nome": "Vítor Rosa",
+    "funcao": "Delegado"
+   }
+  ],
   "setores": {
    "GR": [],
    "DEF": [
@@ -972,14 +1036,20 @@
    },
    {
     "tipo": "Guarda-redes",
-    "desc": "[por confirmar]",
-    "camisola": null,
-    "calcao": null,
-    "meias": null
+    "desc": "Camisola laranja, calção preto, meias laranja",
+    "camisola": {
+     "base": "#f27a1f",
+     "manga": "#f27a1f",
+     "gola": "#f27a1f",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#161616",
+    "meias": "#f27a1f"
    }
   ],
   "marca": "Play",
-  "equip_nota": "Cores indicadas na página da equipa de veteranos do clube em veteranos.pt, sem indicação de época; falta confirmar nos seniores. A página não diz se as listas são horizontais ou verticais. Marca e camisola alternativa: fotografia do Jornal de Desporto de 25 de setembro de 2026.",
+  "equip_nota": "Principal: página da equipa de veteranos do clube em veteranos.pt, sem indicação de época. Alternativo: fotografia do Jornal de Desporto de 25 de setembro de 2026. Guarda-redes: recolha para a plataforma, dezembro de 2026.",
   "nota": "O treinador Augusto Mata é conhecido por Guta.",
   "pos_fonte": "Jornal de Desporto"
  },

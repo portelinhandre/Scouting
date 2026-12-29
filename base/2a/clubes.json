@@ -395,7 +395,7 @@
     "meias": null
    }
   ],
-  "marca": null,
+  "marca": "Play",
   "equip_nota": "Principal: fotografias na ficha da FPF de 13/12/2026, com o emblema do clube. Faltam o alternativo, o de guarda-redes e a marca."
  },
  "CAR": {
@@ -409,6 +409,14 @@
    {
     "nome": "Diogo Sobral",
     "funcao": "Treinador-adjunto"
+   },
+   {
+    "nome": "Miguel Matias",
+    "funcao": "Delegado"
+   },
+   {
+    "nome": "Ângelo Marcelino",
+    "funcao": "Delegado"
    }
   ],
   "setores": {
@@ -416,7 +424,11 @@
    "DEF": [
     "Cláudio Tsambo",
     "Simão Picanço",
-    "Dario Caixas"
+    "Dario Caixas",
+    "Alexander",
+    "Rafael Ganhão",
+    "Bernardo Duarte",
+    "Miguel Baracinha"
    ],
    "MED": [
     "Kaua Dutra",
@@ -424,19 +436,26 @@
     "Gabriel Vidal",
     "Rodrigo Gomes",
     "Tiago Pereira",
-    "Tomás Rocha"
+    "Tomás Rocha",
+    "Hugo Xavier",
+    "Alexandre Guerreiro",
+    "Fábio Garrido"
    ],
    "AVA": [
     "Ivan Moncovio",
     "Francisco Morais",
-    "Diogo Marques"
+    "Diogo Marques",
+    "Igor Simões",
+    "Leandro Pereira",
+    "Diogo António",
+    "Martim Silva"
    ]
   },
   "alcunhas": {},
   "equipamentos": [
    {
     "tipo": "Principal",
-    "desc": "Camisola azul com faixa diagonal branca e gola branca; calção e meias por confirmar",
+    "desc": "Camisola azul com faixa diagonal branca e gola branca, calção azul",
     "camisola": {
      "base": "#1f4fc4",
      "manga": "#1f4fc4",
@@ -445,19 +464,25 @@
      "ombro": null,
      "faixa": "#ffffff"
     },
-    "calcao": null,
+    "calcao": "#1f4fc4",
     "meias": null
    },
    {
     "tipo": "Alternativo",
-    "desc": "[por confirmar]",
-    "camisola": null,
-    "calcao": null,
+    "desc": "Camisola branca com linhas e gola azuis, calção branco",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#1f4fc4",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#ffffff",
     "meias": null
    },
    {
     "tipo": "Guarda-redes",
-    "desc": "Camisola magenta com gola branca; calção e meias por confirmar",
+    "desc": "Camisola magenta com gola branca, calção amarelo",
     "camisola": {
      "base": "#a81f7a",
      "manga": "#a81f7a",
@@ -465,12 +490,12 @@
      "riscas": null,
      "ombro": null
     },
-    "calcao": null,
+    "calcao": "#f2cf1d",
     "meias": null
    }
   ],
   "marca": "Play",
-  "equip_nota": "Fotografias dos jogadores na ficha da FPF de 13/12/2026, com o emblema do clube. Faltam os calções, as meias e o alternativo.",
+  "equip_nota": "Camisolas do principal e do guarda-redes: ficha da FPF de 13/12/2026. Alternativo: fotografia de jogo. Calções: recolha para a plataforma, dezembro de 2026.",
   "pos_fonte": "Jornal de Desporto"
  },
  "MEL": {
@@ -539,21 +564,33 @@
    },
    {
     "tipo": "Alternativo",
-    "desc": "[por confirmar]",
-    "camisola": null,
-    "calcao": null,
-    "meias": null
+    "desc": "Camisola branca com pormenores pretos, calção branco com lateral preta, meias pretas",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#161616",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#ffffff",
+    "meias": "#161616"
    },
    {
     "tipo": "Guarda-redes",
-    "desc": "[por confirmar]",
-    "camisola": null,
-    "calcao": null,
-    "meias": null
+    "desc": "Todo azul",
+    "camisola": {
+     "base": "#1f4fc4",
+     "manga": "#1f4fc4",
+     "gola": "#1f4fc4",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#1f4fc4",
+    "meias": "#1f4fc4"
    }
   ],
   "marca": "Lacatoni (2025/26)",
-  "equip_nota": "Fotografias do Jornal de Desporto de março e abril de 2026 e Football Kit Archive (2025/26). As cores da camisola aparecem também nas fotografias da ficha da FPF de 13/12/2026."
+  "equip_nota": "Principal: fotografias do Jornal de Desporto de março e abril de 2026 e da ficha da FPF de 13/12/2026. Alternativo: fotografia de jogo. Guarda-redes: recolha para a plataforma, dezembro de 2026."
  },
  "OLI": {
   "nome": "Bairro do Olival",
@@ -562,7 +599,12 @@
   "cor2": "#ffffff",
   "campo": "Campo dos Bairros do Olival e S. João, Alcácer do Sal",
   "treinador": "Duarte Tavares",
-  "tecnica": [],
+  "tecnica": [
+   {
+    "nome": "Rui Guerreiro",
+    "funcao": "Delegado"
+   }
+  ],
   "setores": {
    "GR": [],
    "DEF": [
@@ -704,16 +746,16 @@
    },
    {
     "tipo": "Alternativo",
-    "desc": "Camisola preta (veteranos)",
+    "desc": "Todo azul-marinho, com números dourados",
     "camisola": {
-     "base": "#161616",
-     "manga": "#161616",
-     "gola": "#161616",
+     "base": "#17213f",
+     "manga": "#17213f",
+     "gola": "#17213f",
      "riscas": null,
      "ombro": null
     },
-    "calcao": null,
-    "meias": null
+    "calcao": "#17213f",
+    "meias": "#17213f"
    },
    {
     "tipo": "Guarda-redes",
@@ -743,7 +785,7 @@
    }
   ],
   "marca": "Adidas",
-  "equip_nota": "Principal e guarda-redes: fotografias do Jornal de Desporto de dezembro de 2026. Alternativo: cores indicadas na página da equipa de veteranos do clube em veteranos.pt, sem indicação de época; falta confirmar nos seniores. Guarda-redes 2: fotografias na ficha da FPF de 13/12/2026. Marca: fotografia de jogo de dezembro de 2026, com o logótipo da Adidas na camisola e no calção.",
+  "equip_nota": "Principal e guarda-redes: fotografias do Jornal de Desporto de dezembro de 2026. Alternativo: fotografia de jogo. Guarda-redes 2: fotografias na ficha da FPF de 13/12/2026.",
   "nota": "O jogo com o Alcacerense terminou 7–1 na ficha. A tabela do Jornal de Desporto conta menos três golos."
  },
  "QUI": {
@@ -803,12 +845,12 @@
   "equipamentos": [
    {
     "tipo": "Principal",
-    "desc": "Camisola amarela e azul, calção e meias azul-royal",
+    "desc": "Riscas verticais azuis e amarelas, gola branca, calção e meias azul-royal",
     "camisola": {
      "base": "#f4d316",
      "manga": "#f4d316",
-     "gola": "#1f4fc0",
-     "riscas": null,
+     "gola": "#ffffff",
+     "riscas": "#1f4fc0",
      "ombro": null
     },
     "calcao": "#1f4fc0",
@@ -829,14 +871,20 @@
    },
    {
     "tipo": "Guarda-redes",
-    "desc": "[por confirmar]",
-    "camisola": null,
+    "desc": "Camisola e meias bordô; calção por confirmar",
+    "camisola": {
+     "base": "#7c1530",
+     "manga": "#7c1530",
+     "gola": "#ffffff",
+     "riscas": null,
+     "ombro": null
+    },
     "calcao": null,
-    "meias": null
+    "meias": "#5c1428"
    }
   ],
-  "marca": null,
-  "equip_nota": "Cores indicadas na página da equipa de veteranos do clube em veteranos.pt, sem indicação de época; falta confirmar nos seniores.",
+  "marca": "Tepa",
+  "equip_nota": "Principal e guarda-redes: fotografia da equipa. Alternativo: página da equipa de veteranos do clube em veteranos.pt, sem indicação de época.",
   "nota": "Duarte Moreira está no banco desde a 3.ª jornada. O plantel foi muito renovado no verão: ficaram seis jogadores."
  },
  "SAM": {
@@ -876,7 +924,7 @@
   "equipamentos": [
    {
     "tipo": "Principal",
-    "desc": "Camisola preta; calção e meias por confirmar",
+    "desc": "Todo preto",
     "camisola": {
      "base": "#1b1b1d",
      "manga": "#1b1b1d",
@@ -884,19 +932,29 @@
      "riscas": null,
      "ombro": null
     },
-    "calcao": null,
-    "meias": null
+    "calcao": "#1b1b1d",
+    "meias": "#1b1b1d"
    },
    {
     "tipo": "Alternativo",
-    "desc": "[por confirmar]",
-    "camisola": null,
-    "calcao": null,
-    "meias": null
+    "desc": "Camisola branca com faixa preta ao centro, calção e meias pretos",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#161616",
+     "riscas": null,
+     "ombro": null,
+     "centro": [
+      "#161616",
+      "#161616"
+     ]
+    },
+    "calcao": "#161616",
+    "meias": "#161616"
    },
    {
     "tipo": "Guarda-redes",
-    "desc": "Camisola azul; calção e meias por confirmar",
+    "desc": "Camisola e meias azuis; calção por confirmar",
     "camisola": {
      "base": "#27509c",
      "manga": "#27509c",
@@ -905,11 +963,11 @@
      "ombro": null
     },
     "calcao": null,
-    "meias": null
+    "meias": "#27509c"
    }
   ],
-  "marca": null,
-  "equip_nota": "Fotografias dos jogadores na ficha da FPF de 13/12/2026, confirmadas como camisolas de jogo. Faltam os calções, as meias, o alternativo e a marca.",
+  "marca": "Play",
+  "equip_nota": "Camisolas do principal e do guarda-redes: ficha da FPF de 13/12/2026. Alternativo: fotografia da equipa. Calção, meias e marca: recolha para a plataforma, dezembro de 2026.",
   "pos_fonte": "Jornal de Desporto"
  },
  "AGM": {
