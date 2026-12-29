@@ -1640,19 +1640,7 @@
    "S27-DES"
   ],
   "muda": {},
-  "novos": [
-   {
-    "tipo": "Usado em jogo",
-    "desc": "Branco com gola e punhos pretos, calção branco, meias vermelhas, nos Sub-17",
-    "camisola": {
-     "base": "#ffffff",
-     "manga": "#ffffff",
-     "gola": "#17181a"
-    },
-    "calcao": "#ffffff",
-    "meias": "#c8202f"
-   }
-  ],
+  "novos": [],
   "pecas": {},
   "marca": null,
   "fonte": "fotografias de jogo em estrelamadora.pt, 2026/27"
@@ -1790,5 +1778,55 @@
   },
   "marca": null,
   "fonte": "fotografias de jogo em amorafcsad.pt, 2026/27"
+ },
+ {
+  "clube": "CD Loureiro",
+  "siglas": [
+   "FEM-LRO"
+  ],
+  "muda": {},
+  "novos": [],
+  "marca": "Givova",
+  "fonte": "Marca vista na roupa do clube, no Diário de Aveiro de 27 de dezembro de 2026. Cores do equipamento por confirmar"
+ },
+ {
+  "clube": "ID Vieirense",
+  "siglas": [
+   "S2-VIE"
+  ],
+  "muda": {},
+  "novos": [],
+  "marca": "Decathlon",
+  "fonte": "Marca segundo a ficha do zerozero, 2026/27. Cores por confirmar"
+ },
+ {
+  "clube": "SRD Negrais",
+  "siglas": [
+   "F29-NGR"
+  ],
+  "muda": {},
+  "novos": [],
+  "marca": "GURO",
+  "fonte": "Marca segundo a ficha do zerozero. Cores por confirmar"
+ },
+ {
+  "clube": "Porto d'Ave",
+  "siglas": [
+   "FEM-PDA"
+  ],
+  "muda": {},
+  "novos": [],
+  "marca": "Arsmara",
+  "fonte": "Marca segundo a ficha do zerozero. Cores por confirmar"
+ },
+ {
+  "clube": "UD Sampedrense",
+  "siglas": [
+   "F29-SAM"
+  ],
+  "muda": {},
+  "novos": [],
+  "marca": "Macron",
+  "fonte": "Marca segundo a ficha do zerozero"
  }
 ]

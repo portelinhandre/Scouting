@@ -1959,5 +1959,353 @@
   ],
   "marca": "[por confirmar]",
   "equip_nota": "Fotografias e indicações recebidas em dezembro de 2026, dadas como desta época."
+ },
+ {
+  "siglas": [
+   "FEM-CAD",
+   "F29-CAD"
+  ],
+  "equipamentos": [
+   {
+    "tipo": "Usado em jogo",
+    "desc": "Bege-dourado com faixa grená no peito, gola grená, calção e meias grená",
+    "camisola": {
+     "base": "#e3cc83",
+     "manga": "#e3cc83",
+     "gola": "#8a1538",
+     "barra": "#8a1538"
+    },
+    "calcao": "#8a1538",
+    "meias": "#8a1538"
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Azul-claro",
+    "camisola": {
+     "base": "#1f9ad6",
+     "manga": "#1f9ad6",
+     "gola": "#1f9ad6"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "[por confirmar]",
+  "equip_nota": "Fotografia do jogo com o Turquel, em dezembro de 2026 (Diário de Coimbra). Falta confirmar qual é o principal."
+ },
+ {
+  "siglas": [
+   "NAC-JUV"
+  ],
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Listas azuis e brancas, gola branca, mangas azuis",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#1f4fb0",
+     "gola": "#ffffff",
+     "riscas": "#1f4fb0"
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Branco com remates azuis",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#1f4fb0"
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Usado em jogo",
+    "desc": "Azul",
+    "camisola": {
+     "base": "#1f4fb0",
+     "manga": "#1f4fb0",
+     "gola": "#ffffff"
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Amarelo com remates azuis",
+    "camisola": {
+     "base": "#f5d21b",
+     "manga": "#f5d21b",
+     "gola": "#1f4fb0"
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Guarda-redes 2",
+    "desc": "Rosa",
+    "camisola": {
+     "base": "#f0559b",
+     "manga": "#f0559b",
+     "gola": "#f0559b"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "Select",
+  "equip_nota": "Loja oficial do clube, 2026/27, e fotografias de imprensa regional de outubro a dezembro de 2026."
+ },
+ {
+  "siglas": [
+   "S27-DES",
+   "S2-DES"
+  ],
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Riscas verticais vermelhas e pretas, gola preta e branca, calção preto",
+    "camisola": {
+     "base": "#d9202b",
+     "manga": "#d9202b",
+     "gola": "#17181b",
+     "riscas": "#17181b"
+    },
+    "calcao": "#17181b",
+    "meias": null
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Branco com gola e punhos pretos, calção branco, meias vermelhas",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#17181b"
+    },
+    "calcao": "#ffffff",
+    "meias": "#d9202b"
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Amarelo, calção azul-claro",
+    "camisola": {
+     "base": "#f5d21b",
+     "manga": "#f5d21b",
+     "gola": "#f5d21b"
+    },
+    "calcao": "#79b4dc",
+    "meias": null
+   }
+  ],
+  "marca": "Select",
+  "equip_nota": "Loja oficial do clube, com os artigos de 2026, e fotografias de jogo de 2026/27."
+ },
+ {
+  "siglas": [
+   "FEM-VPI"
+  ],
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Amarelo com gola e remates azuis",
+    "camisola": {
+     "base": "#f5d21b",
+     "manga": "#f5d21b",
+     "gola": "#1d4fa8"
+    },
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Bordô",
+    "camisola": {
+     "base": "#7a1a1c",
+     "manga": "#7a1a1c",
+     "gola": "#7a1a1c"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "Select",
+  "equip_nota": "Por confirmar para 2026/27: loja oficial do clube, equipamento masculino posto à venda em julho de 2025."
+ },
+ {
+  "siglas": [
+   "S29-STM",
+   "S27-SMA"
+  ],
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Todo vermelho",
+    "camisola": {
+     "base": "#d9202b",
+     "manga": "#d9202b",
+     "gola": "#d9202b"
+    },
+    "calcao": "#d9202b",
+    "meias": "#d9202b"
+   }
+  ],
+  "marca": "[por confirmar]",
+  "equip_nota": "Por confirmar para 2026/27: cores habituais do clube segundo a Wikipédia, sem indicação de época."
+ },
+ {
+  "siglas": [
+   "S29-MNH"
+  ],
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Branco com riscas azuis, calção e meias azuis",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#ffffff",
+     "riscas": "#1f4fb0"
+    },
+    "calcao": "#1f4fb0",
+    "meias": "#1f4fb0"
+   }
+  ],
+  "marca": "[por confirmar]",
+  "equip_nota": "Por confirmar para 2026/27: cores habituais do clube segundo a Wikipédia, sem indicação de época."
+ },
+ {
+  "siglas": [
+   "S29-QUA"
+  ],
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Azul com mangas azul-escuras, calção branco, meias azuis",
+    "camisola": {
+     "base": "#1f4fb0",
+     "manga": "#16264d",
+     "gola": "#ffffff"
+    },
+    "calcao": "#ffffff",
+    "meias": "#1f4fb0"
+   }
+  ],
+  "marca": "[por confirmar]",
+  "equip_nota": "Por confirmar para 2026/27: cores habituais do clube segundo a Wikipédia, sem indicação de época. O azul e o branco também estão na ficha do FutAlgarve."
+ },
+ {
+  "siglas": [
+   "FEM-FUT",
+   "F19-FUT"
+  ],
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Vermelho, calção e meias pretos",
+    "camisola": {
+     "base": "#d9202b",
+     "manga": "#d9202b",
+     "gola": "#d9202b"
+    },
+    "calcao": "#17181b",
+    "meias": "#17181b"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Preto, calção e meias vermelhos",
+    "camisola": {
+     "base": "#17181b",
+     "manga": "#17181b",
+     "gola": "#17181b"
+    },
+    "calcao": "#d9202b",
+    "meias": "#d9202b"
+   }
+  ],
+  "marca": "Puma",
+  "equip_nota": "Por confirmar para 2026/27: cores habituais do clube segundo a Wikipédia, sem indicação de época."
+ },
+ {
+  "siglas": [
+   "FEM-ESP"
+  ],
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Vermelho, calção vermelho, meias brancas",
+    "camisola": {
+     "base": "#d9202b",
+     "manga": "#d9202b",
+     "gola": "#d9202b"
+    },
+    "calcao": "#d9202b",
+    "meias": "#ffffff"
+   }
+  ],
+  "marca": "[por confirmar]",
+  "equip_nota": "Por confirmar para 2026/27: desenho segundo a Wikipédia, sem indicação de época. O clube indica vermelho e branco no Instagram, em 2026/27."
+ },
+ {
+  "siglas": [
+   "S27-MAE"
+  ],
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Vermelho, calção azul",
+    "camisola": {
+     "base": "#d9202b",
+     "manga": "#d9202b",
+     "gola": "#d9202b"
+    },
+    "calcao": "#1f4fb0",
+    "meias": null
+   }
+  ],
+  "marca": "Mercury",
+  "equip_nota": "Por confirmar para 2026/27: cores habituais do clube segundo a Wikipédia, sem indicação de época."
+ },
+ {
+  "siglas": [
+   "F29-BEJ"
+  ],
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Vermelho com gola e punhos pretos, calção preto, meias pretas com canhão vermelho",
+    "camisola": {
+     "base": "#d9202b",
+     "manga": "#d9202b",
+     "gola": "#17181b"
+    },
+    "calcao": "#17181b",
+    "meias": "#17181b"
+   }
+  ],
+  "marca": "Givova",
+  "equip_nota": "Por confirmar para 2026/27: equipamento tradicional descrito no site do clube. Marca segundo a ficha do zerozero."
+ },
+ {
+  "siglas": [
+   "S27-MRZ",
+   "S2-MRZ"
+  ],
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Preto",
+    "camisola": {
+     "base": "#17181b",
+     "manga": "#17181b",
+     "gola": "#17181b"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "Hummel",
+  "equip_nota": "Por confirmar para 2026/27: o site do clube diz que veste de negro. Marca segundo a ficha do zerozero."
  }
 ]
