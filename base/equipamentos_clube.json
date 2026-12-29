@@ -2677,5 +2677,49 @@
   ],
   "marca": "[por confirmar]",
   "equip_nota": "Fotografias e indicações recebidas em dezembro de 2026, dadas como desta época."
+ },
+ {
+  "siglas": [
+   "F29-FIN"
+  ],
+  "equipamentos": [
+   {
+    "tipo": "Usado em jogo",
+    "desc": "Amarelo com mangas azuis, calção azul, meias amarelas",
+    "camisola": {
+     "base": "#f2c71d",
+     "manga": "#1f50c4",
+     "gola": "#1f50c4"
+    },
+    "calcao": "#1f50c4",
+    "meias": "#f2c71d"
+   },
+   {
+    "tipo": "Usado em jogo",
+    "desc": "Azul com faixas brancas no peito e nos ombros, calção amarelo, meias azuis",
+    "camisola": {
+     "base": "#1f50c4",
+     "manga": "#1f50c4",
+     "gola": "#1f50c4",
+     "peito": "#f6f6f8",
+     "ombro": "#f6f6f8"
+    },
+    "calcao": "#f2c71d",
+    "meias": "#1f50c4"
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Preto com padrão cinzento; calção e meias por ver",
+    "camisola": {
+     "base": "#1b1c21",
+     "manga": "#1b1c21",
+     "gola": "#1b1c21"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "[por confirmar]",
+  "equip_nota": "Fotografias recebidas em dezembro de 2026, dadas como desta época. Falta confirmar qual é o principal."
  }
 ]
