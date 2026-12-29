@@ -106,3 +106,4 @@
 .nml a{display:block;text-decoration:none;padding:13px 4px;border-bottom:1px solid var(--line)}.nml a:hover{background:var(--alt)}.nml b{display:block;font:600 20px/1.25 Oswald,sans-serif}
 .nmj{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px) 24px}dl.nmj{display:flex;flex-wrap:wrap;gap:12px 40px}.nmj dt{font-size:14px;opacity:.8}.nmj dd{margin:0;font-weight:600}
 .nmt{margin:18px 0}
+.nmk{margin-top:36px;border-top:1px solid var(--line);padding-top:6px}.nmk summary{min-height:48px;display:flex;align-items:center;cursor:pointer;font-weight:600;text-decoration:underline;text-underline-offset:3px}.nmk ol{padding-left:22px}.nmk li{margin:8px 0}.nmk form{display:grid;gap:10px;max-width:460px;margin:18px 0}.nmk input{height:48px;padding:0 14px;font:16px "Public Sans",sans-serif;border:1px solid var(--mut);border-radius:6px;background:var(--bg);color:var(--ink);min-width:0}.nmk label{font-weight:600}
