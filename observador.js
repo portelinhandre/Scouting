@@ -95,6 +95,8 @@ function juntaLinhas(){const L=$('lin').value.split('\n').filter(x=>x.trim()),ma
  preso=mau.map(x=>x[0]).join('\n');msgE=(n?`<p>${n===1?'Juntei 1 registo':`Juntei ${n} registos`}.</p>`:'')+mau.map(([t,e])=>`<p class="erro">${es(t.trim().slice(0,40))}: ${es(e)}.</p>`).join('');muda('lin')}
 function mudaTipo(x,c){if(c==='ASP'){x.cap=x.q==='A'?'TEC':'AST';x.k=x.d==='c'?0:1;x.n=x.e=x.o=x.r=''}else{if(O.asp(x))x.k=1;x.cap='';x.o=x.r='';if(c==='FJ'&&x.q==='A')x.q='AA1'}x.c=c}
 
+/* Página anterior. Sem anterior (caderno aberto diretamente), sobe um nível: do jogo para a lista, da lista para a plataforma. */
+$('volta').addEventListener('click',e=>{if(history.length>1){e.preventDefault();history.back()}else if(location.hash.length>1){e.preventDefault();location.replace('#')}});
 M.addEventListener('submit',e=>{e.preventDefault();const f=e.target;
  if(f.id==='flin')juntaLinhas();
  else if(f.id==='fnovo'){J=lerForm(f,O.novoJogo({id:novoId(),jornada:novoD.jornada||''}));if(guarda()){pede();location.hash=`#j/${J.id}/folha`}}
