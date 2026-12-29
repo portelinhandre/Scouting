@@ -373,7 +373,7 @@ A plataforma é para árbitros prepararem jogos. Escreve sempre com neutralidade
 - **Plano de jogo:** `FAZ` (arbitragem, horário, previsão) aparece primeiro; as outras páginas ficam em pequeno e abrem com `data-ver`. A ordem no PDF e no PowerPoint é sempre a de `PG`.
 - **Sem equipamento:** se nenhuma camisola for conhecida, `topo` mostra só o aviso "Equipamentos por confirmar".
 - **Página da prova no telemóvel:** `fecha()` recolhe também os marcadores (`s-mm`) e as regras (`s-rg`), nas provas e nas fases seguintes.
-- **Equipamentos na página da equipa:** só no topo (já não há secção `eq`); a descrição, a marca e a fonte (`equip_nota`) abrem em `dK`. Acima de 1000 px, o próximo jogo aparece por baixo das camisolas (`resumo(t,e,1)`).
+- **Equipamentos na página da equipa:** só no topo (já não há secção `eq`); a descrição e a fonte (`equip_nota`) abrem em `dK`. Acima de 1000 px, o próximo jogo aparece por baixo das camisolas (`resumo(t,e,1)`).
 
 ## Equipamentos confirmados por clube (28/12/2026)
 - `base/equipamentos_clube.json`: equipamentos enviados pelo dono da plataforma, um registo por clube com todas as `siglas`. Vale mais do que os outros ficheiros de equipamentos: não o substituas por fotografias da imprensa; só completa o que lá estiver a `null`.

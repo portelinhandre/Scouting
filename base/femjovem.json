@@ -2242,6 +2242,20 @@
       "Mariana Manolito",
       "Técnica de SBV-DAE"
      ]
+    ],
+    "TOR": [
+     [
+      "João Amorim",
+      "Treinador (por confirmar)"
+     ],
+     [
+      "João Paulo Silvestre",
+      "Treinador-adjunto (por confirmar)"
+     ],
+     [
+      "André Gomes",
+      "Treinador-adjunto (por confirmar)"
+     ]
     ]
    }
   },
@@ -3266,7 +3280,24 @@
    "zona": "A linha separa as duas equipas apuradas para a 2.ª fase das que seguem para a Taça Nacional.",
    "aviso": "Os 36 resultados estão homologados pela FPF (comunicado oficial n.º 342).",
    "notas": {},
-   "tecnica": {}
+   "tecnica": {
+    "RIO": [
+     [
+      "Hugo Nunes",
+      "Treinador (por confirmar)"
+     ]
+    ],
+    "LXS": [
+     [
+      "João Dias",
+      "Treinador (por confirmar)"
+     ],
+     [
+      "Inês Neves",
+      "Treinadora-adjunta (por confirmar)"
+     ]
+    ]
+   }
   },
   {
    "id": "f29c",

@@ -2,7 +2,7 @@
 Corre no fim de tudo (campos.py chama-o) e vale mais do que os outros ficheiros de equipamentos. As equipas com "kit" já copiam de outra.
 Depois entra base/equipamentos_pesquisa.json, que só completa: muda o tipo de um equipamento já existente (muda) e acrescenta os que faltam (novos). pecas junta calção e meias a um equipamento já existente (chave = descrição).
 Nunca apaga um equipamento que já tenha descrição.'''
-import json,os
+import json,os,re
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 def completa(e,x):
     L=e.get('equipamentos') or []
@@ -30,6 +30,13 @@ def meias(e):
     a='Meias sem confirmação ficam da cor do calção.'
     if n and a not in (e.get('equip_nota') or ''):e['equip_nota']=((e.get('equip_nota') or '')+' '+a).strip()
     return n
+def sem_marca(e):
+    '''Regra do dono (29/12/2026): a marca não interessa. Sai dos dados e das notas; os ficheiros de base podem tê-la, a plataforma não.'''
+    e.pop('marca',None);n=e.get('equip_nota')
+    if not n:return
+    n=n.replace('Calção, meias e marca:','Calção e meias:').replace('Guarda-redes e marca:','Guarda-redes:').replace('loja oficial da marca','loja oficial')
+    n=re.sub(r'(Completado com: )?Marca\b[^.]*\.( |$)','',n).strip()
+    e['equip_nota']='' if n in('Cores por confirmar.','Cores do equipamento por confirmar.') else n
 def aplica():
     C=json.load(open(os.path.join(R,'base/equipamentos_clube.json'),encoding='utf-8'));Q={}
     for c in C:
@@ -45,7 +52,7 @@ def aplica():
                 if t in Q and not e.get('kit'):
                     n.add(t);e.update({k:Q[t][k] for k in('equipamentos','marca','equip_nota')})
                 if t in X and not e.get('kit'):completa(e,X[t])
-                m+=meias(e)
+                m+=meias(e);sem_marca(e)
         i=1 if '\n ' in a[:200] else None
         open(p,'w',encoding='utf-8').write(json.dumps(d,ensure_ascii=False,indent=i,separators=None if i else (',',':'))+('\n' if a.endswith('\n') else ''))
     print(m,'equipamentos com meias da cor do calção');print(len(C),'clubes com equipamento confirmado,',len(n),'equipas; sem prova:',sorted(set(Q)-n))
