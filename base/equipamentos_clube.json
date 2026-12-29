@@ -2684,7 +2684,7 @@
   ],
   "equipamentos": [
    {
-    "tipo": "Usado em jogo",
+    "tipo": "Principal",
     "desc": "Amarelo com mangas azuis, calção azul, meias amarelas",
     "camisola": {
      "base": "#f2c71d",
@@ -2695,7 +2695,7 @@
     "meias": "#f2c71d"
    },
    {
-    "tipo": "Usado em jogo",
+    "tipo": "Alternativo",
     "desc": "Azul com faixas brancas no peito e nos ombros, calção amarelo, meias azuis",
     "camisola": {
      "base": "#1f50c4",
@@ -2709,17 +2709,17 @@
    },
    {
     "tipo": "Guarda-redes",
-    "desc": "Preto com padrão cinzento; calção e meias por ver",
+    "desc": "Todo preto, com padrão cinzento na camisola",
     "camisola": {
      "base": "#1b1c21",
      "manga": "#1b1c21",
      "gola": "#1b1c21"
     },
-    "calcao": null,
-    "meias": null
+    "calcao": "#1b1c21",
+    "meias": "#1b1c21"
    }
   ],
   "marca": "[por confirmar]",
-  "equip_nota": "Fotografias recebidas em dezembro de 2026, dadas como desta época. Falta confirmar qual é o principal."
+  "equip_nota": "Fotografias e indicações recebidas em dezembro de 2026, dadas como desta época."
  }
 ]
