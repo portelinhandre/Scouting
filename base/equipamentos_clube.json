@@ -2516,15 +2516,31 @@
   ],
   "equipamentos": [
    {
-    "tipo": "Principal",
-    "desc": "Amarelo e azul; falta o desenho",
-    "camisola": null,
-    "calcao": null,
-    "meias": null
+    "tipo": "Usado em jogo",
+    "desc": "Branco a passar a azul-marinho em baixo, com remates amarelos nas mangas, calção e meias azul-marinho",
+    "camisola": {
+     "base": "#f6f6f8",
+     "manga": "#f6f6f8",
+     "gola": "#1b2a55",
+     "degrade": "#1b2a55"
+    },
+    "calcao": "#1b2a55",
+    "meias": "#1b2a55"
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Preto com padrão cinzento, calção preto, meias amarelas",
+    "camisola": {
+     "base": "#17181b",
+     "manga": "#17181b",
+     "gola": "#17181b"
+    },
+    "calcao": "#17181b",
+    "meias": "#f0c21c"
    }
   ],
-  "marca": "Lacatoni",
-  "equip_nota": "Por confirmar para 2026/27: cores do clube segundo o Futebol 365, sem indicação de época. Marca de 2025/26, segundo a ficha do ogol."
+  "marca": "[por confirmar]",
+  "equip_nota": "Fotografias do jogo em casa da equipa sénior masculina com o 1.º de Maio, em dezembro de 2026 (site do CD 1.º de Maio). Falta confirmar qual é o principal."
  },
  {
   "siglas": [
@@ -2557,5 +2573,25 @@
   ],
   "marca": "Adidas",
   "equip_nota": "Por confirmar para 2026/27: cores do Atlético Clube Caminha no Futebol 365. O jornal Caminha 2000 escreveu que o Ilustre Caminha joga com essas cores. Marca segundo a ficha do ogol."
+ },
+ {
+  "siglas": [
+   "FEM-LRO"
+  ],
+  "equipamentos": [
+   {
+    "tipo": "Usado em jogo",
+    "desc": "Preto com gola vermelha e lista fina branca e vermelha no peito, calção verde-escuro, meias brancas",
+    "camisola": {
+     "base": "#1c1d25",
+     "manga": "#1c1d25",
+     "gola": "#c8202c"
+    },
+    "calcao": "#14503f",
+    "meias": "#f6f6f8"
+   }
+  ],
+  "marca": "[por confirmar]",
+  "equip_nota": "Fotografia do jogo em casa com o São Martinho, na Taça de Portugal, em outubro de 2026 (Discurso Directo). Falta confirmar qual é o principal."
  }
 ]

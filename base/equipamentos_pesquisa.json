@@ -1780,16 +1780,6 @@
   "fonte": "fotografias de jogo em amorafcsad.pt, 2026/27"
  },
  {
-  "clube": "CD Loureiro",
-  "siglas": [
-   "FEM-LRO"
-  ],
-  "muda": {},
-  "novos": [],
-  "marca": "Givova",
-  "fonte": "Marca vista na roupa do clube, no Diário de Aveiro de 27 de dezembro de 2026. Cores do equipamento por confirmar"
- },
- {
   "clube": "UD Sampedrense",
   "siglas": [
    "F29-SAM"
@@ -1878,5 +1868,27 @@
   "novos": [],
   "marca": "GURO",
   "fonte": "Marca segundo a ficha do ogol, sem data. Cores por confirmar"
+ },
+ {
+  "clube": "ADC Lobão",
+  "siglas": [
+   "FEM-LOB"
+  ],
+  "muda": {},
+  "novos": [
+   {
+    "tipo": "Alternativo",
+    "desc": "Branco com remates azul-claros, calção branco, meias brancas",
+    "camisola": {
+     "base": "#f6f6f8",
+     "manga": "#f6f6f8",
+     "gola": "#7cc4ea"
+    },
+    "calcao": "#f6f6f8",
+    "meias": "#f6f6f8"
+   }
+  ],
+  "marca": null,
+  "fonte": "fotografia do jogo com o FC Arouca, na Taça de Portugal, em outubro de 2026 (Discurso Directo)"
  }
 ]
