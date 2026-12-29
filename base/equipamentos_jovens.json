@@ -1789,15 +1789,28 @@
   "ODI": {
    "equipamentos": [
     {
-     "tipo": "Principal",
-     "desc": "Vermelho e preto; falta o desenho",
-     "camisola": null,
-     "calcao": null,
-     "meias": null
+     "tipo": "Usado em jogo",
+     "desc": "Azul com listas verticais pretas, calção e meias pretos",
+     "camisola": {
+      "base": "#1f45dc",
+      "manga": "#1f45dc",
+      "gola": "#1f45dc",
+      "centro": [
+       "#1f45dc",
+       "#17181b",
+       "#1f45dc",
+       "#17181b",
+       "#1f45dc",
+       "#17181b",
+       "#1f45dc"
+      ]
+     },
+     "calcao": "#17181b",
+     "meias": "#17181b"
     }
    ],
    "marca": "[por confirmar]",
-   "equip_nota": "Por confirmar para 2026/27: o FutAlgarve indica vermelho e preto; o Futebol 365 indica azul e preto, sem época."
+   "equip_nota": "Fotografia do jogo da equipa sénior em casa do Portimonense, em 24 de outubro de 2026. Falta confirmar qual é o principal."
   },
   "TBE": {
    "equipamentos": [
