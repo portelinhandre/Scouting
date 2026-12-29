@@ -39,7 +39,6 @@
    ],
    [
     "FEM-PAC",
-    "F29-PAC",
     "S29-PAC",
     "S17-PAC",
     "S15-PAC"
@@ -4205,7 +4204,31 @@
    "Campo n.º 2 do Real SC",
    "Queluz",
    null
+  ],
+  [
+   "F29-ALF",
+   "Parque Desportivo de Alfena",
+   "Alfena",
+   null
+  ],
+  [
+   "F29-TER",
+   "Complexo Desportivo de Termas de São Vicente",
+   "Termas de São Vicente",
+   null
+  ],
+  [
+   "S2-CEL",
+   "Academia da AF Guarda",
+   "Celorico da Beira",
+   null
+  ],
+  [
+   "F29-PAC",
+   "Campo de treinos n.º 1 do FC Paços de Ferreira",
+   "Paços de Ferreira",
+   "sintético"
   ]
  ],
- "fonte_vistos": "Campo onde a equipa jogou em casa esta época, visto num só jogo: leoesdeportosalvo.pt/competicao/ e pressnet.pt (Penafiel, 20/12/2026)."
+ "fonte_vistos": "Campo onde a equipa jogou em casa esta época, visto num só jogo: leoesdeportosalvo.pt/competicao/ e pressnet.pt (Penafiel, 20/12/2026); circulares de marcação de jogos da AF Porto 2026/27 (Alfenense, Termas de São Vicente, Paços de Ferreira); imprensa da Guarda, 22/09/2026 (Celoricense)."
 }
