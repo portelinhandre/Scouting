@@ -412,3 +412,4 @@ A plataforma é para árbitros prepararem jogos. Escreve sempre com neutralidade
 - "Imprimir folha do observador" só existe dentro do caderno ("Observar este jogo"), não na página do jogo.
 - Flickr: o robots.txt proíbe o acesso automático. Não abrir álbuns, mesmo os incorporados nos sites dos clubes.
 - As crónicas dos seniores masculinos nos jornais diários (diarioleiria.pt e semelhantes) trazem fotografias que servem para os outros escalões do clube.
+- Regra do dono (29/12/2026): um clube de que já se sabem as cores não conta como falta, mesmo sem o desenho da camisola.
