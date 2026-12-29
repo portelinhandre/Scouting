@@ -1472,15 +1472,15 @@
    },
    {
     "tipo": "Guarda-redes 2",
-    "desc": "Camisola branca e cor-de-rosa, com mangas cor-de-rosa; calção e meias por confirmar",
+    "desc": "Camisola branca e cor-de-rosa, com mangas cor-de-rosa, calção e meias cor-de-rosa",
     "camisola": {
      "base": "#f2eef2",
      "manga": "#e8328c",
      "gola": "#e8328c",
      "degrade": "#e8328c"
     },
-    "calcao": null,
-    "meias": null
+    "calcao": "#e8328c",
+    "meias": "#e8328c"
    }
   ],
   "marca": "[por confirmar]",
