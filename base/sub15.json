@@ -2264,11 +2264,15 @@
   "BEL": {
    "l": [
     [
+     "Bernardo Caetano",
+     "Treinador (por confirmar)"
+    ],
+    [
      "Mário Branco",
      "Treinador de guarda-redes"
     ]
    ],
-   "f": "zerozero.pt/equipa/belenenses/7072"
+   "f": "zerozero.pt/equipa/belenenses/7072; treinador: pista de pesquisa sem prova completa da época 2026/27, vista a 29/12/2026"
   },
   "RIO": {
    "l": [
@@ -2299,6 +2303,15 @@
     ]
    ],
    "f": "osetubalense.com (30/09 a 18/11/2026)"
+  },
+  "ANC": {
+   "l": [
+    [
+     "Joaquim Dias",
+     "Treinador (por confirmar)"
+    ]
+   ],
+   "f": "pista de pesquisa sem prova completa da época 2026/27, vista a 29/12/2026"
   }
  },
  "horas": {
