@@ -38,7 +38,7 @@ function calc(j,q,semErro){
  const pos=on.filter(x=>x.d==='c'&&!['CA','OUTR'].includes(x.c)),rel=on.filter(relevante),fj=on.filter(x=>x.c==='FJ'&&x.d==='e'&&!relevante(x)),am=on.filter(x=>x.c==='CA'&&x.d==='e'),ar=on.filter(x=>asp(x)&&x.d==='e');
  const passos=[{lance:null,titulo:'Nota de partida',regra:'Jogo dentro do esperado',v:PARTIDA,opcao:''}];let v=PARTIDA,sit=0;
  const p=(lance,regra,n,titulo)=>{if(n!=null)v=n;passos.push({lance,titulo:titulo||descreve(lance),regra,v:n??null,opcao:!lance||lance.c==='OUTR'||lance.c==='CA'&&lance.d==='c'?'':asp(lance)&&lance.d==='c'?'valorizar':'conta'})};
- pos.forEach((x,i)=>{if(!asp(x))sit++;p(x,`${i+1} ${i?'situações':'situação'} com impacto positivo, ${muito?'duas partes muito difíceis':dificil?'jogo com parte difícil':'jogo normal'}`,!dificil?ate(R.normal,i):muito&&sit>=4?9.5:muito&&sit>=2?9:ate(R.dificil,i))});
+ pos.forEach((x,i)=>{if(!asp(x))sit++;p(x,`${i+1} ${i?'situações':'situação'} com impacto positivo, ${muito?'duas partes muito difíceis':dificil?'jogo com parte difícil':'jogo normal'}${!dificil&&i>=R.normal.length?'. Num jogo normal não passa de '+n2(R.normal.at(-1)):''}`,!dificil?ate(R.normal,i):muito&&sit>=4?9.5:muito&&sit>=2?9:ate(R.dificil,i))});
  if(!semErro){
   fj.forEach(x=>p(x,`Fora de jogo errado: ${CAUSAS[x.r].toLowerCase()}, no máximo ${n2(R.fj[x.r])}`,Math.min(v,R.fj[x.r])));
   const so=q==='A'&&CATS.includes(j.cat)&&T.filter(x=>x.d==='e').length===1&&!ed;
@@ -51,6 +51,8 @@ function calc(j,q,semErro){
  if(ed&&!semErro){const imp=am.length||fj.length;p(null,rel.length?`Com ${rel.length} ${rel.length>1?'erros relevantes':'erro relevante'}`:imp?'Com um erro com impacto':'Sem outros aspetos a considerar',rel.length?ate(R.direito,rel.length-1):imp?7.45:7.5,'Erro de direito')}
  T.filter(x=>on.includes(x)?x.c==='OUTR'||x.c==='CA'&&x.d==='c':1).forEach(x=>p(x,x.k?'Descreve-se no relatório, sem mexer na nota':asp(x)&&x.d==='c'?`Entra em ${CAP[x.cap][1]}. Marca se achares que valoriza a nota`:x.c==='CA'&&x.d==='e'?'Não desce a nota: justifica porquê no relatório':'Excluído por ti',null));
  return{v,passos,relevantes:rel.length,cond:!semErro&&(rel.length||ed)?calc(j,q,true).v:null}}
+/* A dificuldade muda a sugestão deste árbitro? */
+const contaDif=(j,q)=>{const v=d=>calc({...j,dif:d},q).v;return v(j.dif)!==v([0,0])};
 function escolheNota(j,q,v){if(v==null)delete j.nota[q];else j.nota[q]={v,sug:calc(j,q).v}}
 function notaFinal(j,q){const sug=calc(j,q).v,n=j.nota[q];return{v:n?n.v:sug,sug,escolhida:!!n,mudou:!!n&&n.sug!==sug}}
 
@@ -78,5 +80,5 @@ function lerLinha(txt){
   if(/\bpor (exibir|assinalar|mostrar|marcar)|\bnao (exib|assinal|mostr|marc)|omiti|mal anulad|mal invalidad/.test(t))l.o='om';else if(/\bmal (exib|assinal|mostr|marc|validad)/.test(t))l.o='in';
   if(l.c==='FJ')l.r=/golo|isolad/.test(t)?'golo':/falh/.test(t)?'falhou':/ataque/.test(t)?'ataque':''}
  return{lance:l}}
-g.OBS={...g.OBS,ESC,CATS,GRAUS,MOTIVOS,QUEM,COD,CAP,FALHAS,CAUSAS,n2,novoJogo,novoLance,asp,falta,pendente,relevante,falha,nome,minuto,jogador,descreve,ordem,calc,escolheNota,notaFinal,lerLinha};
+g.OBS={...g.OBS,ESC,CATS,GRAUS,MOTIVOS,QUEM,COD,CAP,FALHAS,CAUSAS,n2,novoJogo,novoLance,asp,falta,pendente,relevante,falha,nome,minuto,jogador,descreve,ordem,calc,contaDif,escolheNota,notaFinal,lerLinha};
 })(globalThis);
