@@ -410,3 +410,5 @@ A plataforma é para árbitros prepararem jogos. Escreve sempre com neutralidade
 - Campos do D. João I (o do Banheirense), Colégio Atlântico, EFBO e Estrela de Santo André (Sub-19 feminino): indicados pelo utilizador a 29/12/2026. Os quatro são sintéticos.
 - Página do jogo: "Fazer plano de jogo" e "Observar este jogo" ficam em cima do relvado (`.v-bt`), à vista ao entrar (pedido do utilizador). Não os repetir em baixo.
 - "Imprimir folha do observador" só existe dentro do caderno ("Observar este jogo"), não na página do jogo.
+- Flickr: o robots.txt proíbe o acesso automático. Não abrir álbuns, mesmo os incorporados nos sites dos clubes.
+- As crónicas dos seniores masculinos nos jornais diários (diarioleiria.pt e semelhantes) trazem fotografias que servem para os outros escalões do clube.

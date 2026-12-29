@@ -2421,14 +2421,36 @@
   "equipamentos": [
    {
     "tipo": "Principal",
-    "desc": "Branco e vermelho; falta o desenho",
-    "camisola": null,
-    "calcao": null,
-    "meias": null
+    "desc": "Branco com listas verticais largas, azul e vermelha, uma manga vermelha e outra azul, calção e meias vermelhos",
+    "camisola": {
+     "base": "#f6f6f8",
+     "manga": "#d8232f",
+     "gola": "#f6f6f8",
+     "centro": [
+      "#2457c5",
+      "#2457c5",
+      "#f6f6f8",
+      "#d8232f",
+      "#d8232f"
+     ]
+    },
+    "calcao": "#d8232f",
+    "meias": "#d8232f"
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Cinzento-claro, calção e meias cinzento-claros",
+    "camisola": {
+     "base": "#c3c4c8",
+     "manga": "#c3c4c8",
+     "gola": "#c3c4c8"
+    },
+    "calcao": "#c3c4c8",
+    "meias": "#c3c4c8"
    }
   ],
-  "marca": "Decathlon",
-  "equip_nota": "Por confirmar para 2026/27: cores do clube segundo o Futebol 365, sem indicação de época. Marca segundo a ficha do zerozero."
+  "marca": "[por confirmar]",
+  "equip_nota": "Fotografias da equipa sénior nos jogos em casa com o Ginásio de Alcobaça e o Marinhense, em dezembro de 2026 (Diário de Leiria). A ilustração mostra as duas mangas da mesma cor."
  },
  {
   "siglas": [
