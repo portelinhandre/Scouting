@@ -2307,5 +2307,255 @@
   ],
   "marca": "Hummel",
   "equip_nota": "Por confirmar para 2026/27: o site do clube diz que veste de negro. Marca segundo a ficha do zerozero."
+ },
+ {
+  "siglas": [
+   "FEM-ILH",
+   "F29-ILH"
+  ],
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Grená com pormenores pretos, calção preto e meias grená",
+    "camisola": {
+     "base": "#7a1a2c",
+     "manga": "#7a1a2c",
+     "gola": "#17181b"
+    },
+    "calcao": "#17181b",
+    "meias": "#7a1a2c"
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Verde-lima",
+    "camisola": {
+     "base": "#8fd43a",
+     "manga": "#8fd43a",
+     "gola": "#8fd43a"
+    },
+    "calcao": "#8fd43a",
+    "meias": "#8fd43a"
+   }
+  ],
+  "marca": "Joma",
+  "equip_nota": "Por confirmar para 2026/27: fotografia da equipa feminina da época 2025/26 (Matinados)."
+ },
+ {
+  "siglas": [
+   "F29-VID"
+  ],
+  "equipamentos": [
+   {
+    "tipo": "Usado em jogo",
+    "desc": "Cinzento-escuro com remates vermelhos, calção e meias pretos",
+    "camisola": {
+     "base": "#3f3d45",
+     "manga": "#3f3d45",
+     "gola": "#c8202c"
+    },
+    "calcao": "#17181b",
+    "meias": "#17181b"
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Azul-claro",
+    "camisola": {
+     "base": "#35b6e0",
+     "manga": "#35b6e0",
+     "gola": "#35b6e0"
+    },
+    "calcao": "#35b6e0",
+    "meias": "#35b6e0"
+   },
+   {
+    "tipo": "Guarda-redes 2",
+    "desc": "Amarelo",
+    "camisola": {
+     "base": "#f0d21c",
+     "manga": "#f0d21c",
+     "gola": "#f0d21c"
+    },
+    "calcao": "#f0d21c",
+    "meias": "#f0d21c"
+   }
+  ],
+  "marca": "[por confirmar]",
+  "equip_nota": "Por confirmar para 2026/27: fotografia da equipa feminina no Diário de Leiria, a 30 de agosto de 2026. Não indica se é o equipamento principal."
+ },
+ {
+  "siglas": [
+   "S2-MTF"
+  ],
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Vermelho e branco; falta o desenho",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "Joma",
+  "equip_nota": "Por confirmar para 2026/27: cores do clube segundo o Futebol 365, sem indicação de época. O Município de Monforte indica as mesmas cores (maio de 2026). Marca segundo a ficha do ogol."
+ },
+ {
+  "siglas": [
+   "FEM-FRR"
+  ],
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Vermelho e branco; falta o desenho",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "AFD Sportware",
+  "equip_nota": "Por confirmar para 2026/27: cores do clube segundo o Futebol 365, sem indicação de época. Marca segundo a ficha do ogol."
+ },
+ {
+  "siglas": [
+   "S2-VIE"
+  ],
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Branco e vermelho; falta o desenho",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "Decathlon",
+  "equip_nota": "Por confirmar para 2026/27: cores do clube segundo o Futebol 365, sem indicação de época. Marca segundo a ficha do zerozero."
+ },
+ {
+  "siglas": [
+   "S27-CAR"
+  ],
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Vermelho e branco; falta o desenho",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "[por confirmar]",
+  "equip_nota": "Por confirmar para 2026/27: cores do clube segundo o Futebol 365, sem indicação de época."
+ },
+ {
+  "siglas": [
+   "FEM-CUC"
+  ],
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Verde e vermelho; falta o desenho",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "Caracal",
+  "equip_nota": "Por confirmar para 2026/27: cores do clube segundo o Futebol 365, sem indicação de época. Marca segundo a ficha do ogol."
+ },
+ {
+  "siglas": [
+   "FEM-PDA"
+  ],
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Preto e branco; falta o desenho",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "Arsmara",
+  "equip_nota": "Por confirmar para 2026/27: cores do clube segundo o Futebol 365, sem indicação de época. Marca segundo a ficha do zerozero."
+ },
+ {
+  "siglas": [
+   "F29-NGR"
+  ],
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Azul e branco; falta o desenho",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "GURO",
+  "equip_nota": "Por confirmar para 2026/27: cores do clube segundo o Futebol 365, sem indicação de época. Marca segundo a ficha do zerozero."
+ },
+ {
+  "siglas": [
+   "F29-ESA"
+  ],
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Amarelo e azul; falta o desenho",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "[por confirmar]",
+  "equip_nota": "Por confirmar para 2026/27: cores do clube segundo o Futebol 365, sem indicação de época."
+ },
+ {
+  "siglas": [
+   "F29-XAV"
+  ],
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Amarelo e azul; falta o desenho",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "Lacatoni",
+  "equip_nota": "Por confirmar para 2026/27: cores do clube segundo o Futebol 365, sem indicação de época. Marca de 2025/26, segundo a ficha do ogol."
+ },
+ {
+  "siglas": [
+   "F29-BVA"
+  ],
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Roxo e cor de laranja; falta o desenho",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "[por confirmar]",
+  "equip_nota": "Por confirmar para 2026/27: cores do equipamento segundo o blogue Clubes de Castelo Branco, de 2018."
+ },
+ {
+  "siglas": [
+   "FEM-ICA"
+  ],
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Amarelo e preto; falta o desenho",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "Adidas",
+  "equip_nota": "Por confirmar para 2026/27: cores do Atlético Clube Caminha no Futebol 365. O jornal Caminha 2000 escreveu que o Ilustre Caminha joga com essas cores. Marca segundo a ficha do ogol."
  }
 ]

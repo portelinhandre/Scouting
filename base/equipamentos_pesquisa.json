@@ -1790,36 +1790,6 @@
   "fonte": "Marca vista na roupa do clube, no Diário de Aveiro de 27 de dezembro de 2026. Cores do equipamento por confirmar"
  },
  {
-  "clube": "ID Vieirense",
-  "siglas": [
-   "S2-VIE"
-  ],
-  "muda": {},
-  "novos": [],
-  "marca": "Decathlon",
-  "fonte": "Marca segundo a ficha do zerozero, 2026/27. Cores por confirmar"
- },
- {
-  "clube": "SRD Negrais",
-  "siglas": [
-   "F29-NGR"
-  ],
-  "muda": {},
-  "novos": [],
-  "marca": "GURO",
-  "fonte": "Marca segundo a ficha do zerozero. Cores por confirmar"
- },
- {
-  "clube": "Porto d'Ave",
-  "siglas": [
-   "FEM-PDA"
-  ],
-  "muda": {},
-  "novos": [],
-  "marca": "Arsmara",
-  "fonte": "Marca segundo a ficha do zerozero. Cores por confirmar"
- },
- {
   "clube": "UD Sampedrense",
   "siglas": [
    "F29-SAM"
@@ -1828,5 +1798,85 @@
   "novos": [],
   "marca": "Macron",
   "fonte": "Marca segundo a ficha do zerozero"
+ },
+ {
+  "clube": "UD Turquel",
+  "siglas": [
+   "FEM-TUR"
+  ],
+  "muda": {},
+  "novos": [],
+  "marca": "Givova",
+  "fonte": "Marca segundo a ficha do ogol, sem data. Cores por confirmar"
+ },
+ {
+  "clube": "FC Tadim",
+  "siglas": [
+   "FEM-TAD"
+  ],
+  "muda": {},
+  "novos": [],
+  "marca": "Juvan",
+  "fonte": "Marca segundo a ficha do ogol, sem data. Cores por confirmar"
+ },
+ {
+  "clube": "EF Fintas",
+  "siglas": [
+   "F29-FIN"
+  ],
+  "muda": {},
+  "novos": [],
+  "marca": "Zemasport",
+  "fonte": "Marca segundo a ficha do ogol, sem data. Cores por confirmar"
+ },
+ {
+  "clube": "Arsenal de Crespos",
+  "siglas": [
+   "FEM-CRE"
+  ],
+  "muda": {},
+  "novos": [],
+  "marca": "Lacatoni",
+  "fonte": "Marca segundo a ficha do ogol, sem data. Cores por confirmar"
+ },
+ {
+  "clube": "Regadinhas de Freiriz",
+  "siglas": [
+   "FEM-FRZ"
+  ],
+  "muda": {},
+  "novos": [],
+  "marca": "Lacatoni",
+  "fonte": "Marca segundo a ficha do ogol, sem data. Cores por confirmar"
+ },
+ {
+  "clube": "EF Os Belenenses Oeiras",
+  "siglas": [
+   "S2-EFB"
+  ],
+  "muda": {},
+  "novos": [],
+  "marca": "Joma",
+  "fonte": "Marca segundo a ficha do ogol, sem data. Cores por confirmar"
+ },
+ {
+  "clube": "Diogo Cão",
+  "siglas": [
+   "S27-DIO"
+  ],
+  "muda": {},
+  "novos": [],
+  "marca": "Macron",
+  "fonte": "Marca segundo a ficha do ogol, sem data. Cores por confirmar"
+ },
+ {
+  "clube": "FC São Pedro",
+  "siglas": [
+   "FEM-SPE"
+  ],
+  "muda": {},
+  "novos": [],
+  "marca": "GURO",
+  "fonte": "Marca segundo a ficha do ogol, sem data. Cores por confirmar"
  }
 ]
