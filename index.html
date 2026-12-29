@@ -153,7 +153,7 @@ dialog label{display:block;font-weight:600;margin:14px 0 6px}dialog select{width
 <div class="fo"><button type="button" data-f="pdf"><b>PDF</b>Para ler, imprimir ou enviar.</button><button type="button" data-f="pptx"><b>PowerPoint</b>Para apresentar e editar.</button></div>
 <p id="dlm" role="status"></p></dialog>
 <script src="visual.js?v=57cf0f82"></script>
-<script src="exportar.js?v=22a5dc35"></script>
+<script src="exportar.js?v=9ddce069"></script>
 <script src="plano.js?v=79ced1af"></script>
 <script src="nomeacoes.js?v=061fbee4"></script>
 <script>{
@@ -401,7 +401,7 @@ function equipa15(t){
  +sec('re','Resultados jogo a jogo',`${epoca(e)}${lista(e)}<p class="mut" style="margin-top:14px">Do mais recente para o mais antigo, com os golos da equipa primeiro.${D.nac?'':` ${D.final?`Marcadores conhecidos: ${e.res.filter(x=>x.golos).length} de ${r.j}. ${e.res.some(x=>x.ded)?`Saíram das contas da tabela: ${e.res.filter(x=>x.ded).map(x=>'J'+x.j).join(', ')}. `:''}${e.res.some(x=>!x.golos)?'Nos outros jogos, o desfecho sai das contas da tabela. ':''}`:D.inc?'Só entram os jogos que se conhecem; faltam jogos na lista. ':`Conhecem-se ${e.conhecidos} de ${e.res.length} resultados. `}${D.final?'Algumas datas são as da jornada; o jogo pode ter mudado de dia.':D.jovem||D.escalao==='Sub-23'?'As datas são as dos jogos; alguns foram jogados fora da jornada.':D.fim?'As datas são as da jornada; alguns jogos podem ter mudado de dia.':'Nos jogos por confirmar, a data é a de referência da jornada.'}`}</p>`)
  +(e.f3?f3e(t,e):'')
  +(e.plantel?pls(e)+(e.marcadores?sec('mm',D.nac?'Marcadores':'Marcadores da primeira fase',mks(e)):''):'')
- +sec('te','Equipa técnica',e.tecnica.length?`${e.tecnica.some(x=>/^Treinadora?$/.test(x.funcao))?'':'<p>Treinador principal por confirmar.</p>'}<div class="js">${e.tecnica.map(x=>`<div style="padding:12px 0;border-bottom:1px solid var(--line)"><strong>${esc(x.nome)}</strong><br><span class="mut">${esc(x.funcao==='Equipa técnica'?'Função por confirmar':x.funcao)}</span></div>`).join('')}</div>`:'<p>Por confirmar para 2026/27.</p>',1)
+ +sec('te','Equipa técnica',e.tecnica.length?`${e.tecnica.some(x=>/^Treinadora?( \(por confirmar\))?$/.test(x.funcao))?'':'<p>Treinador principal por confirmar.</p>'}<div class="js">${e.tecnica.map(x=>`<div style="padding:12px 0;border-bottom:1px solid var(--line)"><strong>${esc(x.nome)}</strong><br><span class="mut">${esc(x.funcao==='Equipa técnica'?'Função por confirmar':x.funcao)}</span></div>`).join('')}</div>`:'<p>Por confirmar para 2026/27.</p>',1)
  +pe(D.id,D.curto)+'</div>';
 }
 /* Fase seguinte dos escalões jovens (F3 é a da prova aberta) */
@@ -474,7 +474,7 @@ const discE=(t,p,e)=>{const o={};
  blD=t=>{const{disc:L,am4:a,co}=discE(t,D,E[t]);return`<h2>Disciplina</h2>${L?`<ul class="dcs">${L.map(([n,x,y])=>`<li><b class="${/amarel/.test(x)?'am':/vermelh|expuls/.test(x)&&n?'vm':''}">${n}</b><span>${x}${y?`<small>${esc(y)}</small>`:''}</span></li>`).join('')}</ul>${a?`<p class="dcn">Com 4 ou mais amarelos: ${esc(a.join(', ').replace(/, ([^,]*)$/,' e $1'))}.</p>`:''}${co?`<p class="mut dcn">Contagem da FPF até ${dt(co).replace(/[.]$/,'')}.</p>`:''}`:'<p>Cartões por confirmar.</p>'}`};
 function modelo(c,f){
  const L=porJogar().filter(x=>x.casa===c&&x.fora===f),g=L[0]||{},pc=provaDe(c),pf=provaDe(f),F=g.f||(pc!==pf?Object.values(G.f3).find(x=>x.eq[c]&&x.eq[f]):null),P=g.p||(F?G.provas.find(p=>p.f3===F.id||p.tn===F.id):pc||pf)||G.provas[0],ds=!P.simples,id=F?F.id:P.id;
- const lado=(t,casa)=>{const p=provaDe(t),e=p?.equipas[t],q=e||F?.eq[t]||{curto:t,nome:t},o={t,casa,curto:q.curto,nome:q.nome||q.curto,cor:e?.cor||'#0c3f48',liga:!!e,kits:(e?.equipamentos||[]).filter(k=>k.camisola),kn:e?.equip_nota||'',tec:[...(e?.treinador&&!e.tecnica.some(x=>/^Treinadora?$/.test(x.funcao))?[{nome:e.treinador,funcao:'Treinador'}]:[]),...(e?.tecnica||[])].map(x=>({nome:x.nome,funcao:x.funcao==='Equipa técnica'?'Função por confirmar':x.funcao})),forma:e?.forma||[]};
+ const lado=(t,casa)=>{const p=provaDe(t),e=p?.equipas[t],q=e||F?.eq[t]||{curto:t,nome:t},o={t,casa,curto:q.curto,nome:q.nome||q.curto,cor:e?.cor||'#0c3f48',liga:!!e,kits:(e?.equipamentos||[]).filter(k=>k.camisola),kn:e?.equip_nota||'',tec:[...(e?.treinador&&!e.tecnica.some(x=>/^Treinadora?( \(por confirmar\))?$/.test(x.funcao))?[{nome:e.treinador,funcao:'Treinador'}]:[]),...(e?.tecnica||[])].map(x=>({nome:x.nome,funcao:x.funcao==='Equipa técnica'?'Função por confirmar':x.funcao})),forma:e?.forma||[]};
   o.fase=F?(e?.f3&&p.f3===F.id?e.f3.reg:null)||null:null;
   if(e){const r=ag(e),z=e.res.filter(x=>x.r&&x.r!=='A'&&!!x.casa===!!casa),K=z.filter(x=>x.golos),V=k=>z.filter(x=>x.r===k).length;
    o.pos=e.pos;o.pts=r.pts;o.j=r.j;o.ved=r.v==null?null:`${r.v}-${r.e}-${r.d}`;o.golos=r.gm==null?null:`${r.gm}–${r.gs}`;o.loc=z.length?`${V('V')}-${V('E')}-${V('D')}`+(K.length===z.length?`, golos ${K.reduce((s,x)=>s+gc(x)[0],0)}–${K.reduce((s,x)=>s+gc(x)[1],0)}`:''):null;

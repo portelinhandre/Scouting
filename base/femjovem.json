@@ -3806,7 +3806,7 @@
     "BOA": [
      [
       "Paulo Miami",
-      "Treinador"
+      "Treinador (por confirmar)"
      ]
     ],
     "ALBB": [
@@ -3833,6 +3833,12 @@
      [
       "Mateus Almeida",
       "Fisioterapeuta"
+     ]
+    ],
+    "VAL": [
+     [
+      "Natália Correia",
+      "Treinador (por confirmar)"
      ]
     ]
    }
@@ -4961,7 +4967,7 @@
     "CDE": [
      [
       "Rui Neves",
-      "Treinador"
+      "Treinador (por confirmar)"
      ]
     ]
    }
@@ -6061,6 +6067,12 @@
      [
       "Hugo Rosário",
       "Coordenador do futebol feminino"
+     ]
+    ],
+    "EST": [
+     [
+      "Tiago Esteves",
+      "Treinador (por confirmar)"
      ]
     ]
    }
