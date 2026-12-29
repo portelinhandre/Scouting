@@ -2703,6 +2703,12 @@
       "Roger Fernandes",
       "Treinador"
      ]
+    ],
+    "MIR": [
+     [
+      "Rúben Brandão",
+      "Treinador"
+     ]
     ]
    }
   },
@@ -4951,7 +4957,14 @@
    "notas": {
     "CDE": "A Taça Nacional Feminina Sub-19 foi anunciada com 45 clubes, mas o CAD Entroncamento não aparece no calendário conhecido. Por confirmar."
    },
-   "tecnica": {}
+   "tecnica": {
+    "CDE": [
+     [
+      "Rui Neves",
+      "Treinador"
+     ]
+    ]
+   }
   },
   {
    "id": "f29f",
@@ -6038,6 +6051,16 @@
      [
       "Sara Quaresma",
       "Fisioterapeuta"
+     ]
+    ],
+    "ARM": [
+     [
+      "Carolina Aguiar",
+      "Treinadora"
+     ],
+     [
+      "Hugo Rosário",
+      "Coordenador do futebol feminino"
      ]
     ]
    }
