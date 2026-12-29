@@ -2635,5 +2635,47 @@
   ],
   "marca": "[por confirmar]",
   "equip_nota": "Indicação recebida em dezembro de 2026: idêntico ao principal do Belenenses."
+ },
+ {
+  "siglas": [
+   "S27-DIO"
+  ],
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Azul-claro, calção azul-marinho, meias azul-claras",
+    "camisola": {
+     "base": "#4fb0e2",
+     "manga": "#4fb0e2",
+     "gola": "#4fb0e2"
+    },
+    "calcao": "#141c33",
+    "meias": "#4fb0e2"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Verde com vivos brancos nos ombros, calção branco, meias verdes",
+    "camisola": {
+     "base": "#1f8a57",
+     "manga": "#1f8a57",
+     "gola": "#1f8a57"
+    },
+    "calcao": "#ffffff",
+    "meias": "#1b7a68"
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Todo cor de laranja",
+    "camisola": {
+     "base": "#f2571c",
+     "manga": "#f2571c",
+     "gola": "#f2571c"
+    },
+    "calcao": "#f2571c",
+    "meias": "#f2571c"
+   }
+  ],
+  "marca": "[por confirmar]",
+  "equip_nota": "Fotografias e indicações recebidas em dezembro de 2026, dadas como desta época."
  }
 ]
