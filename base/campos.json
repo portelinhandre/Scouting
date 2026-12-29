@@ -1184,6 +1184,42 @@
    [
     "S2-MON"
    ]
+  ],
+  [
+   "Complexo Desportivo Avelino Costa Rodrigues",
+   "Baixa da Banheira",
+   "sintético",
+   [
+    "S2-DJO"
+   ],
+   []
+  ],
+  [
+   "Colégio Atlântico Academia de Futebol",
+   "",
+   null,
+   [
+    "S2-CAA"
+   ],
+   []
+  ],
+  [
+   "Complexo Desportivo de Porto Salvo",
+   "Porto Salvo",
+   null,
+   [
+    "S2-EFB"
+   ],
+   []
+  ],
+  [
+   "Complexo Desportivo Estrela de Santo André, Campo n.º 2",
+   "",
+   null,
+   [
+    "F29-ESA"
+   ],
+   []
   ]
  ],
  "fpf": [
