@@ -1523,7 +1523,7 @@
    },
    {
     "tipo": "Usado em jogo",
-    "desc": "Camisola branca com faixa vertical azul e vermelha ao centro",
+    "desc": "Camisola branca com faixa vertical azul e vermelha ao centro, calção branco",
     "camisola": {
      "base": "#ffffff",
      "manga": "#ffffff",
@@ -1535,19 +1535,38 @@
       "#cf1f2e"
      ]
     },
-    "calcao": null,
+    "calcao": "#ffffff",
     "meias": null
    },
    {
     "tipo": "Guarda-redes",
-    "desc": "[por confirmar]",
-    "camisola": null,
-    "calcao": null,
-    "meias": null
+    "desc": "Todo cinzento",
+    "camisola": {
+     "base": "#97999d",
+     "manga": "#97999d",
+     "gola": "#97999d",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#97999d",
+    "meias": "#97999d"
+   },
+   {
+    "tipo": "Guarda-redes 2",
+    "desc": "Todo preto",
+    "camisola": {
+     "base": "#161616",
+     "manga": "#161616",
+     "gola": "#161616",
+     "riscas": null,
+     "ombro": null
+    },
+    "calcao": "#161616",
+    "meias": "#161616"
    }
   ],
   "marca": "G7 Sport",
-  "equip_nota": "Principal e branco: fotografias do Jornal de Desporto de agosto e setembro de 2026. Alternativo roxo: recolha para a plataforma, dezembro de 2026.",
+  "equip_nota": "Principal e branco: fotografias do Jornal de Desporto de agosto e setembro de 2026. Alternativo roxo e guarda-redes: recolha para a plataforma, dezembro de 2026. Calção do branco: recolha para a plataforma, dezembro de 2026.",
   "nota": "José Carlos Reis é o treinador principal, segundo informação de dezembro de 2026. Carlos Ferreira saiu no fim de outubro e João Nunes esteve nas fichas da 9.ª à 12.ª jornada.",
   "pos_fonte": "Jornal de Desporto"
  },

@@ -629,7 +629,7 @@
    },
    {
     "tipo": "Alternativo 2",
-    "desc": "Branco com preto nas mangas",
+    "desc": "Branco com preto nas mangas, calção branco",
     "camisola": {
      "base": "#ffffff",
      "manga": "#ffffff",
@@ -637,7 +637,7 @@
      "riscas": null,
      "ombro": null
     },
-    "calcao": null,
+    "calcao": "#ffffff",
     "meias": null
    },
    {
@@ -668,7 +668,7 @@
    }
   ],
   "marca": "adidas",
-  "equip_nota": "Loja da Desportiva: principal de agosto de 2025, alternativos de abril de 2026. Guarda-redes: mesma loja, kits atualizados em dezembro de 2026. Calção do alternativo preto: recolha para a plataforma, dezembro de 2026.",
+  "equip_nota": "Loja da Desportiva: principal de agosto de 2025, alternativos de abril de 2026. Guarda-redes: mesma loja, kits atualizados em dezembro de 2026. Calção do alternativo preto: recolha para a plataforma, dezembro de 2026. Calção do alternativo branco: recolha para a plataforma, dezembro de 2026.",
   "nota": "O jogo da 9.ª jornada com o CRI não se realizou, por falta de policiamento. A decisão está por conhecer.",
   "pos_fonte": "zerozero e o Jornal de Desporto"
  },

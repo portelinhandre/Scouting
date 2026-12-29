@@ -772,7 +772,7 @@
    },
    {
     "tipo": "Guarda-redes 2",
-    "desc": "Camisola verde; calção e meias por confirmar",
+    "desc": "Todo verde",
     "camisola": {
      "base": "#3fae5a",
      "manga": "#3fae5a",
@@ -780,12 +780,12 @@
      "riscas": null,
      "ombro": null
     },
-    "calcao": null,
-    "meias": null
+    "calcao": "#3fae5a",
+    "meias": "#3fae5a"
    }
   ],
   "marca": "Adidas",
-  "equip_nota": "Principal e guarda-redes: fotografias do Jornal de Desporto de dezembro de 2026. Alternativo: fotografia de jogo. Guarda-redes 2: fotografias na ficha da FPF de 13/12/2026.",
+  "equip_nota": "Principal e guarda-redes: fotografias do Jornal de Desporto de dezembro de 2026. Alternativo: fotografia de jogo. Guarda-redes 2: fotografias na ficha da FPF de 13/12/2026. Calção do guarda-redes de verde: recolha para a plataforma, dezembro de 2026.",
   "nota": "O jogo com o Alcacerense terminou 7–1 na ficha. A tabela do Jornal de Desporto conta menos três golos."
  },
  "QUI": {
@@ -871,7 +871,7 @@
    },
    {
     "tipo": "Guarda-redes",
-    "desc": "Camisola e meias bordô; calção por confirmar",
+    "desc": "Todo bordô",
     "camisola": {
      "base": "#7c1530",
      "manga": "#7c1530",
@@ -879,12 +879,12 @@
      "riscas": null,
      "ombro": null
     },
-    "calcao": null,
+    "calcao": "#7c1530",
     "meias": "#5c1428"
    }
   ],
   "marca": "Tepa",
-  "equip_nota": "Principal e guarda-redes: fotografia da equipa. Alternativo: página da equipa de veteranos do clube em veteranos.pt, sem indicação de época.",
+  "equip_nota": "Principal e guarda-redes: fotografia da equipa. Alternativo: página da equipa de veteranos do clube em veteranos.pt, sem indicação de época. Calção do guarda-redes: recolha para a plataforma, dezembro de 2026.",
   "nota": "Duarte Moreira está no banco desde a 3.ª jornada. O plantel foi muito renovado no verão: ficaram seis jogadores."
  },
  "SAM": {
@@ -954,7 +954,7 @@
    },
    {
     "tipo": "Guarda-redes",
-    "desc": "Camisola e meias azuis; calção por confirmar",
+    "desc": "Todo azul",
     "camisola": {
      "base": "#27509c",
      "manga": "#27509c",
@@ -962,7 +962,7 @@
      "riscas": null,
      "ombro": null
     },
-    "calcao": null,
+    "calcao": "#27509c",
     "meias": "#27509c"
    }
   ],
