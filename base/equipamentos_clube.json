@@ -2721,5 +2721,78 @@
   ],
   "marca": "[por confirmar]",
   "equip_nota": "Fotografias e indicações recebidas em dezembro de 2026, dadas como desta época."
+ },
+ {
+  "siglas": [
+   "FEM-CRE"
+  ],
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Camisola vermelha com mangas pretas e gola amarela, calções pretos e meias vermelhas",
+    "camisola": {
+     "base": "#d8202a",
+     "manga": "#23201c",
+     "gola": "#f2c230"
+    },
+    "calcao": "#1b1a1a",
+    "meias": "#d8202a"
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Camisola azul-escura, calções e meias azul-turquesa",
+    "camisola": {
+     "base": "#20306e",
+     "manga": "#20306e",
+     "gola": "#20306e"
+    },
+    "calcao": "#18a9bd",
+    "meias": "#18a9bd"
+   }
+  ],
+  "marca": "[por confirmar]",
+  "equip_nota": "Por confirmar para 2026/27: cores de uma fotografia da equipa feminina de março de 2025."
+ },
+ {
+  "siglas": [
+   "FEM-TUR"
+  ],
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Camisola branca, calções e meias azuis",
+    "camisola": {
+     "base": "#f5f7fa",
+     "manga": "#f5f7fa",
+     "gola": "#f5f7fa"
+    },
+    "calcao": "#1f5fc4",
+    "meias": "#1f5fc4"
+   }
+  ],
+  "marca": "[por confirmar]",
+  "equip_nota": "Por confirmar para 2026/27: cores de uma fotografia da equipa feminina de fevereiro de 2024."
+ },
+ {
+  "siglas": [
+   "FEM-NEG",
+   "F29-NEG"
+  ],
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Camisola azul-petróleo com listas horizontais cor-de-rosa, calções e meias azul-petróleo",
+    "camisola": {
+     "base": "#2c4f66",
+     "manga": "#2c4f66",
+     "gola": "#1c2f40",
+     "aneis": "#d6336c"
+    },
+    "calcao": "#2c4f66",
+    "meias": "#2c4f66"
+   }
+  ],
+  "marca": "[por confirmar]",
+  "equip_nota": "Por confirmar para 2026/27: cores de uma fotografia da equipa feminina de janeiro de 2022."
  }
 ]
