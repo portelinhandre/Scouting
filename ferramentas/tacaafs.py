@@ -56,6 +56,7 @@ def taca(nomes):
             if len(A)==len(Z)==1:
                 x=dict(j=0,n=k,r=e['nome'],data=e['data'],casa=A[0],fora=Z[0],golos=g[:2] if g else None)
                 if g and len(g)>2: x['obs']=f"{n(g[2])} passou"+(f", {g[3]}" if len(g)>3 else '')+'.'
+                if not g and e.get('hora'): x['hp']=e['hora']+', salvo alteração'
                 if g: fic('E%d'%k,x,r=e['nome'])
                 JG.append(x)
                 for t in(A[0],Z[0]): por[t].append(x)

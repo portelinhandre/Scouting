@@ -4,11 +4,15 @@ window.VIS=(()=>{
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),cor=x=>/^#[0-9a-f]{3,8}$/i.test(x||'')?x:null;
 const claro=h=>{const n=parseInt(h.slice(1,7),16);return(.299*(n>>16)+.587*(n>>8&255)+.114*(n&255))>150};
 const SH='M62 22 L20 44 L4 96 L36 106 L44 84 L44 196 Q100 203 156 196 L156 84 L164 106 L196 96 L180 44 L138 22 Q100 48 62 22Z',Q='#e4eae8',TR='stroke="#54656a" stroke-width="2.5" stroke-dasharray="7 6"';
+/* Cores conhecidas de um equipamento ainda sem desenho: "Preto e branco; falta o desenho". Mostram-se em dois círculos, para não parecer o desenho verdadeiro. */
+const NC={preto:'#17181a',branco:'#ffffff',vermelho:'#d3202c',azul:'#1f5fbf',amarelo:'#ffd21f',verde:'#0f8a43',roxo:'#6a2f8f','cor de laranja':'#f47a1f'},
+ cores=k=>{const m=!k?.camisola&&/^(.+?) e (.+?); falta o desenho$/i.exec(k?.desc||''),r=m&&[m[1],m[2]].map(x=>NC[x.toLowerCase()]);return r&&r.every(Boolean)?r:null};
 /* m: 'f' figura no relvado, 'c' cabide (camisola, calção e meias), 'p' o mesmo com altura fixa, para PDF e PPT, 's' só camisola, 'n' costas com o nome.
    O que não se sabe fica cinzento e a tracejado. */
 function svg(k,m='c',nome=''){
  const c=k?.camisola,f=[];let camisola;
- if(!c)camisola=`<path d="${SH}" fill="${Q}" ${TR}/><text x="100" y="138" text-anchor="middle" font-size="58" font-family="sans-serif" font-weight="700" fill="#54656a">?</text>`;
+ const sc=m==='f'?null:cores(k);if(sc)camisola=`<path d="${SH}" fill="${Q}" ${TR}/><g stroke="#54656a" stroke-width="2"><circle cx="78" cy="112" r="27" fill="${sc[0]}"/><circle cx="122" cy="112" r="27" fill="${sc[1]}"/></g>`;
+ else if(!c)camisola=`<path d="${SH}" fill="${Q}" ${TR}/><text x="100" y="138" text-anchor="middle" font-size="58" font-family="sans-serif" font-weight="700" fill="#54656a">?</text>`;
  else{const b=cor(c.base)||'#fff',mg=cor(c.manga)||b,go=cor(c.gola)||mg;
   if(cor(c.metade))f.push(`<rect x="100" width="100" height="210" fill="${c.metade}"/>`);
   if(cor(c.degrade))f.push(`<linearGradient id="g" x2="0" y2="1"><stop offset=".45" stop-color="${b}"/><stop offset="1" stop-color="${c.degrade}"/></linearGradient><rect x="40" y="18" width="120" height="190" fill="url(#g)"/>`);
@@ -26,7 +30,7 @@ function svg(k,m='c',nome=''){
  else if(m==='c'||m==='p'){const alto=me||m==='p';vb=alto?'0 14 200 372':'0 14 200 278';t=alto?[400,744]:[400,556];b=camisola+(c||cl?`<g transform="translate(0 6)">${calcao}</g>`:'')+(me?`<g fill="${me}" stroke="#0006"><path d="M64 296H92V354Q92 366 80 368L52 376Q42 374 48 362L64 350Z"/><path d="M108 296H136V350L152 362Q158 374 148 376L120 368Q108 366 108 354Z"/></g>`:'')}
  else{vb='0 8 200 200';t=[300,300];b=camisola}
  return`<svg xmlns="http://www.w3.org/2000/svg" viewBox="${vb}" width="${t[0]}" height="${t[1]}">${defs}${b}</svg>`}
-const guarda=new Map,kit=(k,m,nome='')=>{const id=m+nome+JSON.stringify([k?.camisola,k?.calcao,k?.meias]);let u=guarda.get(id);if(!u){if(guarda.size>600)guarda.clear();guarda.set(id,u='data:image/svg+xml,'+encodeURIComponent(svg(k,m,nome)))}return u};
+const guarda=new Map,kit=(k,m,nome='')=>{const id=m+nome+JSON.stringify([cores(k),k?.camisola,k?.calcao,k?.meias]);let u=guarda.get(id);if(!u){if(guarda.size>600)guarda.clear();guarda.set(id,u='data:image/svg+xml,'+encodeURIComponent(svg(k,m,nome)))}return u};
 const bola='<svg class="v-bo" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="#fff" stroke="#13201f" stroke-width="1.3"/><path d="M10 6l3.8 2.8-1.4 4.4H7.6L6.2 8.8zM10 1.4v3M18 8l-2.8 1M15 16.8l-1.700-2.3M5 16.8l1.700-2.3M2 8l2.8 1" fill="#13201f" stroke="#13201f"/></svg>';
 /* Céu conforme a hora do jogo: manhã, tarde ou noite com os projetores acesos. */
 const CEU={dia:['#185662','#4b979d 30%','#b9d9cf 47%','#e6ecd2 50%'],tarde:['#0c3f48','#2f7580 26%','#e3b568 45%','#ffd98a 50%'],noite:['#06191e','#0b333b 34%','#1a5159 50%']};
@@ -49,4 +53,4 @@ function cena(el,o){
  el.innerHTML=`<svg viewBox="0 0 ${W} ${H}" aria-hidden="true">${s}</svg><div class="v-g">${G.sort((x,y)=>y[0]-x[0]).map(x=>x[1]).join('')}</div>`}
 /* Campo dividido em períodos de 15 minutos, com uma bola por golo. */
 const golos=(a,b,na,nb)=>{const lin=Math.max(...a,...b),L=['1–15','16–30','31–45','46–60','61–75','76–90'];return`<p class="v-nm">${na}</p><div class="v-cp" style="--l:${Math.max(2,Math.ceil(lin/2))};--g:${Math.max(2,Math.ceil(lin/6))}">${L.map((q,i)=>`<div><div class="v-z" role="img" aria-label="${a[i]}, minutos ${q}">${bola.repeat(a[i])}</div><b>${q}<small>${a[i]} e ${b[i]}</small></b><div class="v-z" role="img" aria-label="${b[i]}, minutos ${q}">${bola.repeat(b[i])}</div></div>`).join('')}</div><p class="v-nm">${nb}</p>`};
-return{svg,kit,cena,golos,bola}})();
+return{svg,kit,cena,golos,bola,cores}})();
