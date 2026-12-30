@@ -3992,38 +3992,346 @@
    "Ferreiras",
    "sintético",
    "92 x 56 m"
+  ],
+  [
+   "S2-ACA",
+   "Campo n.º 1 da Academia Briosa XXI",
+   "Coimbra",
+   "sintético",
+   "104 x 68 m"
+  ],
+  [
+   "S2-ACV",
+   "Campo 1.º de Maio (Fontelo)",
+   "Viseu",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "S2-ALC",
+   "Campo de Jogos António Trigueiros de Aragão",
+   "Alcains",
+   "natural",
+   "100 x 64 m"
+  ],
+  [
+   "S2-AMI",
+   "Campo da Azenha",
+   "Amiais de Baixo",
+   "sintético",
+   "105 x 64 m"
+  ],
+  [
+   "S2-AVS",
+   "Complexo Desportivo do CD Aves",
+   "Aves",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "S2-BAR",
+   "Campo da Verderena",
+   "Barreiro",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "S2-BEI",
+   "Campo Nascente n.º 1 dos campos de treinos do Estádio Municipal de Aveiro",
+   "Taboeira, Aveiro",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "S2-BEL",
+   "Campo Major Baptista da Silva",
+   "Lisboa",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "S2-BOA",
+   "Parque Desportivo de Ramalde (INATEL)",
+   "Porto",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "S2-BRB",
+   "Campo n.º 2 da Cidade Desportiva do SC Braga",
+   "Dume, Braga",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "S2-CAA",
+   "Colégio Atlântico Academia de Futebol",
+   "Pinhal de Frades",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "S2-CAL",
+   "Campo Municipal da Quinta da Boneca",
+   "Caldas da Rainha",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "S2-CEL",
+   "Academia da AF Guarda",
+   "Celorico da Beira",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "S2-CHA",
+   "Complexo Desportivo Francisco Carvalho",
+   "Chaves",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "S2-COR",
+   "Campo Municipal da Correlhã",
+   "Ponte de Lima",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "S2-CPI",
+   "Campo n.º 3 do Estádio Pina Manique",
+   "Lisboa",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "S2-CSM",
+   "Campo 2 do Complexo Desportivo do CS Marítimo",
+   "Santo António, Funchal",
+   "sintético",
+   "101 x 64 m"
+  ],
+  [
+   "S2-DES",
+   "Campo 1 do Complexo Desportivo Fernando Mamede",
+   "Beja",
+   "sintético",
+   "104 x 68 m"
+  ],
+  [
+   "S2-DJO",
+   "Complexo Desportivo Avelino Costa Rodrigues",
+   "Baixa da Banheira",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "S2-EFB",
+   "Complexo Desportivo de Porto Salvo",
+   "Porto Salvo",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "S2-ELV",
+   "Estádio Municipal Pedro Barrena",
+   "Elvas",
+   "sintético",
+   "100 x 65 m"
+  ],
+  [
+   "S2-JUV",
+   "Campo n.º 1 do Complexo Desportivo Sanches de Miranda",
+   "Évora",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "S2-LEI",
+   "Complexo Desportivo Óscar Marques",
+   "Matosinhos",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "S2-LOU",
+   "Academia Forte Paixão",
+   "Lourosa",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "S2-MAR",
+   "Estádio Municipal da Marinha Grande",
+   "Marinha Grande",
+   "natural",
+   "105 x 67 m"
+  ],
+  [
+   "S2-MIR",
+   "Campo Desportivo da Reginorde",
+   "Mirandela",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "S2-MON",
+   "Campo das Lages",
+   "Montemor-o-Velho",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "S2-MOR",
+   "Campo n.º 2 do Moreirense FC",
+   "Moreira de Cónegos",
+   "sintético",
+   "102 x 64 m"
+  ],
+  [
+   "S2-MRZ",
+   "Campo de Futebol da Aldeia do Desporto",
+   "Marrazes, Leiria",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "S2-MTF",
+   "Estádio Municipal de Monforte",
+   "Monforte",
+   "sintético",
+   "100 x 70 m"
+  ],
+  [
+   "S2-NOG",
+   "Estádio Municipal de Nogueira",
+   "Nogueira, Maia",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "S2-ODI",
+   "Estádio Municipal de Lagos n.º 2",
+   "Lagos",
+   "sintético",
+   "100 x 65 m"
+  ],
+  [
+   "S2-OLH",
+   "Estádio José Arcanjo",
+   "Olhão",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "S2-POB",
+   "Centro de Treinos Jorge Costa, campo sintético",
+   "Crestuma, Vila Nova de Gaia",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "S2-RAN",
+   "Parque Desportivo de Santa Eufémia",
+   "Ranhados, Viseu",
+   "sintético",
+   "101 x 65 m"
+  ],
+  [
+   "S2-REA",
+   "Campo n.º 2 do Real SC",
+   "Massamá, Queluz",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "S2-SAC",
+   "Campo n.º 1 do Complexo Desportivo Elias Pereira",
+   "Sacavém",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "S2-SAJ",
+   "Campo de Futebol das Travessas",
+   "São João da Madeira",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "S2-SAL",
+   "Complexo Desportivo de Campanhã",
+   "Porto",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "S2-SLB",
+   "Campo n.º 5 do Benfica Campus",
+   "Seixal",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "S2-SPB",
+   "Campo n.º 6 da Academia do Sporting",
+   "Alcochete",
+   "sintético",
+   "104 x 66 m"
+  ],
+  [
+   "S2-TOR",
+   "Academia Torreense 1, Complexo Desportivo de Arenes",
+   "Torres Vedras",
+   "sintético",
+   "104 x 68 m"
+  ],
+  [
+   "S2-UDL",
+   "Campo da Academia da UD Leiria",
+   "Santa Eufémia, Leiria",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "S2-UNI",
+   "Estádio 1.º de Maio",
+   "Montemor-o-Novo",
+   "sintético",
+   "100 x 67 m"
+  ],
+  [
+   "S2-VAR",
+   "Campo sintético n.º 1 do Estádio Municipal",
+   "Póvoa de Varzim",
+   "sintético",
+   "105 x 68 m"
+  ],
+  [
+   "S2-VIE",
+   "Campo Albano Tomé Feteira",
+   "Vieira de Leiria",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "S2-VIZ",
+   "Campo Municipal de Santo Adrião",
+   "Santo Adrião, Vizela",
+   "sintético",
+   "100 x 64 m"
+  ],
+  [
+   "S2-VSB",
+   "Campo n.º 6 do Complexo Desportivo Dr. António Pimenta Machado",
+   "Guimarães",
+   "sintético",
+   "100 x 64 m"
   ]
  ],
- "fonte_fpf": "Programas de jogos da FPF: CO 15 (Sub-19 I, 1.ª fase), CO 87 (10/08/2026, Sub-15 I, 1.ª fase), CO 35 (16/07/2026, Liga 3, 1.ª fase), CO 53 (25/07/2026, Campeonato de Portugal, 1.ª fase), CO 60 (28/07/2026, Liga BPI, 1.ª fase), CO 134 (20/08/2026, Sub-17 II), CO 138 (21/08/2026, Liga Feminina Sub-17, 1.ª fase), CO 142 (II Divisão feminina, 1.ª fase), CO 191 (08/09/2026, III Divisão feminina, 1.ª fase), CO 192 (IV Divisão feminina, 1.ª fase), CO 360 (27/11/2026, Sub-19 II feminina, 2.ª fase), CO 413 (Liga Feminina Sub-19, 2.ª fase), CO 429 (21/12/2026, Sub-17 II, 2.ª fase), CO 438 (23/12/2026, Liga Next Gen, 2.ª fase), CO 443 (23/12/2026, Sub-19 II, 2.ª fase) e CO 446 (24/12/2026, Sub-17 I, 2.ª fase)",
+ "fonte_fpf": "Programas de jogos da FPF: CO 15 (Sub-19 I, 1.ª fase), CO 87 (10/08/2026, Sub-15 I, 1.ª fase), CO 35 (16/07/2026, Liga 3, 1.ª fase), CO 53 (25/07/2026, Campeonato de Portugal, 1.ª fase), CO 60 (28/07/2026, Liga BPI, 1.ª fase), CO 134 (20/08/2026, Sub-17 II), CO 138 (21/08/2026, Liga Feminina Sub-17, 1.ª fase), CO 142 (II Divisão feminina, 1.ª fase), CO 191 (08/09/2026, III Divisão feminina, 1.ª fase), CO 192 (IV Divisão feminina, 1.ª fase), CO 360 (27/11/2026, Sub-19 II feminina, 2.ª fase), CO 413 (Liga Feminina Sub-19, 2.ª fase), CO 429 (21/12/2026, Sub-17 II, 2.ª fase), CO 438 (23/12/2026, Liga Next Gen, 2.ª fase), CO 443 (23/12/2026, Sub-19 II, 2.ª fase), CO 446 (24/12/2026, Sub-17 I, 2.ª fase) e CO 452 (29/12/2026, Sub-15 II, 3.ª fase)",
  "jovens": {
-  "S2-AVS": "S27-AVS",
-  "S2-MOR": "S27-MOR",
-  "S2-BRB": "S27-BRB",
-  "S2-VSB": "S27-VSB",
-  "S2-SAJ": "S27-SAJ",
-  "S2-ACV": "S27-ACV",
-  "S2-POB": "S27-POB",
-  "S2-CSM": "S27-MAR",
-  "S2-CAL": "S27-CAL",
-  "S2-MRZ": "S27-MRZ",
-  "S2-SPB": "S27-SPB",
-  "S2-UDL": "S27-UDL",
-  "S2-BEL": "S27-BEL",
-  "S2-DES": "S27-DES",
-  "S2-JUV": "S27-JUV",
-  "S2-SLB": "S27-SLB",
-  "S2-LEI": "S29-LEI",
-  "S2-LOU": "S29-LOU",
-  "S2-ACA": "S29-ACA",
-  "S2-ELV": "S29-ELV",
-  "S2-CHA": "S29-CHA",
-  "S2-MIR": "S29-MIR",
-  "S2-VAR": "S29-VAR",
-  "S2-NOG": "S29-NOG",
-  "S2-BEI": "S29-BMR",
-  "S2-BOA": "S27-BOA",
-  "S2-VIZ": "S27-VIZ",
-  "S2-CPI": "S17-CPI",
   "F29-FAMB": "F19-FAM",
   "F29-GIL": "FEM-GIL",
   "F29-AGN": "FEM-AGN",
@@ -4245,17 +4553,11 @@
    null
   ],
   [
-   "S2-CEL",
-   "Academia da AF Guarda",
-   "Celorico da Beira",
-   null
-  ],
-  [
    "F29-PAC",
    "Campo de treinos n.º 1 do FC Paços de Ferreira",
    "Paços de Ferreira",
    "sintético"
   ]
  ],
- "fonte_vistos": "Campo onde a equipa jogou em casa esta época, visto num só jogo: leoesdeportosalvo.pt/competicao/ e pressnet.pt (Penafiel, 20/12/2026); circulares de marcação de jogos da AF Porto 2026/27 (Alfenense, Termas de São Vicente, Paços de Ferreira); imprensa da Guarda, 22/09/2026 (Celoricense)."
+ "fonte_vistos": "Campo onde a equipa jogou em casa esta época, visto num só jogo: leoesdeportosalvo.pt/competicao/ e pressnet.pt (Penafiel, 20/12/2026); circulares de marcação de jogos da AF Porto 2026/27 (Alfenense, Termas de São Vicente, Paços de Ferreira)."
 }

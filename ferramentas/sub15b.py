@@ -1,6 +1,7 @@
 # Constrói sub15b.json (Nacional Sub-15, II Divisão) a partir de base/sub15b.json: primeira fase, play-off e 3.ª fase. Sem nomes de jogadores, por serem menores.
 import json,os,sys
 from desempate import ordenar
+from recinto import extra
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..');B=json.load(open(os.path.join(R,'base/sub15b.json'),encoding='utf-8'))
 hoje=sys.argv[1] if len(sys.argv)>1 else B['atualizado'];erros=[];out=[];K=lambda t:'S2-'+t
 pl=lambda n,a,b:f"{n} {a if n==1 else b}"
@@ -17,7 +18,7 @@ def tabela(L,jogos):
         for t,(m,s) in((a,g),(b,g[::-1])):
             x=T[t];x['j']+=1;x['v']+=m>s;x['e']+=m==s;x['d']+=m<s;x['gm']+=m;x['gs']+=s;x['pts']+=3*(m>s)+(m==s)
     return ordenar(T,[q[1:4] for q in jogos])
-def jogo(q): return dict(data=q[0],casa=K(q[1]),fora=K(q[2]),golos=q[3],**({'j':q[4]} if len(q)>4 else {}))
+def jogo(q): return dict(data=q[0],casa=K(q[1]),fora=K(q[2]),golos=q[3],**({'j':q[4]} if len(q)>4 else {}),**(extra(q[5],F3.get('recintos',{}).get(q[1])) if len(q)>5 else {}))
 for S in B['series']:
     for t,n,c in S['equipas']: nomes[t]=(n,c);onde[t]=S['serie']
 for t,n,c in F3['playoff']['extra']: nomes[t]=(n,c)
