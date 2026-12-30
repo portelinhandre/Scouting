@@ -2794,5 +2794,74 @@
   ],
   "marca": "[por confirmar]",
   "equip_nota": "Por confirmar para 2026/27: cores de uma fotografia da equipa feminina de janeiro de 2022."
+ },
+ {
+  "siglas": [
+   "FEM-FRZ"
+  ],
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Camisola azul com gola branca, calções e meias azuis",
+    "camisola": {
+     "base": "#1f45b8",
+     "manga": "#1f45b8",
+     "gola": "#ffffff"
+    },
+    "calcao": "#1f45b8",
+    "meias": "#2c4fc0"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Camisola preta com faixa vertical dourada ao centro, calções e meias pretos",
+    "camisola": {
+     "base": "#17171b",
+     "manga": "#17171b",
+     "gola": "#bfa267",
+     "centro": [
+      "#bfa267",
+      "#bfa267"
+     ]
+    },
+    "calcao": "#17171b",
+    "meias": "#17171b"
+   },
+   {
+    "tipo": "Terceiro",
+    "desc": "Camisola amarela a passar para preto em baixo, calções e meias pretos",
+    "camisola": {
+     "base": "#f0d92a",
+     "manga": "#f0d92a",
+     "gola": "#f0d92a",
+     "degrade": "#17171b"
+    },
+    "calcao": "#17171b",
+    "meias": "#17171b"
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Camisola e calções verde-claros, meias verde-escuras",
+    "camisola": {
+     "base": "#7fe39a",
+     "manga": "#7fe39a",
+     "gola": "#7fe39a"
+    },
+    "calcao": "#7fe39a",
+    "meias": "#0f7a55"
+   },
+   {
+    "tipo": "Guarda-redes 2",
+    "desc": "Camisola azul-turquesa com gola preta, calções e meias azul-turquesa",
+    "camisola": {
+     "base": "#22a3c4",
+     "manga": "#22a3c4",
+     "gola": "#17171b"
+    },
+    "calcao": "#22a3c4",
+    "meias": "#22a3c4"
+   }
+  ],
+  "marca": "[por confirmar]",
+  "equip_nota": "Fotografias recebidas em dezembro de 2026, dadas como desta época. A ordem entre principal, alternativo e terceiro está por confirmar. O azul e o guarda-redes azul-turquesa são de fotografias de uma equipa masculina do clube."
  }
 ]
