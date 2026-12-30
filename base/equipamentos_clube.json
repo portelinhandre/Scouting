@@ -2927,5 +2927,58 @@
   ],
   "marca": "[por confirmar]",
   "equip_nota": "Fotografias recebidas em dezembro de 2026, dadas como desta época. São de equipas masculinas do clube: o preto e o guarda-redes azul-claro são dos seniores, os restantes da formação. A ordem entre principal e alternativo está por confirmar."
+ },
+ {
+  "siglas": [
+   "FEM-DAV"
+  ],
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Camisola branca com gola e punhos vermelhos, calções vermelhos e meias brancas",
+    "camisola": {
+     "base": "#f7f8f8",
+     "manga": "#f7f8f8",
+     "gola": "#cf1f2e"
+    },
+    "calcao": "#cf1f2e",
+    "meias": "#f7f8f8"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Camisola preta com punhos dourados, calções pretos com lista lateral dourada e meias pretas",
+    "camisola": {
+     "base": "#17171b",
+     "manga": "#17171b",
+     "gola": "#17171b"
+    },
+    "calcao": "#17171b",
+    "meias": "#17171b"
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Camisola e meias cor-de-rosa; falta a cor dos calções",
+    "camisola": {
+     "base": "#e8439a",
+     "manga": "#e8439a",
+     "gola": "#e8439a"
+    },
+    "calcao": null,
+    "meias": "#e8439a"
+   },
+   {
+    "tipo": "Guarda-redes 2",
+    "desc": "Camisola azul-turquesa; falta a cor dos calções e das meias",
+    "camisola": {
+     "base": "#2fa9d6",
+     "manga": "#2fa9d6",
+     "gola": "#2fa9d6"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "[por confirmar]",
+  "equip_nota": "Fotografias da equipa feminina recebidas em dezembro de 2026, dadas como desta época. A ordem entre principal e alternativo está por confirmar."
  }
 ]
