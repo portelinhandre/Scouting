@@ -3127,5 +3127,57 @@
   ],
   "marca": "[por confirmar]",
   "equip_nota": "Fotografias recebidas em dezembro de 2026, dadas como desta época. São das equipas masculinas de Sub-15 e Sub-17 do clube."
+ },
+ {
+  "siglas": [
+   "FEM-GUS",
+   "S2-UNI"
+  ],
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Metade preta e metade branca, mangas brancas, calções e meias pretos",
+    "camisola": {
+     "base": "#17181a",
+     "manga": "#ffffff",
+     "gola": "#17181a",
+     "metade": "#ffffff"
+    },
+    "calcao": "#17181a",
+    "meias": "#17181a"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Vermelho e preto; falta o desenho",
+    "camisola": null,
+    "calcao": null,
+    "meias": null
+   },
+   {
+    "tipo": "Usado em jogo",
+    "desc": "Metade preta e metade branca, mangas brancas, calções brancos e meias pretas",
+    "camisola": {
+     "base": "#17181a",
+     "manga": "#ffffff",
+     "gola": "#17181a",
+     "metade": "#ffffff"
+    },
+    "calcao": "#ffffff",
+    "meias": "#17181a"
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Azul",
+    "camisola": {
+     "base": "#1f6fd6",
+     "manga": "#1f6fd6",
+     "gola": "#1f6fd6"
+    },
+    "calcao": "#1f6fd6",
+    "meias": "#1f6fd6"
+   }
+  ],
+  "marca": "[por confirmar]",
+  "equip_nota": "Fotografias dos seniores masculinos em casa, a 6 e a 20 de dezembro de 2026, na Rádio Nova Antena. O clube também apresentou um equipamento vermelho e preto para 2026/27; falta confirmar quando o usa."
  }
 ]
