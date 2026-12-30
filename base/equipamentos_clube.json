@@ -2389,14 +2389,19 @@
   "equipamentos": [
    {
     "tipo": "Principal",
-    "desc": "Vermelho e branco; falta o desenho",
-    "camisola": null,
-    "calcao": null,
-    "meias": null
+    "desc": "Vermelho com uma faixa branca nos ombros e nas mangas, calções brancos e meias vermelhas",
+    "camisola": {
+     "base": "#d3202c",
+     "manga": "#d3202c",
+     "gola": "#ffffff",
+     "ombro": "#ffffff"
+    },
+    "calcao": "#ffffff",
+    "meias": "#d3202c"
    }
   ],
   "marca": "Joma",
-  "equip_nota": "Por confirmar para 2026/27: cores do clube segundo o Futebol 365, sem indicação de época. O Município de Monforte indica as mesmas cores (maio de 2026). Marca segundo a ficha do ogol."
+  "equip_nota": "Por confirmar para 2026/27: fotografias dos Sub-14 no site do Município de Monforte, em maio de 2026. Não indicam se é o equipamento principal."
  },
  {
   "siglas": [
@@ -2459,14 +2464,62 @@
   "equipamentos": [
    {
     "tipo": "Principal",
-    "desc": "Vermelho e branco; falta o desenho",
-    "camisola": null,
-    "calcao": null,
-    "meias": null
+    "desc": "Vermelho, calções brancos e meias vermelhas",
+    "camisola": {
+     "base": "#d3202c",
+     "manga": "#d3202c",
+     "gola": "#d3202c"
+    },
+    "calcao": "#ffffff",
+    "meias": "#d3202c"
+   },
+   {
+    "tipo": "Usado em jogo",
+    "desc": "Todo vermelho",
+    "camisola": {
+     "base": "#d3202c",
+     "manga": "#d3202c",
+     "gola": "#d3202c"
+    },
+    "calcao": "#d3202c",
+    "meias": "#d3202c"
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Verde-claro",
+    "camisola": {
+     "base": "#5fe03a",
+     "manga": "#5fe03a",
+     "gola": "#5fe03a"
+    },
+    "calcao": "#5fe03a",
+    "meias": "#5fe03a"
+   },
+   {
+    "tipo": "Guarda-redes 2",
+    "desc": "Azul-claro",
+    "camisola": {
+     "base": "#35b6d6",
+     "manga": "#35b6d6",
+     "gola": "#35b6d6"
+    },
+    "calcao": "#35b6d6",
+    "meias": "#35b6d6"
+   },
+   {
+    "tipo": "Guarda-redes 3",
+    "desc": "Amarelo fluorescente",
+    "camisola": {
+     "base": "#dcea2a",
+     "manga": "#dcea2a",
+     "gola": "#dcea2a"
+    },
+    "calcao": "#dcea2a",
+    "meias": "#dcea2a"
    }
   ],
   "marca": "[por confirmar]",
-  "equip_nota": "Por confirmar para 2026/27: cores do clube segundo o Futebol 365, sem indicação de época."
+  "equip_nota": "Fotografias da equipa Sub-17 no site do clube, em 2026/27. Os calções brancos e as meias vermelhas de jogo também estão na loja do clube."
  },
  {
   "siglas": [
