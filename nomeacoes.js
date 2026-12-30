@@ -70,5 +70,5 @@ async function abrePdf(ficheiro){const P=await import('./pdfjs/pdf.min.js');P.Gl
  const T=P.getDocument({data:new Uint8Array(await ficheiro.arrayBuffer()),disableFontFace:true,useSystemFonts:false,useWasm:false}),d=await T.promise,R=[];
  try{for(let n=1;n<=d.numPages;n++){const p=await d.getPage(n),h=p.view[3];R.push((await p.getTextContent()).items.filter(i=>i.str).map(i=>({x:i.transform[4],y:h-i.transform[5],t:i.str})));p.cleanup()}}finally{T.destroy()}
  return lerNomeacoes(R)}
-g.NOM={lerNomeacoes,naPlataforma,jogosDe,junta,de,todas,abrePdf,limpa,poe,carrega,grava,liga,desliga,chave,porGravar};
+g.NOM={pessoa,lugar,lerNomeacoes,naPlataforma,jogosDe,junta,de,todas,abrePdf,limpa,poe,carrega,grava,liga,desliga,chave,porGravar};
 })(globalThis);
