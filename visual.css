@@ -143,3 +143,4 @@
 .cap.prova::before{display:none}.cap.prova .em{background:none;color:var(--ink)}.cap.prova .em img{width:210px;height:210px;max-height:none;padding:20px;object-fit:contain;background:#fff;border-radius:50%;box-shadow:0 0 0 1px var(--line)}
 /* Nome da equipa no computador: encolhe para a palavra mais comprida caber numa linha. */
 @media(min-width:761px){.bal .tx{container-type:inline-size}.bal.cap h1{font-size:min(clamp(38px,5vw,70px),calc(100cqi/(var(--n)*.52)))}}
+.pj1 .ac .bt:only-child{grid-column:1/-1}
