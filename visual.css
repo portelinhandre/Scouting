@@ -144,3 +144,4 @@
 /* Nome da equipa no computador: encolhe para a palavra mais comprida caber numa linha. */
 @media(min-width:761px){.bal .tx{container-type:inline-size}.bal.cap h1{font-size:min(clamp(38px,5vw,70px),calc(100cqi/(var(--n)*.52)))}}
 .pj1 .ac .bt:only-child{grid-column:1/-1}
+@media(max-width:640px){.lu2{display:none}}
