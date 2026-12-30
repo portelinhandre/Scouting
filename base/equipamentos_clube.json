@@ -2980,5 +2980,66 @@
   ],
   "marca": "[por confirmar]",
   "equip_nota": "Fotografias da equipa feminina recebidas em dezembro de 2026, dadas como desta época. A ordem entre principal e alternativo está por confirmar."
+ },
+ {
+  "siglas": [
+   "FEM-SPE"
+  ],
+  "equipamentos": [
+   {
+    "tipo": "Principal",
+    "desc": "Camisola às listas verticais largas azuis e brancas, calções e meias pretos",
+    "camisola": {
+     "base": "#f7f8f8",
+     "manga": "#1d3fc0",
+     "gola": "#1d3fc0",
+     "centro": [
+      "#1d3fc0",
+      "#1d3fc0",
+      "#f7f8f8",
+      "#f7f8f8",
+      "#1d3fc0",
+      "#1d3fc0"
+     ]
+    },
+    "calcao": "#17171b",
+    "meias": "#17171b"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Camisola vermelha, calções e meias pretos",
+    "camisola": {
+     "base": "#d3202b",
+     "manga": "#d3202b",
+     "gola": "#d3202b"
+    },
+    "calcao": "#17171b",
+    "meias": "#17171b"
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Camisola, calções e meias amarelos",
+    "camisola": {
+     "base": "#f0d61f",
+     "manga": "#f0d61f",
+     "gola": "#f0d61f"
+    },
+    "calcao": "#f0d61f",
+    "meias": "#f0d61f"
+   },
+   {
+    "tipo": "Guarda-redes 2",
+    "desc": "Camisola cor-de-rosa; falta a cor dos calções e das meias",
+    "camisola": {
+     "base": "#ec3f93",
+     "manga": "#ec3f93",
+     "gola": "#ec3f93"
+    },
+    "calcao": null,
+    "meias": null
+   }
+  ],
+  "marca": "[por confirmar]",
+  "equip_nota": "Fotografias recebidas em dezembro de 2026, dadas como desta época. São das equipas masculinas de Sub-15 e Sub-17 do clube. A ordem entre principal e alternativo está por confirmar."
  }
 ]
