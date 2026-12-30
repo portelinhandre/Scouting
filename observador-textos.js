@@ -11,7 +11,7 @@ function mensagens(j){
 const tema=x=>O.asp(x)?['FIS','COL','AST'].includes(x.cap)?'Colocação, movimentação e colaboração':'Gestão de jogo e outros procedimentos':x.c[0]==='C'?'Exibição ou omissão de cartões':x.c==='FJ'?'Fora de jogo':'Lances nas áreas e validação de golos';
 const temas=L=>{const m=new Map;L.forEach(x=>m.set(tema(x),[...m.get(tema(x))||[],`${x.q==='A'?'':x.q+': '}${O.descreve(x)}`]));return[...m].map(([t,l])=>`${t}\n${l.map(y=>'• '+y).join('\n')}`).join('\n\n')||'Sem lances registados.'};
 /* A nota nunca pode aparecer aqui. */
-const reuniao=j=>{const L=O.ordem(j).filter(x=>!O.pendente(x));return`CORREU BEM\n\n${temas(L.filter(x=>x.d==='c'))}\n\nA MELHORAR\n\n${temas(L.filter(x=>x.d==='e'))}\n\nPARA ABRIR A CONVERSA\n\nQue lance gostavas de rever primeiro, e porquê?`};
+const reuniao=j=>{const L=O.ordem(j).filter(x=>!O.pendente(x));return`CORREU BEM\n\n${temas(L.filter(x=>x.d==='c'))}\n\nA MELHORAR\n\n${temas(L.filter(x=>x.d==='e'))}${L.some(x=>x.d==='s')?`\n\nDECISÕES SUPORTADAS\n\n${temas(L.filter(x=>x.d==='s'))}`:''}\n\nPARA ABRIR A CONVERSA\n\nQue lance gostavas de rever primeiro, e porquê?`};
 /* Se o jogo acabou depois da meia-noite, o fim é no dia seguinte ao da data. */
 function prazos(j){
  const D=j.data.split('-').map(Number),f=/^(\d\d?)[:h](\d\d)/.exec(j.fim),h=/^(\d\d?)/.exec(j.hora);if(D.length<3||!f)return null;

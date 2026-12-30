@@ -29,14 +29,13 @@ function lerRelatorio(P){
  return r}
 /* Um incidente pode trazer dois lances: "PP bem assinalado - CA por exibir a 5B". Sem certeza, o lance fica por rever. */
 const TIPO=[[/^(?:2\.?\s?º|segundo)\s*(?:CA|(?:cartão )?amarelo)\b/i,'CA2'],[/^(?:CA2B?|2CA)\b/,'CA2'],[/^(?:CA|cartão amarelo)\b/i,'CA'],[/^(?:CV|cartão vermelho)\b/i,'CV'],[/^(?:PP|(?:pontapé de )?(?:penálti|penalti|grande penalidade))\b/i,'PP'],[/^(?:FJ|fora[ -]de[ -]jogo)\b/i,'FJ'],[/^golo\b/i,'GOLO']];
-const juizo=t=>{const l=limpa(t);return/\bpor (exibir|assinalar|mostrar|marcar)|\bmal\b|errad|incorret|ma decisao|nao aceite/.test(l)?'e':/\bbem\b|boa decisao|corret|suportad|\baceite|\bcert[ao]\b/.test(l)?'c':'r'};
+const juizo=t=>{const l=limpa(t);return/suportad/.test(l)?'s':/\bpor (exibir|assinalar|mostrar|marcar)|\bmal\b|errad|incorret|ma decisao|nao aceite/.test(l)?'e':/\bbem\b|boa decisao|corret|\baceite|\bcert[ao]\b/.test(l)?'c':'r'};
 function lancesDe(x){const V=[],ini=[];x.t.split(/\s+[-–]\s+/).forEach(s=>{const k=TIPO.find(z=>z[0].test(s.trim()))?.[1];if(k)V.push({c:k,S:[s.trim()]});else(V.length?V.at(-1).S:ini).push(s.trim())});
  if(!V.length)V.push({c:'OUTR',S:ini});else V[0].antes=ini;
  return V.map(({c,S,antes=[]})=>{const todo=S.join(' - '),d=juizo(todo),l={m:x.m,ex:x.ex,c,q:'A',d,n:'',e:''},j=/\b(\d{1,2})\s?([AB])\b/.exec(todo);if(j){l.n=j[1];l.e=j[2]}
   if(d==='e'&&O.FALHAS[c])l.o=/\bpor (exibir|assinalar|mostrar|marcar)|mal anulad/.test(limpa(todo))?'om':'in';
-  if(/suportad/.test(limpa(todo)))l.k=0;
   let t=S;if(c!=='OUTR'){t=[S[0].replace(TIPO.find(z=>z[1]===c&&z[0].test(S[0]))[0],'').replace(/^\s*(bem|mal|por|foi|corretamente|incorretamente)?\s*(assinalad[oa]|exibid[oa]|mostrad[oa]|marcad[oa]|validad[oa]|anulad[oa]|exibir|assinalar|mostrar|marcar)?\s*/i,'').replace(/^(?:ao? )?(?:n\.?º ?)?\d{1,2}\s?[AB]\b[\s,]*/,''),...S.slice(1)]}
-  l.t=[...antes,...t].map(z=>z.trim()).filter(Boolean).join(' - ');return l})}
+  l.t=[...antes,...t].map(z=>z.trim()).filter(z=>z&&!(d==='s'&&/^decisao suportada\.?$/.test(limpa(z)))).join(' - ');return l})}
 /* Põe o relatório no jogo. Troca só o que é do árbitro: os registos dos assistentes ficam. */
 function aplica(j,r,nota){
  j.ev=j.ev.filter(x=>x.q!=='A');if(r.dif[0]>=0)j.dif[0]=r.dif[0];if(r.dif[1]>=0)j.dif[1]=r.dif[1];j.mot=[[],[]];delete j.ed.A;delete j.nota.A;if(j.rel)delete j.rel.A;

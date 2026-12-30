@@ -14,12 +14,12 @@ const PONTO={'Acompanhamento das jogadas':'B2','Colocação nas bolas paradas':'
 /* Em que ponto do formulário entra cada registo. */
 const ponto=x=>O.asp(x)?PONTO[x.t]||{GES:'A1',TEC:'A2',DIS:'A3',FIS:'B1',COL:'C1',AST:'A3'}[x.cap]:arb(x.q)?DISC.includes(x.c)?'A3':'A2':x.c==='FJ'?'A1':'A2';
 const seus=(j,q)=>O.ordem(j).filter(x=>x.q===q&&!O.pendente(x)),lances=(j,q)=>seus(j,q).filter(x=>!O.asp(x));
-const pesa=x=>!!x.k&&(x.d==='e'?x.c!=='OUTR':!['CA','OUTR'].includes(x.c)),min=x=>O.minuto(x)+"'",jog=x=>x.n?x.n+(x.e||''):x.e?'equipa '+x.e:'';
+const pesa=x=>!!x.k&&x.d!=='s'&&(x.d==='e'?x.c!=='OUTR':!['CA','OUTR'].includes(x.c)),min=x=>O.minuto(x)+"'",jog=x=>x.n?x.n+(x.e||''):x.e?'equipa '+x.e:'';
 const e=L=>L.join(', ').replace(/, ([^,]*)$/,' e $1'),baixa=t=>t&&(/^[A-ZÀ-Ú]{2}/.test(t)?t:t[0].toLowerCase()+t.slice(1)),alta=t=>t&&t[0].toUpperCase()+t.slice(1),fim=t=>/[.!?]$/.test(t)?t:t+'.';
 const ondeJog=x=>jog(x)?(DISC.includes(x.c)?' a ':', ')+jog(x):'';
 /* Folha de rosto: decisões com peso. Os amarelos bem mostrados não são incidentes. */
 const siglas=t=>t.replace(/Penálti/,'PP').replace(/2\.º cartão amarelo/i,'2.º CA').replace(/Cartão amarelo/,'CA').replace(/Cartão vermelho/,'CV');
-const incidentes=(j,q)=>lances(j,q).filter(x=>!(x.c==='CA'&&x.d==='c')).map(x=>({id:x.id,min:O.minuto(x),t:x.c==='OUTR'?`${alta(x.t)||'[descreve o lance]'}${jog(x)?` (${jog(x)})`:''} - ${x.d==='c'?'Decisão aceite':'Decisão errada'}`:`${siglas(O.nome(x))}${ondeJog(x)}${x.t?' - '+x.t:''}`}));
+const incidentes=(j,q)=>lances(j,q).filter(x=>!(x.c==='CA'&&x.d==='c')).map(x=>({id:x.id,min:O.minuto(x),t:x.c==='OUTR'?`${alta(x.t)||'[descreve o lance]'}${jog(x)?` (${jog(x)})`:''} - ${{c:'Decisão aceite',s:'Decisão suportada'}[x.d]||'Decisão errada'}`:x.d==='s'?`${siglas(O.COD[x.c])}${ondeJog(x)}${x.t?' - '+x.t:''} - Decisão suportada`:`${siglas(O.nome(x))}${ondeJog(x)}${x.t?' - '+x.t:''}`}));
 /* Cruzes: basta uma falha com impacto para −; + só com o que valorizou a nota. Um erro com impacto do árbitro põe também − em A1. */
 function cruzAuto(j,q,p){const L=seus(j,q).filter(pesa),em=L.filter(x=>ponto(x)===p);
  if(em.some(x=>x.d==='e')||arb(q)&&p==='A1'&&L.some(x=>x.d==='e'&&!O.asp(x))||j.ed[q]&&(arb(q)?['A1','A2']:['A2']).includes(p))return'e';return em.length?'c':'n'}
@@ -31,12 +31,13 @@ const grau=n=>O.GRAUS[n].toLowerCase();
 const dif=j=>{const[a,b]=j.dif,m=i=>j.dif[i]?` (${e(j.mot[i].map(x=>x.toLowerCase()))||'[motivos]'})`:'';return a===b&&m(0)===m(1)?`Classifiquei ambas as partes como ${grau(a)}${m(0)}.`:`Classifiquei a 1.ª parte como ${grau(a)}${m(0)} e a 2.ª parte como ${grau(b)}${m(1)}.`};
 /* Descrição de cada lance (DS), a completar pelo observador. */
 const ds=(j,x)=>{const disc=x.c==='PP'&&!/\bC[AV]\b|cart|disciplin|advert|expuls/i.test(x.t)&&!lances(j,x.q).some(y=>DISC.includes(y.c)&&y.m===x.m&&y.ex===x.ex);
- return`${ponto(x)} - ${min(x)} - ${x.c==='OUTR'?alta(x.t)||'[Descreve o lance]':O.nome(x)+ondeJog(x)+(x.t?': '+x.t:'')}. ${x.t.length>60?'':'[Descreve: como começou, onde foi e quem participou.] '}${disc?'[Indica a sanção disciplinar ou porque não houve.] ':''}Decisão ${x.d==='c'?'correta':'errada'}.`.replace(/\.\. /,'. ')};
+ return`${ponto(x)} - ${min(x)} - ${x.c==='OUTR'?alta(x.t)||'[Descreve o lance]':(x.d==='s'?O.COD[x.c]:O.nome(x))+ondeJog(x)+(x.t?': '+x.t:'')}. ${x.t.length>60?'':'[Descreve: como começou, onde foi e quem participou.] '}${disc?'[Indica a sanção disciplinar ou porque não houve.] ':''}Decisão ${{c:'correta',s:'suportada'}[x.d]||'errada'}.`.replace(/\.\. /,'. ')};
 function aspetos(j,q,cap){const G=new Map;seus(j,q).filter(x=>O.asp(x)&&ponto(x)[0]===cap).forEach(x=>{const k=ponto(x)+(x.m?' - '+min(x):'')+'|'+x.d;G.set(k,[...G.get(k)||[],baixa(x.t)])});
  return[...G].sort(([a],[b])=>a<b?-1:1).map(([k,l])=>{const[p,d]=k.split('|');return`${p} - ${d==='c'?'Esteve bem':'A melhorar'}: ${e(l)}.${d==='c'?'':` [Dá um exemplo${p.includes("'")?'':', com o minuto'}.]`}`})}
 const fora=(j,q,cap)=>form(q)[cap][1].map((_,i)=>cap+(i+1)).filter(p=>cruz(j,q,p)!=='n');
 const geral=(j,q,cap,t)=>{const f=fora(j,q,cap);return`${t} dentro do expectável${f.length?`, com exceção do descrito em ${e(f)}`:''}.`};
-const aceite=x=>x.c==='OUTR'&&x.d==='c';
+/* Os lances aceites e as decisões suportadas descrevem-se no D. */
+const aceite=x=>x.c==='OUTR'&&x.d==='c'||x.d==='s';
 const RASC={
  A(j,q){const L=lances(j,q),ca=L.filter(x=>x.c==='CA'&&x.d==='c'),D=L.filter(x=>!(arb(q)&&aceite(x))&&!ca.includes(x)).sort((a,b)=>ponto(a)<ponto(b)?-1:ponto(a)>ponto(b)?1:0),P=L.filter(pesa),A=aspetos(j,q,'A'),de=p=>[...A.filter(t=>t.startsWith(p)),...D.filter(x=>ponto(x)===p).map(x=>ds(j,x))];
   if(!arb(q))return[geral(j,q,'A','O assistente esteve'),...[1,2,3,4,5,6].flatMap(n=>de('A'+n))].join('\n\n');
@@ -47,7 +48,7 @@ const RASC={
  D(j,q){const L=lances(j,q),[a,b]=j.dif,o=arb(q)?'o árbitro':'o assistente',bem=L.filter(x=>x.d==='c'&&pesa(x)),mal=L.filter(x=>x.d==='e'&&x.k),am=seus(j,q).filter(x=>O.asp(x)&&x.d==='e').map(x=>baixa(x.t));
   return[`Num jogo de dificuldade ${a===b?grau(a):`${grau(a)} na 1.ª parte e ${grau(b)} na 2.ª`}, ${o} apresentou um desempenho [escreve aqui a tua apreciação].`,
    ...(bem.length?[`Como elemento positivo, ${bem.length===1?'destaca-se a decisão':'destacam-se as decisões'} aos ${e(bem.map(x=>`${min(x)} (${ponto(x)})`))}.`]:[]),...mal.map(x=>`Aos ${min(x)} (${ponto(x)}), [explica o que devia ter feito para evitar o erro].`),
-   ...(arb(q)?L.filter(aceite).map(x=>`${min(x)} - ${alta(x.t)||'[descreve o lance]'}${jog(x)?` (${jog(x)})`:''}. Decisão aceite.`):[]),...(am.length?[`Deve trabalhar: ${e(am)}. [Escreve os conselhos.]`]:[]),
+   ...(arb(q)?L.filter(aceite).map(x=>`${min(x)} - ${x.c==='OUTR'?alta(x.t)||'[descreve o lance]':O.COD[x.c]+(x.t?': '+x.t:'')}${jog(x)?` (${jog(x)})`:''}. Decisão ${x.d==='s'?'suportada':'aceite'}.`):[]),...(am.length?[`Deve trabalhar: ${e(am)}. [Escreve os conselhos.]`]:[]),
    'Em conclusão, [dificuldades sentidas na direção do jogo, como as ultrapassou e o que deve trabalhar].'].join('\n\n')},
  pos(j,q){const S=seus(j,q).filter(x=>x.d==='c');return[...new Set([...S.filter(x=>O.asp(x)&&x.k).map(x=>x.t),...S.filter(x=>!O.asp(x)&&pesa(x)).map(x=>`${siglas(O.nome(x))} aos ${min(x)}`),...S.filter(x=>O.asp(x)&&!x.k).map(x=>x.t)])].slice(0,3).join('\n')},
  mel(j,q){const S=seus(j,q).filter(x=>x.d==='e'&&x.k);return[...new Set([...S.filter(x=>!O.asp(x)).map(x=>`${siglas(O.nome(x))} aos ${min(x)}`),...S.filter(O.asp).map(x=>x.t)])].slice(0,3).join('\n')||SEMMEL},
