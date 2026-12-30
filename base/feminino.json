@@ -755,8 +755,8 @@
   ]
  },
  "notas": {
-  "MAR": "Sporting e Marítimo trocaram a ordem das duas voltas: o jogo da 11.ª jornada, em casa do Sporting, já se disputou em setembro.",
-  "SCP": "Sporting e Marítimo trocaram a ordem das duas voltas: o jogo da 11.ª jornada, em casa do Sporting, já se disputou em setembro.",
+  "MAR": "Sporting e Marítimo trocaram a ordem das duas voltas: o jogo da 11.ª jornada, em casa do Sporting, já se disputou em setembro. O jogo em atraso da 2.ª jornada, Marítimo–Sporting, está apontado para 7 de fevereiro. A data está por confirmar.",
+  "SCP": "Sporting e Marítimo trocaram a ordem das duas voltas: o jogo da 11.ª jornada, em casa do Sporting, já se disputou em setembro. O jogo em atraso da 2.ª jornada, Marítimo–Sporting, está apontado para 7 de fevereiro. A data está por confirmar.",
   "REAL": "O jogo da 6.ª jornada com o Sporting B foi interrompido a 21 de novembro e concluído a 8 de dezembro.",
   "SCPB": "O jogo da 6.ª jornada com o Real foi interrompido a 21 de novembro e concluído a 8 de dezembro.",
   "SET": "O clube entrou na prova pela desistência do Damaiense.",
@@ -1346,10 +1346,10 @@
    "marcados": [
     {
      "j": 2,
-     "data": null,
+     "data": "2027-02-07",
      "casa": "MAR",
      "fora": "SCP",
-     "hora": null
+     "hora": "15h00"
     },
     {
      "j": 3,

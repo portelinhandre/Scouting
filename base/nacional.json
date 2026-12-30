@@ -793,6 +793,8 @@
   ]
  },
  "notas": {
+  "SCB": "O jogo em atraso da 9.ª jornada, Juv. Évora–Santa Clara B, está apontado para 24 de fevereiro. A data está por confirmar.",
+  "JUV": "O jogo em atraso da 9.ª jornada, Juv. Évora–Santa Clara B, está apontado para 24 de fevereiro. A data está por confirmar.",
   "DEZ": "Em novembro, o Conselho de Disciplina da FPF desclassificou o clube e suspendeu-o por um ano. O tribunal suspendeu a execução dessas sanções (Correio de Sintra, 30/11/2026) e a equipa continua em prova.",
   "PAR": "Já garantiu um lugar na fase de subida.",
   "SJV": "O treinador Sandro Raniere saiu em novembro. O sucessor está por confirmar.",
@@ -6509,8 +6511,8 @@
      "j": 9,
      "casa": "JUV",
      "fora": "SCB",
-     "data": null,
-     "hora": null
+     "data": "2027-02-24",
+     "hora": "19:00"
     }
    ]
   }
