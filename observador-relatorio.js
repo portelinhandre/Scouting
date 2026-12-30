@@ -62,8 +62,8 @@ const CZ={c:'+',n:'Expectável',e:'−'},TIT={pos:'3 - Fatores positivos',mel:'3
 function tudo(j,q){const I=incidentes(j,q),d=j.rd||{};return[`RELATÓRIO - ${O.QUEM[q].toUpperCase()}${j.nomes[q]?': '+j.nomes[q]:''}`,`${j.casa} – ${j.fora}${j.res?', '+j.res:''}\nNota: ${O.n2(O.notaFinal(j,q).v)}\nGrau de dificuldade: 1.ª parte ${grau(j.dif[0])}, 2.ª parte ${grau(j.dif[1])}`,`INCIDENTES\n${I.length?I.map(x=>`${x.min} - ${x.t}`).join('\n'):SEM}`,...(d.a1||d.a2?[`Tempo adicional: 1P ${d.a1||'-'}, 2P ${d.a2||'-'}`]:[]),
  ...partes(q).map(k=>{const F=form(q)[k];return`${F?F[0]:TIT[k]}\n${F&&F[1].length?F[1].map((t,i)=>`${k+(i+1)}: ${CZ[cruz(j,q,k+(i+1))]}`).join(', ')+'\n':''}\n${texto(j,q,k)}`})].join('\n\n')}
 
-/* Revisão pelas falhas que a AFS desconta ao observador. {k: parte, t: o que falta, v: desconto} */
-function revisao(j,q){const R=[],p=(k,t,v)=>R.push({k,t,v}),n=O.notaFinal(j,q),L=lances(j,q),S=seus(j,q),X=Object.fromEntries(partes(q).map(k=>[k,texto(j,q,k)])),caps=Object.keys(form(q)),D=arb(q)?'D':'B',ant=caps.filter(k=>k!==D).map(k=>X[k]).join('\n').replace(/^A1 - O jogo teve lances com impacto.*$/m,'');
+/* Revisão pelas falhas que a AFS desconta ao observador. {k: parte, t: o que falta, v: desconto, n: quantos pontos} */
+function revisao(j,q){const R=[],p=(k,t,v,n=1)=>R.push({k,t,v,n}),n=O.notaFinal(j,q),L=lances(j,q),S=seus(j,q),X=Object.fromEntries(partes(q).map(k=>[k,texto(j,q,k)])),caps=Object.keys(form(q)),D=arb(q)?'D':'B',ant=caps.filter(k=>k!==D).map(k=>X[k]).join('\n').replace(/^A1 - O jogo teve lances com impacto.*$/m,'');
  const tem=(t,m)=>new RegExp(`(^|[^\\d+])${m.replace('+','\\+')}(?![\\d+])`).test(t),val=k=>k===D?.025:.01;
  const pend=j.ev.filter(x=>x.q===q&&O.pendente(x)).length,mal=L.filter(x=>x.d==='e'&&x.k&&x.c!=='OUTR'),areas=S.filter(x=>O.asp(x)&&x.d==='e').length,pede={8.3:1,8.25:3,8.15:4,8:4}[n.v];
  if(pend)p('nota',pend===1?'Há 1 lance por decidir.':`Há ${pend} lances por decidir.`,.05);
@@ -73,7 +73,7 @@ function revisao(j,q){const R=[],p=(k,t,v)=>R.push({k,t,v}),n=O.notaFinal(j,q),L
  L.filter(x=>x.c==='CA'&&x.d==='e'&&!x.k).forEach(x=>p('A',`Explica porque o amarelo errado aos ${min(x)} não desceu a nota.`,.01));
  if(j.ed[q]&&!/direito/i.test(ant))p('A','O erro de direito não está descrito.',.01);
  if(arb(q)&&[0,1].some(i=>j.dif[i]&&!j.mot[i].length))p('A','Falta escolher, em Nota, os motivos da parte difícil.',.01);
- caps.concat('pos','mel','inf').forEach(k=>{const b=(X[k].match(/\[[^\]]+\]/g)||[]).length,F=form(q)[k];if(!X[k].trim()&&k!=='inf')p(k,'Está por preencher.',val(k));else if(b)p(k,b===1?'Falta completar 1 ponto entre parênteses retos.':`Falta completar ${b} pontos entre parênteses retos.`,val(k));
+ caps.concat('pos','mel','inf').forEach(k=>{const b=(X[k].match(/\[[^\]]+\]/g)||[]).length,F=form(q)[k];if(!X[k].trim()&&k!=='inf')p(k,'Está por preencher.',val(k));else if(b)p(k,b===1?'Falta completar 1 ponto entre parênteses retos.':`Falta completar ${b} pontos entre parênteses retos.`,val(k),b);
   if(F)F[1].forEach((_,i)=>{const c=k+(i+1),v=cruz(j,q,c);if(v!=='n'&&!new RegExp(`${k}\\.?\\s?${i+1}(?!\\d)`).test(X[k]))p(k,`A cruz ${CZ[v]} em ${c} não está explicada no texto.`,.01);if(v!=='e'&&cruzAuto(j,q,c)==='e')p(k,`Há uma falha com impacto em ${c}, mas a cruz não está em −.`,.01)});
   if((k==='pos'||k==='mel')&&X[k].split('\n').filter(t=>t.trim()).length>3)p(k,'O formulário só tem três linhas.',.01)});
  L.filter(x=>!(x.c==='CA'&&x.d==='c')&&!tem(aceite(x)?ant+'\n'+X[D]:ant,O.minuto(x))).forEach(x=>p(arb(q)&&aceite(x)?'D':ponto(x)[0],`O lance aos ${min(x)} não aparece ${aceite(x)?'no texto':'descrito'}.`,.01));
