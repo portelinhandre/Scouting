@@ -425,4 +425,5 @@ A plataforma é para árbitros prepararem jogos. Escreve sempre com neutralidade
 - Fonte: Jornal de Desporto (feed do blogue). Não abrir os sites da FPF nem da AF Setúbal.
 - Nunca escrever `taca` à mão em `base/clubes.json`: é calculado. A Taça não entra nos números do campeonato.
 - O mesmo jogo pode existir no campeonato e na Taça: por isso o link leva a data (`#jogo/PES/USA/2027-04-25`). Sem data, abre o primeiro por jogar.
+- Fichas dos jogos: `base/taca_fichas.json`, lidas no Jornal de Desporto, no formato de `base/jogos.json` mas sem data nem resultado (vêm de `taca_afs.json`). Chave CASA-FORA nos grupos e `E1` a `E15` nas eliminatórias. `em_campo` é o resultado em campo quando o oficial é outro; `sem_ficha` quando não há ficha. O motor confirma os onzes e que os marcadores dão o resultado; um golo sem autor leva `nome` e `min` a null. Usa a grafia dos nomes das fichas do campeonato. Rota `#ta-casa-fora`. Falta a ficha do Vinhense–Alcochetense.
 - Os jogos da Taça entram nas nomeações e no caderno do observador (`NOM.jogosDe(provas, taça)`).

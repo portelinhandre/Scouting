@@ -62,7 +62,7 @@ function completa(j,d){const N={A:d.nomes?.A||d.arbitro,AA1:d.nomes?.AA1,AA2:d.n
  if(dif.length&&confirm(`As nomeações trazem dados diferentes dos que tens:\n\n${dif.map(([k,t,o,v])=>`${t}: ${o[k]} → ${v}`).join('\n')}\n\nQueres atualizar?`))dif.forEach(([k,,o,v])=>o[k]=v);J=j;guarda()}
 const novoId=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6),pede=()=>navigator.storage?.persist?.().catch(()=>{});
 function carrega(){if(PJ?.length)return;Promise.all([fetch('dados.json').then(r=>r.json()),NOM.carrega()]).then(([d])=>{const a=dia(-21),b=dia(35);
- const T=NOM.jogosDe(d.provas,(d.fase3||[]).find(f=>f.id==='taca-afs')).filter(g=>g.data>=a&&g.data<=b).map(g=>({...g,hora:g.hora.replace('h',':')})).sort((x,y)=>x.data<y.data?-1:x.data>y.data?1:0);PJ=[...d.provas,...(d.fase3||[]).map(f=>({id:f.id,prova:f.titulo}))].map(p=>({id:p.id,nome:p.prova,jogos:T.filter(g=>g.pid===p.id)}));
+ const T=NOM.jogosDe(d.provas,(d.fase3||[]).find(f=>f.id==='taca-afs')).filter(g=>(g.data>=a||g.pid==='taca-afs')&&g.data<=b).map(g=>({...g,hora:g.hora.replace('h',':')})).sort((x,y)=>x.data<y.data?-1:x.data>y.data?1:0);PJ=[...d.provas,...(d.fase3||[]).map(f=>({id:f.id,prova:f.titulo}))].map(p=>({id:p.id,nome:p.prova,jogos:T.filter(g=>g.pid===p.id)}));
  if($('esc'))$('esc').innerHTML=escolha()}).catch(()=>{PJ=[];if($('esc'))$('esc').innerHTML=escolha()})}
 const lerForm=(f,j)=>{const d=new FormData(f);for(const k of['casa','fora','data','hora','campo','prova','numero','cat','obs'])j[k]=String(d.get(k)||'').trim();for(const k of['A','AA1','AA2'])j.nomes[k]=String(d.get(k)||'').trim();return j};
 

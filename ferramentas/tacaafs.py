@@ -18,10 +18,20 @@ def conta(eq,J):
     return sorted(T.values(),key=lambda r:(-r['pts'],r['gs']-r['gm'],-r['gm']))
 def taca(nomes):
     """nomes: {sigla:{nome,curto}} das equipas distritais."""
-    B=json.load(open(R/'base/taca_afs.json'));S=[];cl={};n=lambda t:nomes[t]['curto']
+    B=json.load(open(R/'base/taca_afs.json'));FX=json.load(open(R/'base/taca_fichas.json'));FI={};S=[];cl={};n=lambda t:nomes[t]['curto']
+    def fic(k,x,**m):
+        # Ficha do jogo, no mesmo formato das fichas do campeonato. Chaves: CASA-FORA nos grupos, E1 a E15 nas eliminatórias.
+        q=FX.get(k)
+        if not q: return
+        c,f=x['casa'],x['fora'];h=('ta-e%d-'%x['n'] if x.get('n') else 'ta-')+(c+'-'+f).lower();g=q.get('em_campo') or x['golos'];q={a:b for a,b in q.items() if a!='em_campo'}
+        for t in(c,f):
+            assert not q['marcadores'] or q.get('incompleta') or sum(y['eq']==t for y in q['marcadores'])==g[t==f],('os marcadores não dão o resultado',k)
+            o=q['onzes'].get(t);assert not o or len(o['titulares'])==11 and len(set(o['titulares']+o['suplentes']))==11+len(o['suplentes']),('onze errado',k,t)
+        x['id']=h;FI[h]=dict(j=x['j'],data=x['data'],casa=c,fora=f,golos=g,**m,**({'of':x['golos']} if g!=x['golos'] else {}),**q)
     for s,eq in B['series'].items():
         J=[dict(j=j,data=d,casa=c,fora=f,golos=B['oficial'].get(c+'-'+f) or g) for q,j,d,c,f,g in B['jogos'] if q==s]
         assert len(J)==len(eq)*(len(eq)-1)//2 and {frozenset((x['casa'],x['fora'])) for x in J}=={frozenset((a,b)) for a in eq for b in eq if a!=b},'série '+s
+        for x in J: fic(x['casa']+'-'+x['fora'],x,s='Série '+s)
         T=conta(eq,J)
         for i,r in enumerate(T): cl[r['t']]=(s,i+1,r)
         S.append(dict(nome='Série '+s,texto='Uma só volta. Passaram as duas primeiras e os quatro melhores terceiros das seis séries.',tabela=T,jogos=J,**({'nota':B['notas'][s]} if s in B['notas'] else {})))
@@ -46,6 +56,7 @@ def taca(nomes):
             if len(A)==len(Z)==1:
                 x=dict(j=0,n=k,r=e['nome'],data=e['data'],casa=A[0],fora=Z[0],golos=g[:2] if g else None)
                 if g and len(g)>2: x['obs']=f"{n(g[2])} passou"+(f", {g[3]}" if len(g)>3 else '')+'.'
+                if g: fic('E%d'%k,x,r=e['nome'])
                 JG.append(x)
                 for t in(A[0],Z[0]): por[t].append(x)
             L.append(dict(n=k,a=A,b=Z,**({'v':ven[k][0]} if g else {})))
@@ -53,14 +64,14 @@ def taca(nomes):
     el=dict(nome='Eliminatórias',elim=1,texto='Cada eliminatória é num só jogo. A 1.ª joga-se a 31 de janeiro, às 14h30, salvo nos campos com iluminação aprovada, onde a hora pode ser outra.',tabela=[],jogos=JG,caminho=CA)
     gr=lambda t:f"{cl[t][1]}.º na Série {cl[t][0]}"
     F=dict(id='taca-afs',de='1',nome='Taça AF Setúbal',curto='Taça AF Setúbal',titulo='Taça AF Setúbal',lead='Taça Joaquim José Sousa Marques.',texto='',
-        eq={t:dict(nome=nomes[t]['nome'],curto=n(t),sig=t,emblema=True,serie=cl[t][0],leg=gr(t)) for t in sorted(cl,key=lambda t:(cl[t][1],co(t)))},series=[el]+S)
+        eq={t:dict(nome=nomes[t]['nome'],curto=n(t),sig=t,emblema=True,serie=cl[t][0],leg=gr(t)) for t in sorted(cl,key=lambda t:(cl[t][1],co(t)))},series=[el]+S,fichas=FI)
     # Percurso de cada equipa, para a página da equipa e o ficheiro
     TQ={}
     for t in cl:
         r=cl[t][2];L=[]
         for x in sorted((x for y in S for x in y['jogos'] if t in(x['casa'],x['fora']) and x['golos']),key=lambda x:x['data'])+[x for x in por[t] if x['golos']]:
             c=x['casa']==t;a,b=x['golos'] if c else x['golos'][::-1]
-            L.append([dc(x['data']),n(x['fora'] if c else x['casa'])+(' (casa)' if c else ' (fora)'),f"{a}–{b}",'V' if a>b else 'D' if a<b else 'E'])
+            L.append([dc(x['data']),n(x['fora'] if c else x['casa'])+(' (casa)' if c else ' (fora)'),f"{a}–{b}",'V' if a>b else 'D' if a<b else 'E']+([x['id']] if x.get('id') else []))
         pr=[x for x in por[t] if not x['golos']]
         if pr: x=pr[0];sg=f"{x['r']}: {n(x['casa'])} – {n(x['fora'])}, {dl(x['data'])}."
         elif por[t]: sg=f"{por[t][-1]['r']}: {por[t][-1].get('obs') or 'último jogo na prova.'}" if ven[15]!=[t] else 'Ganhou a Taça.'
