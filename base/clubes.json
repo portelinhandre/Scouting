@@ -377,37 +377,7 @@
    }
   ],
   "marca": "Adidas",
-  "equip_nota": "Loja oficial da Desportiva, camisolas 26/27. Os de guarda-redes estão na loja com etiqueta de formação. Calção e meias do principal: kit de competição da formação, na mesma loja. Calção do alternativo: recolha para a plataforma, dezembro de 2026.",
-  "taca": {
-   "titulo": "Taça AF Setúbal: 1.º na Série D, com 15–0 em golos",
-   "jogos": [
-    [
-     "30 ago.",
-     "Pinhalnovense (casa)",
-     "6–0",
-     "V"
-    ],
-    [
-     "5 set.",
-     "Alcochetense (fora)",
-     "1–0",
-     "V"
-    ],
-    [
-     "13 set.",
-     "Vinhense (casa)",
-     "5–0",
-     "V"
-    ],
-    [
-     "27 set.",
-     "CO Montijo (fora)",
-     "3–0",
-     "V"
-    ]
-   ],
-   "seguinte": "1.ª eliminatória: Cova da Piedade – Barreirense, 31 de janeiro de 2027, 15h00."
-  }
+  "equip_nota": "Loja oficial da Desportiva, camisolas 26/27. Os de guarda-redes estão na loja com etiqueta de formação. Calção e meias do principal: kit de competição da formação, na mesma loja. Calção do alternativo: recolha para a plataforma, dezembro de 2026."
  },
  "CIN": {
   "nome": "UF Comércio e Indústria",

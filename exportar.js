@@ -55,7 +55,7 @@ function diapositivos(c,{G,D,t,camisas,emb}){
  const placar=(k1,k2,meio,y,h)=>{const W=2.3,L=(13.333-W)/2,m=Math.min(1.3,h*.64);[[k1,0],[k2,L+W]].forEach(([k,x],i)=>{c.caixa(x,y,L,h,cor(k));const X=i?x+.35:x+L-.35-m;mosaico(k,X,y+(h-m)/2,m);c.texto(TT(k).curto,i?X+m+.25:.4,y+.1,L-m-.95,h-.2,{t:1,s:36,c:BR,v:'m',a:i?'l':'r'})});c.texto(meio,L,y,W,h,{t:1,s:60,a:'c',v:'m',uma:1})};
 
  /* Próximo jogo: o da prova ou, se já houver, o da fase seguinte. */
- let n=e.proximos[0],dep=e.proximos.slice(1,3);
+ const PT=window.proxT?.(t,e)||e.proximos;let n=PT[0],dep=PT.slice(1,3);
  if(F){const L=e.f3.jogos.filter(g=>!g.golos&&(!g.data||g.data>=F.atualizado)).map(g=>({...g,casa:g.casa===t,adv:g.casa===t?g.fora:g.casa})).sort((x,y)=>(x.data||'9')<(y.data||'9')?-1:1);n=L[0];dep=L.slice(1,3)}
  const depois=dep.length?'Depois: '+dep.map(x=>`${TT(x.adv).curto} (${x.casa?'casa':'fora'}${x.data?', '+dc(x.data):''})`).join(' e ')+'.':'',lugar=k=>{const q=E[k];if(!q)return '';const z=q.agora||q.reg;return [q.pos&&q.pos+'.º lugar',z.pts!=null&&pl(z.pts,'ponto','pontos')].filter(Boolean).join(', ')};
 
@@ -69,7 +69,7 @@ function diapositivos(c,{G,D,t,camisas,emb}){
 
  /* 2. Resumo */
  {pag('Resumo',`${D.prova}, ${G.epoca}`);const X=LX,w=4.1;c.caixa(X,1.75,w,4.35,C1);c.caixa(X,1.75,.14,4.35,C2);c.texto('Próximo jogo',X+.4,1.93,w-.6,.35,{b:1,s:15,c:BR,v:'m'});
- if(n){mosaico(n.adv,X+.4,2.42,1.05);c.texto(TT(n.adv).curto,X+1.62,2.42,w-1.8,.68,{t:1,s:26,c:BR,v:'b'});c.texto(lugar(n.adv),X+1.62,3.13,w-1.8,.34,{s:13,c:BR,uma:1});c.texto((n.data?dl(n.data):'Data por confirmar')+(n.hora?', '+n.hora:''),X+.4,3.68,w-.6,.35,{b:1,s:16,c:BR,uma:1});c.texto(`${n.casa?'Em casa':'Fora'}${n.j?`, ${n.j}.ª jornada`:''}${F?` da ${F.nome}`:''}\n${n.campo||'Campo por confirmar'}`,X+.4,4.06,w-.6,1.05,{s:14,c:BR});c.caixa(X+.4,5.2,w-.7,.01,BR);c.texto(depois||'Jogos seguintes por confirmar.',X+.4,5.3,w-.7,.65,{s:13,c:BR})}else c.texto(D.seguinte||'Por confirmar.',X+.4,2.5,w-.7,1.4,{s:16,c:BR});
+ if(n){mosaico(n.adv,X+.4,2.42,1.05);c.texto(TT(n.adv).curto,X+1.62,2.42,w-1.8,.68,{t:1,s:26,c:BR,v:'b'});c.texto(lugar(n.adv),X+1.62,3.13,w-1.8,.34,{s:13,c:BR,uma:1});c.texto((n.data?dl(n.data):'Data por confirmar')+(n.hora?', '+n.hora:''),X+.4,3.68,w-.6,.35,{b:1,s:16,c:BR,uma:1});c.texto(`${n.casa?'Em casa':'Fora'}${n.tc?', '+n.tc:''}${n.j?`, ${n.j}.ª jornada`:''}${F?` da ${F.nome}`:''}\n${n.campo||'Campo por confirmar'}`,X+.4,4.06,w-.6,1.05,{s:14,c:BR});c.caixa(X+.4,5.2,w-.7,.01,BR);c.texto(depois||'Jogos seguintes por confirmar.',X+.4,5.3,w-.7,.65,{s:13,c:BR})}else c.texto(D.seguinte||'Por confirmar.',X+.4,2.5,w-.7,1.4,{s:16,c:BR});
  [['Como joga',e.fortes.length?e.fortes:['Ainda nada se destaca nos números.']],['A ter em conta',e.vigiar.length?e.vigiar:['Nada a assinalar nos números.']]].forEach(([k,L],i)=>{const Y=LX+w+.45+i*3.72,v=3.45;barra(k,Y,1.72,v);c.caixa(Y,2.15,v,.03,C1);lista(L,Y,2.2,v,3.9,(z,x,y,W,h)=>c.texto(z,x,y+.04,W,h-.08,{s:14,v:'m'}),.7)});
  if(e.distancia)c.texto(e.distancia,LX,6.28,LW,.32,{b:1,s:15,uma:1});if(e.nota)c.texto(e.nota,LX,e.distancia?6.62:6.3,LW-.6,.62,{s:12,c:MUT})}
 
@@ -146,7 +146,7 @@ function diapositivos(c,{G,D,t,camisas,emb}){
  const X=LX+(f.adv.length?w+.5:0),W=LW-(f.adv.length?w+.5:0);if(J.length){barra(J.some(g=>g.golos)?'Jogos':'Próximos jogos',X,2.2,W);c.caixa(X,2.6,W,.035,C1);lista(J,X,2.66,W,4.3,(g,x,Y,Q,h)=>{const s=Math.min(.36,h-.08),m=x+.95+(Q-.95)/2;c.texto(g.data?dc(g.data):g.j?'J'+g.j:'',x,Y,.9,h,{s:12,c:MUT,v:'m',uma:1});c.texto(TT(g.casa).curto,x+.9,Y,m-x-1.85,h,{s:13.5,b:1,a:'r',v:'m',uma:1});c.img(emb[g.casa],m-.85,Y+(h-s)/2,s,s);c.texto(g.golos?g.golos.join('–'):g.hora||'vs',m-.45,Y,.9,h,{t:g.golos||g.hora?1:0,s:g.golos||g.hora?17:13,c:g.golos||g.hora?INK:MUT,a:'c',v:'m',uma:1});c.img(emb[g.fora],m+.5,Y+(h-s)/2,s,s);c.texto(TT(g.fora).curto,m+.95,Y,x+Q-m-.95,h,{s:13.5,b:1,v:'m',uma:1})},.56)}}
 
  /* 14. Próximo jogo */
- if(n){const[k1,k2]=n.casa?[t,n.adv]:[n.adv,t];np++;c.slide(BR);placar(k1,k2,n.hora||'vs',0,3);c.caixa(0,3.05,13.333,.7,NOITE);c.texto(`Próximo jogo. ${n.j?n.j+'.ª jornada'+(F?` da ${F.nome}`:'')+', ':''}${n.data?dl(n.data):'data por confirmar'}`,LX,3.05,LW,.7,{b:1,s:18,c:BR,a:'c',v:'m',uma:1});
+ if(n){const[k1,k2]=n.casa?[t,n.adv]:[n.adv,t];np++;c.slide(BR);placar(k1,k2,n.hora||'vs',0,3);c.caixa(0,3.05,13.333,.7,NOITE);c.texto(`Próximo jogo. ${n.tc?n.tc+', ':''}${n.j?n.j+'.ª jornada'+(F?` da ${F.nome}`:'')+', ':''}${n.data?dl(n.data):'data por confirmar'}`,LX,3.05,LW,.7,{b:1,s:18,c:BR,a:'c',v:'m',uma:1});
  [k1,k2].forEach((k,i)=>{const q=E[k],X=LX+i*(LW/2+.15),W=LW/2-.15;c.caixa(X,4.15,W,1.75,ALT);c.caixa(X,4.15,W,.08,cor(k));c.texto(TT(k).curto,X+.25,4.32,W-.5,.4,{t:1,s:20,v:'m',uma:1});if(q){const z=q.agora||q.reg;c.texto([lugar(k),z.gm!=null&&`golos ${gl(z)}`].filter(Boolean).join(', ')+(F?' na primeira fase':''),X+.25,4.75,W-.5,.35,{s:15,uma:1});if(q.forma.length){vds(q.forma,X+.25,5.28,.3);c.texto('últimos cinco',X+.35+q.forma.length*.37,5.28,2,.3,{s:12,c:MUT,v:'m'})}}else c.texto('Jogou a primeira fase noutra série.',X+.25,4.75,W-.5,.35,{s:15,c:MUT,uma:1})});
  c.texto([n.campo||'Campo por confirmar.',depois].filter(Boolean).join('\n'),LX,6.15,LW,.8,{s:15,a:'c'})}
 }
@@ -155,7 +155,7 @@ function diapositivos(c,{G,D,t,camisas,emb}){
 window.exportarScouting=async({G,D,t,tipo,camisa,src=k=>`emblemas/${k}.png`})=>{
  await Promise.all([...LIBS[tipo].map(script),...(document.fonts?['600 20px Oswald','400 16px "Public Sans"','700 16px "Public Sans"'].map(f=>document.fonts.load(f).catch(()=>0)):[])]);
  const emb={},E=D.equipas;
- const f3=E[t].f3,KS=new Set([...D.ordem,...(f3?[...f3.adv,...f3.jogos.flatMap(g=>[g.casa,g.fora])]:[])]);await Promise.all([...KS].map(async k=>{emb[k]=await imagem(src(k),k===t?460:220,k===t?460:220)}));
+ const f3=E[t].f3,KS=new Set([...D.ordem,...(window.proxT?.(t,E[t])||[]).slice(0,1).map(x=>x.adv),...(f3?[...f3.adv,...f3.jogos.flatMap(g=>[g.casa,g.fora])]:[])]);await Promise.all([...KS].map(async k=>{emb[k]=await imagem(src(k),k===t?460:220,k===t?460:220)}));
  const camisas=await Promise.all((E[t].equipamentos||[]).slice(0,4).map((k,i)=>{const s=camisa(k);return imagem('data:image/svg+xml;charset=utf-8,'+encodeURIComponent(s),600,870)}));
  const c=tipo==='pdf'?telaPdf():telaPpt();diapositivos(c,{G,D,t,camisas,emb});
  const nome=(E[t].curto+(D.nac?' '+D.curto:D.simples?' '+D.escalao+(D.fem?' feminino':''):'')).replace(/[^\p{L}\p{N} .-]/gu,'').trim();

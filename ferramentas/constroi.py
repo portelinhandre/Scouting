@@ -172,6 +172,11 @@ S=[prova(p) for p in PROVAS]
 if None in S: sys.exit(1)
 a=[t for x in S for t in x['equipas']]
 if len(set(a))!=len(a): print('ERRO: sigla repetida entre provas'); sys.exit(1)
+sys.path.insert(0,os.path.join(R,'ferramentas'))
+from tacaafs import taca
+TF,TQ=taca({t:e for x in S for t,e in x['equipas'].items()})
+for x in S:
+    for t,e in x['equipas'].items(): e['taca']=TQ.get(t)
 f=os.path.join(R,'dados.json')
-json.dump(dict(atualizado=hoje,assoc='AF Setúbal',escalao='Seniores',epoca='2026/27',provas=S),open(f,'w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'))
+json.dump(dict(atualizado=hoje,assoc='AF Setúbal',escalao='Seniores',epoca='2026/27',provas=S,fase3=[TF]),open(f,'w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'))
 print('escrito:',os.path.getsize(f),'bytes')

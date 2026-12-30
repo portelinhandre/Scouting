@@ -418,3 +418,11 @@ A plataforma é para árbitros prepararem jogos. Escreve sempre com neutralidade
 - 2.ª volta de treinadores (30/12/2026): confirmados Alcains Sub-15 (Mais Beiras) e União Nogueirense Sub-19 fem.; por confirmar Académica, Beira-Mar e Colégio Atlântico (Sub-15), Beira-Mar Sub-17, Ac. Viseu Sub-19 fem. Já não servem: Rui Ferreira (O Elvas, saiu em maio de 2026), Bruno Abreu (Santa Maria, está no Nacional), Bruno Francisco (A-dos-Francos, está no Belenenses). A pesquisa por equipa está esgotada para as que faltam: só repetir se houver notícia nova.
 - Página inicial: abre sempre no separador «Todos», com os jogos de todas as provas por dia e hora (o que acontece primeiro no topo). Não voltar a guardar o último separador escolhido.
 - Página inicial: lista por hora (um título por hora, jogos juntos por prova); as horas só de programa (`prog`) aparecem como «Hora por confirmar», no fim do dia. «Escolher outro» abre os jogos do mesmo dia (#jogo/todos@DIA ou #jogo/ÁREA@DIA).
+
+## Taça AF Setúbal (30/12/2026)
+- Taça Joaquim José Sousa Marques, seniores: `base/taca_afs.json` (70 jogos da fase de grupos, fechada, e o sorteio completo até à final). `ferramentas/tacaafs.py` calcula as tabelas, os apurados e o caminho; `constroi.py` chama-o e escreve `fase3` no `dados.json` e o campo `taca` de cada equipa. Rota `#taca-afs`.
+- Datas: 1.ª eliminatória a 31/1/2027, quartos a 21/2, meias-finais a 26/3 e final a 10/6. Na segunda-feira a seguir, acrescentar os resultados a `resultados_eliminatorias`, pelo número do jogo, como diz `_como_atualizar`, e correr `constroi.py`, `campos.py` e `versoes.py`. Os jogos da ronda seguinte aparecem sozinhos quando se sabem as duas equipas.
+- Fonte: Jornal de Desporto (feed do blogue). Não abrir os sites da FPF nem da AF Setúbal.
+- Nunca escrever `taca` à mão em `base/clubes.json`: é calculado. A Taça não entra nos números do campeonato.
+- O mesmo jogo pode existir no campeonato e na Taça: por isso o link leva a data (`#jogo/PES/USA/2027-04-25`). Sem data, abre o primeiro por jogar.
+- Os jogos da Taça entram nas nomeações e no caderno do observador (`NOM.jogosDe(provas, taça)`).
