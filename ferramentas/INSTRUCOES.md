@@ -55,6 +55,7 @@ Campos opcionais da camisola: `riscas` (verticais), `aneis` (horizontais), `faix
 
 ## Menu e downloads
 
+- Fundo claro ou escuro: `tema.js` (site e caderno) põe `data-theme` conforme `localStorage.tema`; sem escolha segue o aparelho. As cores usam `light-dark()`: nunca `prefers-color-scheme` no estilo.
 - Menu: Jogos (`#`), Provas (`#provas`, igual a `#distrital`) e Caderno (`observador.html`); `marca()` assinala o botão certo. O início só tem o primeiro jogo e a lista por dia (`linhaI`). A página do jogo tem quatro separadores (Jogo, Cores, Regras, Equipas): `quadroJ` faz o essencial e `abaJ` guarda o separador aberto. Um só fundo: verde só no relvado, amarelo no botão principal e nos avisos. `#distrital` mostra as provas da AF Setúbal; `#fpf` (seniores), `#fpf-sub-23`, `#fpf-sub-19`, `#fpf-sub-17` e `#fpf-sub-15` mostram as nacionais por escalão. Uma prova nova entra sozinha na área certa: `nac` ou `simples` é FPF, e `escalao` escolhe o separador.
 - `#1`, `#2a` e `#2b` são as provas; a sigla abre a equipa e `#j11-alv-agm` o jogo.
 - `exportar.js` faz o PDF e o PowerPoint a partir de `dados.json`, no momento do download. Não há ficheiros para refazer à segunda-feira: basta `dados.json`. Só se mexe em `exportar.js` se mudar o formato dos dados. `fontes.js` traz os tipos de letra do PDF.

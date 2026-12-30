@@ -136,3 +136,6 @@
 .pg-topo .bt.s{color:inherit;border-color:var(--mut)}.pg-topo .pg-m{color:var(--mut)}
 .cap.prova{background:var(--bg);color:var(--ink)}.cap.prova .tj span,.cap.prova .tj small{color:var(--mut)}.prova .pv a{border-color:var(--mut)}.prova .pv a:hover{background:var(--alt)}.prova .pv a[aria-current]{background:var(--ink);border-color:var(--ink);color:var(--bg)}@media(max-width:640px){.cap.prova{border-bottom:0}}
 .jogo{background:var(--bg);color:var(--ink)}.jogo .ld,.jogo .v-cena{color:#fff}
+
+/* Botão do fundo claro ou escuro: a lua leva ao escuro, o sol ao claro. No papel é sempre claro. */
+.tem{flex:none;align-self:center;width:44px;height:44px;display:grid;place-items:center;padding:0;border:1px solid #5f8c93;border-radius:6px;background:#0a323a;color:#fff;cursor:pointer}.tem:hover{background:#082a31}.tem svg{width:22px;height:22px}.tem .sol,.tem.e .lua{display:none}.tem.e .sol{display:inline}@media print{:root:root{color-scheme:light!important}}

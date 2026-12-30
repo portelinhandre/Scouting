@@ -1,4 +1,5 @@
 /* Caderno do observador. As cores e letras são as de index.html. */
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 :root{color-scheme:light dark;--bg:light-dark(#fff,#11171a);--alt:light-dark(#eff1ee,#182024);--ink:light-dark(#13201f,#eef2f0);--mut:light-dark(#52605f,#a3b0ae);--line:light-dark(#d5dad6,#2d383c);--V:#1f7f49;--D:#b04f22;--campo:#0c3f48;--sol:#ffc53d;--nota:light-dark(#fff0c2,#3b3216)}
 *{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Public Sans",system-ui,sans-serif;overflow-x:clip;padding-bottom:90px}
@@ -64,3 +65,6 @@ pre{font:15px/1.55 "Public Sans",sans-serif;white-space:pre-wrap;overflow-wrap:a
 .sg button.s[aria-pressed=true]{background:#4a6f7c;border-color:#4a6f7c;color:#fff}.la.s::before{background:#4a6f7c}.tl .s{fill:#4a6f7c}.li .s{color:light-dark(#3d6370,#9cc3cf)}@media(max-width:640px){.la>.sg button{padding:0 8px}}
 /* Menu de baixo, igual ao da plataforma: só no telemóvel e fora de um jogo aberto. */
 .bx{display:none}@media screen and (max-width:640px){body:not(.jg) .bx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));position:fixed;inset:auto 0 0;z-index:6;background:var(--campo);padding-bottom:env(safe-area-inset-bottom);border-top:1px solid #ffffff2e}.bx a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:61px;color:#fff;text-decoration:none;font-size:13px;font-weight:600;border-top:3px solid transparent}.bx a[aria-current]{border-color:var(--sol)}.bx svg{width:23px;height:23px}body:not(.jg){padding-bottom:calc(66px + env(safe-area-inset-bottom))}}
+
+/* Botão do fundo claro ou escuro: a lua leva ao escuro, o sol ao claro. No papel é sempre claro. */
+.tem{flex:none;align-self:center;width:44px;height:44px;display:grid;place-items:center;padding:0;border:1px solid #5f8c93;border-radius:6px;background:#0a323a;color:#fff;cursor:pointer}.tem:hover{background:#082a31}.tem svg{width:22px;height:22px}.tem .sol,.tem.e .lua{display:none}.tem.e .sol{display:inline}@media print{:root:root{color-scheme:light!important}}
