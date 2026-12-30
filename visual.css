@@ -111,3 +111,7 @@
 .v-ve summary{min-height:44px;display:inline-flex;align-items:center;font-weight:600;cursor:pointer;text-decoration:underline;text-underline-offset:4px;list-style:none}.v-ve summary::-webkit-details-marker{display:none}
 .v-ft{margin:0;background:#0a323a;color:#cfe0e1;font-size:14px;line-height:1.4;padding:0 max(5vw,16px,(100vw - 1240px)/2) 22px}
 @media(max-width:760px){.v-ve{padding-top:12px;padding-bottom:12px}.v-ve strong{font-size:21px}.v-ca figure{max-width:104px}}
+/* Início: relvado mais baixo no telemóvel, para os próximos jogos se verem logo; título de cada hora na lista. */
+.v-hr{font:600 22px/1.2 Oswald,sans-serif;margin:26px 0 0;padding-bottom:6px;border-bottom:2px solid var(--ink)}.v-hr:first-child{margin-top:14px}.v-hr+.prv{margin-top:10px}
+@media(max-width:760px){#v-in .v-cena{height:350px}#v-in .v-ab .ac{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%}#v-in .v-ab .ac .bt{padding-inline:6px;justify-content:center;text-align:center}#v-in .v-ab .in{padding:10px 0}.v-pv small span{white-space:nowrap}.v-pv a,.v-pv a:first-child{gap:8px;padding-inline:12px}}
+@media(max-width:380px){.v-pv small{font-size:13px}.v-pv b{font-size:20px}}

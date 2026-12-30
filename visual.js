@@ -35,9 +35,10 @@ const CEU={dia:['#185662','#4b979d 30%','#b9d9cf 47%','#e6ecd2 50%'],tarde:['#0c
 function cena(el,o){
  const W=el.clientWidth,H=el.clientHeight;if(!W||!H)return;const mob=W<760,F=mob?W*.84:Math.min(W,1400)*.56,hy=H*.49,ca=mob?1.75:1.5,px=(X,Z)=>[W/2+F*X/Z,hy+F*ca/Z],n=v=>Math.round(v*10)/10,h=parseInt(o.hora),tom=!h||h<13?'dia':h<17?'tarde':'noite',noite=tom==='noite',R=noite?['#154c33','#1c5f41']:['#1c6340','#267d55'],mt=noite?'#0a2c33':'#17464a';
  const pt=L=>L.map(p=>px(...p).map(n).join(' ')).join('L'),li=(p,w)=>`<path d="M${p}" fill="none" stroke="#fff" stroke-opacity=".9" stroke-width="${w}"/>`;
- let s='';if(!noite)s+=`<circle cx="${W*.74}" cy="${hy-(mob?46:52)}" r="${mob?90:170}" fill="#fff3c4" opacity=".28"/><circle cx="${W*.74}" cy="${hy-(mob?46:52)}" r="${mob?22:34}" fill="#fff6d6"/>`;
+ /* Cena baixa: sol ao centro e sem torres, para nada passar por trás dos nomes. */
+ const bx=H<420,sx=W*(bx?.5:.74),sy=hy-(bx?14:mob?46:52);let s='';if(!noite)s+=`<circle cx="${sx}" cy="${sy}" r="${bx?62:mob?90:170}" fill="#fff3c4" opacity=".28"/><circle cx="${sx}" cy="${sy}" r="${mob?22:34}" fill="#fff6d6"/>`;
  s+=`<path d="M0 ${n(hy)}`;for(let i=0;i<=44;i++)s+=`L${n(i*W/44)} ${n(hy-20-10*Math.abs(Math.sin(i*1.9))-13*Math.abs(Math.sin(i*.47)))}`;s+=`L${W} ${n(hy)}Z" fill="${mt}"/>`;
- [.07,.33,.67,.93].forEach(x=>{const q=W*x;if(noite)s+=`<circle cx="${q}" cy="${hy-124}" r="60" fill="#fff6d6" opacity=".1"/><circle cx="${q}" cy="${hy-124}" r="30" fill="#fff6d6" opacity=".2"/>`;s+=`<path d="M${q} ${hy}V${hy-118}" stroke="${mt}" stroke-width="4"/><rect x="${q-17}" y="${hy-130}" width="34" height="13" rx="2" fill="${noite?'#fff6d6':mt}"/>`});
+ (bx?[]:[.07,.33,.67,.93]).forEach(x=>{const q=W*x;if(noite)s+=`<circle cx="${q}" cy="${hy-124}" r="60" fill="#fff6d6" opacity=".1"/><circle cx="${q}" cy="${hy-124}" r="30" fill="#fff6d6" opacity=".2"/>`;s+=`<path d="M${q} ${hy}V${hy-118}" stroke="${mt}" stroke-width="4"/><rect x="${q-17}" y="${hy-130}" width="34" height="13" rx="2" fill="${noite?'#fff6d6':mt}"/>`});
  s+=`<rect y="${n(hy)}" width="${W}" height="${n(H-hy+1)}" fill="${R[0]}"/>`;for(let x=-63;x<60;x+=10.5)s+=`<path d="M${pt([[x,66],[x+5.25,66],[x+5.25,1.6],[x,1.6]])}Z" fill="${R[1]}"/>`;
  s+=`<path d="M${pt([[-.06,66],[.06,66],[.06,1.5],[-.06,1.5]])}Z" fill="#fff"/>`+li(pt([[-52,66],[52,66]]),1.5);
  const c=[];for(let i=0;i<=60;i++)c.push([9.15*Math.cos(i*Math.PI/30),36+9.15*Math.sin(i*Math.PI/30)]);s+=li(pt(c),1.8);[-52,52].forEach(x=>s+=li(pt([[x,66],[x,4]]),2.4));
