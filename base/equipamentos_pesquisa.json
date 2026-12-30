@@ -1534,7 +1534,19 @@
    "NAC-MCO"
   ],
   "muda": {},
-  "novos": [],
+  "novos": [
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Todo amarelo",
+    "camisola": {
+     "base": "#e6e61e",
+     "manga": "#e6e61e",
+     "gola": "#e6e61e"
+    },
+    "calcao": "#e6e61e",
+    "meias": "#e6e61e"
+   }
+  ],
   "pecas": {
    "Vermelho com linhas finas brancas, gola branca": {
     "desc": "Vermelho com linhas finas brancas, gola branca, calção e meias vermelhos",
@@ -1543,7 +1555,7 @@
    }
   },
   "marca": null,
-  "fonte": "fotografias de jogo em varzim.pt, 2026/27"
+  "fonte": "fotografias de jogo em varzim.pt e fotografia da equipa (guarda-redes), 2026/27"
  },
  {
   "clube": "Trofense",
