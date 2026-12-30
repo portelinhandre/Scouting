@@ -172,7 +172,7 @@ O prazo mostrado é de 48 horas após o jogo, o mais curto dos documentos da AFS
 
 Nada disto impede de começar.
 
-1. **PDF do relatório ou imagem do SCORE:** nomes, ordem e limites dos campos. O utilizador envia.
+1. **Relatório:** o utilizador enviou dois relatórios de árbitro (30/12/2026). O separador segue essa ordem; o do assistente segue o guia. Falta saber os limites de caracteres do SCORE.
 2. **Prazo do relatório:** o guia diz 48 horas, o regulamento 72, e o desconto só começa depois do 3.º dia útil.
 3. **Tabela de descontos:** traz "3C" e "4D", lidos aqui como 2C e 2D.
 4. **Mensagem dos assistentes:** o guia só exemplifica a do árbitro.

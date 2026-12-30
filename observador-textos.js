@@ -16,5 +16,5 @@ const reuniao=j=>{const L=O.ordem(j).filter(x=>!O.pendente(x));return`CORREU BEM
 function prazos(j){
  const D=j.data.split('-').map(Number),f=/^(\d\d?)[:h](\d\d)/.exec(j.fim),h=/^(\d\d?)/.exec(j.hora);if(D.length<3||!f)return null;
  const dia=h&&+f[1]<+h[1]?1:0,em=(d,m)=>new Date(D[0],D[1]-1,D[2]+dia+d,+f[1],+f[2]+m);return{sms:em(0,60),rel:em(2,0)}}
-Object.assign(O,{mensagens,reuniao,prazos});
+Object.assign(O,{mensagens,reuniao,prazos,tema});
 })(globalThis);
