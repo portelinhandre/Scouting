@@ -2631,10 +2631,43 @@
     },
     "calcao": "#ffffff",
     "meias": "#1f4fb0"
+   },
+   {
+    "tipo": "Alternativo",
+    "desc": "Branco com azul, calção e meias brancos",
+    "camisola": {
+     "base": "#ffffff",
+     "manga": "#ffffff",
+     "gola": "#1f4fb0"
+    },
+    "calcao": "#ffffff",
+    "meias": "#ffffff"
+   },
+   {
+    "tipo": "Guarda-redes",
+    "desc": "Todo verde-claro",
+    "camisola": {
+     "base": "#6fdc7c",
+     "manga": "#6fdc7c",
+     "gola": "#6fdc7c"
+    },
+    "calcao": "#6fdc7c",
+    "meias": "#6fdc7c"
+   },
+   {
+    "tipo": "Terceiro",
+    "desc": "Cinzento-escuro com azul-claro, calção azul-claro, meias pretas",
+    "camisola": {
+     "base": "#2c3036",
+     "manga": "#2c3036",
+     "gola": "#8cc4e8"
+    },
+    "calcao": "#6fb4e0",
+    "meias": "#17181b"
    }
   ],
   "marca": "[por confirmar]",
-  "equip_nota": "Indicação recebida em dezembro de 2026: idêntico ao principal do Belenenses."
+  "equip_nota": "Indicação recebida em dezembro de 2026: todos os equipamentos são iguais aos do Belenenses."
  },
  {
   "siglas": [
